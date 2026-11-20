@@ -1,0 +1,17 @@
+4 steps sit inside every "where is my loan?" message a lending ops team answers.
+
+Read the message. Find the customer in the loan system. Look up the EMI date, the amount due or the disbursal stage. Write a reply that is polite and correct.
+
+The first 3 steps are identical every time. Only the 4th needs judgement, and only for some messages.
+
+That split is how we answer NBFCs, lenders and insurers who ask us where AI belongs. Our rule is simple: put AI where a process repeats, not where a demo impresses.
+
+So the agent we would build does steps 1 to 3 and drafts step 4. It reads the WhatsApp or email message, matches the customer, pulls the status from your system and writes the reply for someone on your team to send.
+
+Then the guardrail. Anything touching money, KYC or a complaint goes to a person before it is sent, and so does any customer match the agent isn't sure about. The agent never changes a record on its own.
+
+It's the least exciting version of AI in BFSI. No avatar on the home page. It's also the version a compliance head can sign off, because every reply has a named person who approved it.
+
+Which status question does your team answer most often?
+
+P.S. If it's loan or policy status, DM us AGENT and we'll set up a free 20-minute call.

@@ -1,0 +1,9 @@
+One React developer short, and the sprint slips again.
+
+If you run a SaaS or software company, a CV and two interviews tell you less than 1 week inside your codebase. That's why all the dedicated developers we place start with a 7-day risk-free trial.
+
+The slides show how to use that week. A real ticket on day 1, the first pull request by day 3, blockers called out in standup, and a decision on day 7 based on merged work.
+
+Our React, Node.js and Python developers are onboarded within 72 hours, and we sign an NDA before anyone opens your repo.
+
+Comment TRIAL and we'll set up a free 20-minute call about the role you're hiring for.

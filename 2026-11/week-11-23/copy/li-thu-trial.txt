@@ -1,0 +1,19 @@
+7 days is long enough to know whether a developer fits your codebase.
+
+A week doesn't prove everything. It doesn't have to, because the signals that matter show up early: how someone reads unfamiliar code, what they ask before writing any, and what their first pull request looks like.
+
+So this is the offer we make to software companies and agencies that are short of engineers.
+
+We place a dedicated React, Node.js or Python developer on your team, onboarded within 72 hours, with an NDA signed before they see the repo. The first 7 days are a risk-free trial.
+
+You do two things in that week:
+1. Give them a real ticket from your backlog on day 1, not a take-home test.
+2. Review their first pull request by day 3 the way you'd review anyone's.
+
+If the PR is clean and they raised blockers in standup without being chased, you've learned more than most interview loops show you. If not, you walk away at the end of the week.
+
+For agencies we hold one more line. Your client should never have to ask who actually wrote the code. Our developers work in your repo, under your process and your name.
+
+What would you put in that day-1 ticket?
+
+P.S. DM us TRIAL with your stack and we'll set up a free 20-minute call.

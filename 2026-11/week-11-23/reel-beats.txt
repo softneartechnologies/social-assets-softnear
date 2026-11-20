@@ -1,0 +1,16 @@
+
+BEAT SHEET  ·  56 words  ·  ~20.4s at 165 wpm  ·  target 20.0s
+========================================================================
+  0:00.0   2.9s  HOOK    Don't demo AI. Put it where you repeat.
+  0:02.9   3.3s          For lenders, it's 1 WhatsApp question. Where's my loan?
+  0:06.2   3.6s          AI checks your loan system and drafts the EMI reply.
+  0:09.8   2.5s  MID     Money or KYC? A person approves first.
+  0:12.4   4.4s          Your team keeps the disputes and the cases that need a human.
+                         ^ 4.4s on one beat
+  0:16.7   3.6s  CTA     Comment AGENT. At Softnear, we put AI where you repeat.
+------------------------------------------------------------------------
+  - Beat(s) 5 run past 4s. Either split the line or change what is on screen inside it. A static frame is where people leave.
+  - Beats 3-5 have nothing concrete in them. Put a number, a name or a price in one of them.
+  - Loops: the last beat repeats "ai, put, repeat" from the hook. Second watches are free reach.
+  - Length is on target (20.4s against 20.0s).
+

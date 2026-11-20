@@ -1,0 +1,9 @@
+{
+  "note": "Voiceover clip lengths in seconds (ElevenLabs v4 'christopher' via Bloom, brand Softnear, generated 2026-11-20). One clip per frame. Hindi clip 03 was NOT generated: Bloom ran out of credits mid-run.",
+  "en": [3.396, 4.049, 4.049, 4.362, 3.709, 4.911],
+  "hi": [5.251, 4.989, null, 4.676, 5.407, 6.844],
+  "bloom_audio": {
+    "en": ["1d9ceab7-2ce6-4012-979c-23facc212e6b", "2a31bbf4-9828-4404-b86d-4277ea7123ca", "eee0594d-d167-4872-a38c-d4e9c848119d", "b74fd23f-f183-452c-8c1a-1b858a682449", "04a105df-d11b-4b7a-a763-d291697e4eca", "24ae938a-6b92-4046-ab6e-78684916ff7f"],
+    "hi": ["3cf010e3-d810-4765-b047-dc04ba2da3fa", "dc7215a1-6c37-42e3-a742-8bb0b423dbbe", null, "c178c4cd-c703-41f6-b748-9f2bf89216b4", "c5f1f9ed-d44d-4e01-a431-064adef99074", "69c8e1d6-c5ab-42d0-9fbe-f2c1ff2a136e"]
+  }
+}

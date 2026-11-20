@@ -1,0 +1,51 @@
+{
+  "handle": "@official_softnear",
+  "posts": [
+    {"id": "ig-mon-trial", "platform": "instagram", "format": "carousel", "slides": [
+      {"kind": "headline", "eyebrow": "SaaS & software teams", "title": "Test a developer in ==7 days==", "sub": "One engineer short and the sprint keeps slipping? Run the trial week like this."},
+      {"kind": "statement", "eyebrow": "Why it matters", "title": "A CV says little. ==A real ticket says a lot.==", "sub": "Hiring loops take weeks. One week in your code shows how someone works."},
+      {"kind": "point", "eyebrow": "Day 1", "title": "Give a ==real ticket==", "body": "Not a test task. A small bug or feature from your actual backlog, in your repo."},
+      {"kind": "point", "eyebrow": "Day 2-3", "title": "Read the **first pull request**", "body": "Is it small? Are the commits clear? Did they ask questions before writing code?"},
+      {"kind": "point", "eyebrow": "Day 4-5", "title": "Listen in ==standup==", "body": "Good developers say what's blocked, early. Silence on day 4 is the warning sign."},
+      {"kind": "point", "eyebrow": "Day 6-7", "title": "Decide on **evidence**", "body": "Merged work, review comments, how they took feedback. Keep them or walk away."},
+      {"kind": "list", "eyebrow": "Screenshot this", "title": "The 7-day developer trial", "items": [{"text": "Day 1: a real ticket from your backlog"}, {"text": "Day 2-3: read the first pull request"}, {"text": "Day 4-5: listen for blockers in standup"}, {"text": "Day 6-7: decide on merged work"}], "highlight": 0},
+      {"kind": "cta", "eyebrow": "Hire dedicated developers", "title": "Comment ==TRIAL==", "body": "React, Node.js or Python. Onboarded within 72 hours, 7-day risk-free trial, NDA signed.", "button": "Comment TRIAL"}
+    ]},
+    {"id": "li-tue-agent", "platform": "linkedin", "format": "image", "slides": [
+      {"kind": "headline", "eyebrow": "AI in lending & insurance", "title": "4 steps in every ==\"where's my loan?\"==", "sub": "AI does the first 3 and drafts the 4th. A person approves anything about money or KYC.", "chips": ["Read the message", "Check the loan system", "?A person approves"]}
+    ]},
+    {"id": "fb-tue-google", "platform": "facebook", "format": "image", "slides": [
+      {"kind": "headline", "eyebrow": "Coaching & tuition centres", "title": "Parents search ==before they call.==", "sub": "Show up for \"tuition near me\" with a Google profile, course pages and a WhatsApp button.", "chips": ["Google profile", "Course pages", "?WhatsApp button"]}
+    ]},
+    {"id": "li-wed-google", "platform": "linkedin", "format": "image", "slides": [
+      {"kind": "headline", "eyebrow": "Schools & coaching institutes", "title": "Don't redesign. ==Get found first.==", "sub": "Your website is the net. Google is the water.", "chips": ["Google Business Profile", "One page per course", "?Fee enquiry button"]}
+    ]},
+    {"id": "ig-wed-reel-agent", "platform": "instagram", "format": "reel", "seconds_per_slide": 3.2, "slides": [
+      {"kind": "statement", "eyebrow": "Lenders & insurers", "title": "Put AI where ==you repeat.==", "sub": "Not in a demo."},
+      {"kind": "statement", "eyebrow": "The question", "title": "\"Where's my loan?\" ==On WhatsApp.==", "sub": "The same question, every day."},
+      {"kind": "statement", "eyebrow": "What AI does", "title": "Checks your system. ==Drafts the reply.==", "sub": "EMI date, amount due, loan stage."},
+      {"kind": "statement", "eyebrow": "The guardrail", "title": "Money or KYC: ==a person approves.==", "sub": "Before anything is sent."},
+      {"kind": "statement", "eyebrow": "Your team", "title": "Keeps the ==hard cases.==", "sub": "Disputes and anything that needs a human."},
+      {"kind": "cta", "eyebrow": "AI automations", "title": "Comment ==AGENT==", "body": "Free 20-minute call on your loan or policy desk.", "button": "Comment AGENT"}
+    ]},
+    {"id": "li-thu-trial", "platform": "linkedin", "format": "image", "slides": [
+      {"kind": "headline", "eyebrow": "Software companies & agencies", "title": "Judge a developer ==in 7 days==", "sub": "A real ticket on day 1. The first pull request by day 3.", "chips": ["Onboarded in 72 hours", "NDA signed", "?7-day risk-free trial"]}
+    ]},
+    {"id": "fb-thu-agent", "platform": "facebook", "format": "image", "slides": [
+      {"kind": "headline", "eyebrow": "Loans & insurance", "title": "\"Where's my loan?\" ==AI drafts the reply.==", "sub": "Your team approves anything about money or KYC before it goes out.", "chips": ["Reads WhatsApp", "Checks your records", "?You approve"]}
+    ]},
+    {"id": "ig-fri-google", "platform": "instagram", "format": "carousel", "slides": [
+      {"kind": "headline", "eyebrow": "Coaching institutes & schools", "title": "Parents ==Google you== first", "sub": "Before they call, they search. Here's what they need to find."},
+      {"kind": "statement", "eyebrow": "Why it matters", "title": "Your website is the net. ==Google is the water.==", "sub": "A good site nobody finds is a beautiful, dry net."},
+      {"kind": "point", "eyebrow": "Check 1", "title": "Your **Google Business Profile**", "body": "Right category, real photos, timings, and a reply to every review."},
+      {"kind": "point", "eyebrow": "Check 2", "title": "One page ==per course==", "body": "\"NEET coaching in your city\" gets its own page, not one line on the home page."},
+      {"kind": "point", "eyebrow": "Check 3", "title": "Batches and ==timings== on the page", "body": "What parents ask on the phone: batch start dates, timings, a fee enquiry button."},
+      {"kind": "point", "eyebrow": "Check 4", "title": "A **WhatsApp button**", "body": "One tap to ask about admission. Most parents are reading on a phone."},
+      {"kind": "list", "eyebrow": "Screenshot this", "title": "Coaching SEO checklist", "items": [{"text": "Google Business Profile filled in"}, {"text": "One page per course and city"}, {"text": "Batches, timings, fee enquiry"}, {"text": "One-tap WhatsApp button"}], "highlight": 1},
+      {"kind": "cta", "eyebrow": "SEO services", "title": "Comment ==GOOGLE==", "body": "We'll book a free 20-minute call on how parents find your institute today.", "button": "Comment GOOGLE"}
+    ]},
+    {"id": "fb-sat-trial", "platform": "facebook", "format": "image", "slides": [
+      {"kind": "headline", "eyebrow": "Small software firms & agencies", "title": "One developer short? ==72 hours.==", "sub": "A dedicated React, Node.js or Python developer. 7-day risk-free trial, NDA signed.", "chips": ["React", "Node.js", "?Python"]}
+    ]}
+  ]
+}
