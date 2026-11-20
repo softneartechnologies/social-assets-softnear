@@ -62,3 +62,15 @@ Extra Hindi/English reels had been added on top of the week of 2026-11-09 (every
 - FB Thu · S12xI9 · Buyer pain + fix · factories: stop typing supplier invoices · INVOICE · PostDesk 49
 - IG Fri · S12xI9 · Offer · #12 The Objection · "AI will get our invoices wrong": read, draft, flag, approve · INVOICE · PostDesk 50
 - FB Sat · S1xI6 · Offer · homestays: guests shouldn't call for the price · HOTEL · PostDesk 51
+
+## Week of 2026-11-23
+
+- IG Mon · S13xI5 · Buyer pain + fix (Teach) · #10 If This, Then Watch · one developer short: how to run the 7-day trial (ticket day 1, PR day 3, standup, decide) · TRIAL · PostDesk 52
+- LI Tue · S8xI1 · How we build / AI · F7 number-first ledger (steps) · 4 steps in every "where is my loan?" message; AI does 3 and drafts the 4th · AGENT / link · PostDesk 53
+- FB Tue · S10xI2 · Buyer pain + fix · coaching centres: search "tuition near me" tonight · GOOGLE · PostDesk 54
+- LI Wed · S10xI2 · Buyer pain + fix · F13 Bait-and-Switch · "no new website this year": spend on the water first (net & water for education) · GOOGLE / link · PostDesk 55
+- IG Wed · S8xI1 · Buyer pain + fix (Opinion) · #22 Contrarian Flip reel (81.4), Hindi VO · "Don't demo AI. Put it where you repeat." loan-status question · AGENT · PostDesk 56 (silent cut attached; voiced build pending, Hindi clip 03 missing)
+- LI Thu · S13xI5 · Offer · F5 Self-Proving Meta · 7 days is enough to judge a developer; agencies never explain who wrote the code · TRIAL / link · PostDesk 57
+- FB Thu · S8xI1 · Offer · "Sir, where is my loan?" AI drafts the reply, your team approves · AGENT · PostDesk 58
+- IG Fri · S10xI2 · Buyer pain + fix (Teach) · #14 The Callout · parents Google you first: 4 coaching SEO checks + net & water · GOOGLE · PostDesk 59
+- FB Sat · S13xI5 · Offer · small software firm/agency: 72 hours, 7-day trial, 500+ projects, 4.8 Clutch · TRIAL · PostDesk 60
