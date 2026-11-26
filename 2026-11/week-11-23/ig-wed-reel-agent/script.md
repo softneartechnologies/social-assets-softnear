@@ -17,7 +17,7 @@ Other hooks scored: "Lenders, stop buying chatbots. Automate the 'what's my loan
 
 ## Files
 
-- `reel.mp4`: silent cut, 3.2 s per frame. Attached in PostDesk only as a placeholder: brand rule says never publish the silent cut.
+- `reel.mp4`: music-only cut (original uplift track, rebuilt 2026-11-26), 3.2 s per frame. Placeholder until the voiced version is built: every reel needs a voiceover too.
 - Voiceover: ElevenLabs v4 "christopher" via Bloom (brand Softnear), generated 2026-11-20. Media IDs in `source/timing.json`. All 6 English clips exist. Hindi clips 01, 02, 04, 05, 06 exist; **Hindi clip 03 is missing** (Bloom credits ran out mid-run). The cloud run cannot download Bloom files (asset host blocked), so the voiced files are not built yet.
 - `source/build_vo.py`: builds the voiced reel from the frames + clips, cards timed to each clip.
 
@@ -26,8 +26,7 @@ Other hooks scored: "Lenders, stop buying chatbots. Automate the 'what's my loan
 ```bash
 # 1. In Bloom (Softnear brand > Audio) generate Hindi clip 03 (text in the table, voice christopher) once credits are topped up.
 # 2. Download the clips as vo/hi/01.mp3..06.mp3 and vo/en/01.mp3..06.mp3
-cd 2026-11/week-11-23/ig-wed-reel-agent/source
-python3 build_vo.py hi vo/hi ../reel-hi.mp4    # ~34 s, Instagram Wed 25 (this week)
-python3 build_vo.py en vo/en ../reel-en.mp4    # ~28 s, LinkedIn/second-language copy in a later free extra slot
+python3 _system/build_vo.py 2026-11/week-11-23/ig-wed-reel-agent vo/hi 2026-11/week-11-23/ig-wed-reel-agent/reel-hi.mp4   # voice + music
+python3 _system/build_vo.py 2026-11/week-11-23/ig-wed-reel-agent vo/en 2026-11/week-11-23/ig-wed-reel-agent/reel-en.mp4
 ```
 Then replace the media on the IG Wed post in PostDesk with `reel-hi.mp4` before approving.

@@ -154,8 +154,9 @@ def slide_html(s, w, h, idx, total, handle, center=False):
 <div class="footer"><img src="data:image/png;base64,{LOGO}"><span>{html.escape(right)}</span></div></div></body></html>"""
 
 
-def build_reel(frames, out, seconds):
-    """Turn slide frames into a 1080x1920 MP4 with short crossfades."""
+def build_reel(frames, out, seconds, style="uplift"):
+    """Turn slide frames into a 1080x1920 MP4 with short crossfades and an original music bed
+    (brand rule 2026-11-26: every reel has music; see _system/music.py)."""
     n = len(frames)
     inputs = []
     for f in frames:
@@ -171,9 +172,23 @@ def build_reel(frames, out, seconds):
             chain.append(f"{prev}[{i}:v]xfade=transition=slideleft:duration={fade}:offset={offset:.2f}{label}")
             prev = label
         flt = ";".join(chain) + ";[xv]format=yuv420p[v]"
-    cmd = ["ffmpeg", "-y", "-loglevel", "error", *inputs, "-filter_complex", flt, "-map", "[v]",
-           "-r", "30", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-movflags", "+faststart", str(out)]
+    total = n * seconds - (n - 1) * fade
+    cues = ",".join(f"{i * (seconds - fade):.2f}" for i in range(n))
+    wav = Path(out).with_suffix(".music.wav")
+    library = sorted((ROOT / "assets" / "music").glob("*.mp3")) if style != "generated" else []
+    if library:   # team-licensed tracks win over the generated bed; rotate by file name
+        track = library[sum(map(ord, str(out))) % len(library)]
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(track), "-t", f"{total:.2f}",
+                        "-af", f"afade=t=out:st={max(0, total - 1.5):.2f}:d=1.5", "-ar", "44100", "-ac", "2", str(wav)], check=True)
+    else:
+        subprocess.run([sys.executable, str(ROOT / "music.py"), str(wav), "--duration", f"{total:.2f}",
+                        "--cues", cues, "--style", style if style in ("uplift", "drive", "warm") else "uplift"], check=True)
+    cmd = ["ffmpeg", "-y", "-loglevel", "error", *inputs, "-i", str(wav), "-filter_complex",
+           flt + f";[{n}:a]loudnorm=I=-14:TP=-1.5[a]", "-map", "[v]", "-map", "[a]",
+           "-r", "30", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-c:a", "aac", "-b:a", "192k",
+           "-t", f"{total:.2f}", "-movflags", "+faststart", str(out)]
     subprocess.run(cmd, check=True)
+    wav.unlink()
 
 
 def main(spec_path):
@@ -191,8 +206,8 @@ def main(spec_path):
             w, h = SIZES[key]
             out_dir = week_dir / post["id"]
             out_dir.mkdir(parents=True, exist_ok=True)
-            for old in out_dir.glob("*"):
-                old.unlink()
+            for old in [*out_dir.glob("slide-*.png"), *out_dir.glob("reel.mp4")]:
+                old.unlink()   # only the files render.py makes; script.md, source/ etc. stay
             page = browser.new_page(viewport={"width": w, "height": h})
             slides = post["slides"]
             total = len(slides) if fmt in ("carousel", "reel") else 1
@@ -209,7 +224,7 @@ def main(spec_path):
             page.close()
             if fmt == "reel":
                 mp4 = out_dir / "reel.mp4"
-                build_reel(files, mp4, post.get("seconds_per_slide", 2.8))
+                build_reel(files, mp4, post.get("seconds_per_slide", 2.8), post.get("music", "uplift"))
                 cover = files[0]
                 manifest[post["id"]] = [str(mp4.relative_to(repo)), str(cover.relative_to(repo))]
             else:

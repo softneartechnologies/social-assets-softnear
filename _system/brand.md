@@ -15,7 +15,7 @@ numbers or anything under NDA.
 ## Who we are
 
 - **Name:** Softnear Technologies ("Softnear"), tagline "Always near to you"
-- **Handles:** Instagram @official_softnear · LinkedIn /company/softnear · Facebook /softnear
+- **Handles:** Instagram @official_softnear · LinkedIn /company/softnear · Facebook /softnear · Threads @official_softnear · co-founder personal LinkedIn (PostDesk platform `linkedin_personal`)
 - **Website:** softnear.com (no links in Instagram captions; link goes in first comment on LinkedIn/Facebook)
 - **What we do, in one sentence:** an India-based team that builds custom software with AI automation for startups, enterprises and agencies in India, the USA, the UK and Europe.
 - **Who we talk to:**
@@ -123,6 +123,7 @@ The goal of every post is a conversation with a potential buyer, not likes.
 ## Reels and video (team rules, 2026-11-08)
 
 - **Every reel has a voiceover.** Never ship a text-only reel.
+- **Every reel and video has background music (owner, 2026-11-26).** Upbeat, motivational, impressive instrumental under the voice (ducked so the voice stays clear), a whoosh/impact on each scene change. Default: original track from `_system/music.py` (no copyright risk); team-licensed tracks in `_system/assets/music/` are used first if present. Never ship a silent reel.
 - **On-screen text is always English.** Never put Hindi text in the visuals.
 - **Make two versions of every reel:** the same English visuals with a **Hindi voiceover**, and with an **English voiceover**. Time each version's animation to its own voice.
 - **Scheduling the two versions:** LinkedIn gets the English version, Facebook and Instagram get the Hindi version. The second version never goes to the same platform in the same week; extra reels only use the free extra slots (see "Calendar rules" in PLAYBOOK.md and `_system/calendar.py`).

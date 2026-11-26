@@ -14,8 +14,8 @@ Save the output of PostDesk list_posts(from=<today>, limit=200) as JSON, then:
 
 Rules (see PLAYBOOK.md "Calendar rules"):
   R1 max one post per platform per day
-  R2 weekly caps: instagram 5, facebook 4, linkedin 4 (Mon-Sun, Asia/Kolkata)
-  R3 slots: planned posts use PLANNED slots, extra reels/videos use EXTRA slots
+  R2 weekly caps: 7 per account (instagram, facebook, linkedin, linkedin_personal, threads), Mon-Sun, Asia/Kolkata
+  R3 slots: one fixed daily time per account (TIMES/WEEKEND below); extra reels/videos take that slot on a free day
   R4 the same service x industry pair never on two platforms on the same day
   R5 one language per piece per platform per week (Hindi and English versions
      of the same piece never in the same week on the same platform)
@@ -23,18 +23,21 @@ Rules (see PLAYBOOK.md "Calendar rules"):
 import json, re, sys, datetime as dt
 from collections import defaultdict
 
-CAP = {"instagram": 5, "facebook": 4, "linkedin": 4}
-# weekday: 0=Mon ... 6=Sun
-PLANNED = {
-    "instagram": [(0, "19:30"), (2, "19:30"), (4, "19:30")],
-    "facebook": [(1, "18:30"), (3, "18:30"), (5, "11:00")],
-    "linkedin": [(1, "13:30"), (2, "13:30"), (3, "13:30")],
+# Owner update 2026-11-26: five accounts, one post a day each (7 a week).
+CAP = {"instagram": 7, "facebook": 7, "linkedin": 7, "linkedin_personal": 7, "threads": 7}
+# weekday: 0=Mon ... 6=Sun. Times are Asia/Kolkata.
+TIMES = {
+    "linkedin": "13:30",           # company page: 08:00 UK, 09:00 CET
+    "linkedin_personal": "18:30",  # co-founder profile: 13:00 UK, 08:00 US East
+    "threads": "12:30",
+    "instagram": "19:30",
+    "facebook": "18:30",
 }
-EXTRA = {  # reel / video slots for content made outside the weekly plan
-    "instagram": [(1, "19:30"), (5, "19:30")],
-    "facebook": [(0, "18:30")],
-    "linkedin": [(4, "13:30")],
-}
+WEEKEND = {"linkedin": "10:30", "facebook": "11:00"}  # Sat/Sun times where they differ
+PLANNED = {pl: [(wd, WEEKEND.get(pl, t) if wd >= 5 else t) for wd in range(7)] for pl, t in TIMES.items()}
+# Extra reels/videos (made outside the weekly run) take the same daily slot on a free day;
+# the weekly run then plans around them and fills only the days still free.
+EXTRA = PLANNED
 SKIP = {"failed"}
 
 
