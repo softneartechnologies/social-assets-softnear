@@ -395,33 +395,34 @@
    ]
   },
   {
-   "id": "ig-sat-venue-offer",
+   "id": "ig-sat-dpdp-offer",
    "platform": "instagram",
    "format": "image",
    "slides": [
     {
      "kind": "headline",
-     "eyebrow": "Wedding venues & hotels",
-     "title": "Reply first. ==Win the booking.==",
-     "sub": "AI drafts every WhatsApp enquiry reply. Your team approves rates and date holds.",
+     "eyebrow": "Schools & coaching institutes",
+     "title": "13 May 2027. ==Is your portal ready?==",
+     "sub": "DPDP Rules: a parent's consent before you process a child's data.",
      "chips": [
-      "Date free?",
-      "Guests & rooms",
-      "?You approve"
+      "Admission form",
+      "Fee portal",
+      "?Parent app"
      ]
     }
    ]
   },
   {
-   "id": "ig-sun-aisearch-card",
+   "id": "ig-sun-proof",
    "platform": "instagram",
    "format": "image",
    "slides": [
     {
-     "kind": "statement",
-     "eyebrow": "AI search for online stores",
-     "title": "If AI can't read your store, ==it recommends someone else's.==",
-     "sub": "Product pages that answer questions. Structured data. Real reviews."
+     "kind": "stat",
+     "eyebrow": "Softnear since 2018",
+     "big": "72 hrs",
+     "title": "to onboard a dedicated developer",
+     "body": "500+ mobile app projects. 4.8 on Clutch. NDA on every engagement."
     }
    ]
   },

@@ -377,31 +377,31 @@ So before your Christmas and New Year sale, we'd fix the Shopify checkout page f
 
 Then test it yourself. You'll want a ₹10,000 Android phone, mobile data and one thumb."""))
 
-add(dict(id="ig-sat-venue-offer", day="sat", platform="instagram", type="post", pair=("S8", "I6"), pillar="Offer",
-    hook="Job B caption · single image", angle="wedding-season offer: AI drafts WhatsApp replies for venues", keyword="VENUE", lang="english", src=["cait"],
-    research="T4, R1", hashtags=["#banquethall", "#weddingvenue", "#hotelbusiness"],
-    content="""Wedding season ends on 15 December. Your WhatsApp doesn't get quieter before then.
+add(dict(id="ig-sat-dpdp-offer", day="sat", platform="instagram", type="post", pair=("S1", "I2"), pillar="Offer",
+    hook="Job B caption · single image", angle="13 May 2027: is your school portal ready for parent consent?", keyword="CONSENT", lang="english", src=["dpdp"],
+    research="T5, R1 (replaces a venue single to respect R5)", hashtags=["#dpdp", "#schoolmanagement", "#coachinginstitute"],
+    content="""13 May 2027 is the date to put in your school calendar.
 
-If you run a banquet hall, resort or wedding hotel, the same enquiries arrive all day: is the date free, how many guests, rooms, parking.
+That's when most of India's DPDP Rules apply, including a parent's verifiable consent before a school, coaching centre or ed-tech app processes a child's data.
 
-We set up a WhatsApp assistant that checks your booking calendar and drafts each reply. Your team approves rates, discounts and date holds before anything is sent.
+Your admission form, school portal and parent app all collect that data. We build and fix school websites and portals so each one shows a clear notice, saves the consent with a date, and asks for less.
 
-Comment VENUE and we'll set up a free 20-minute call.""",
-    slides=[{"kind": "headline", "eyebrow": "Wedding venues & hotels", "title": "Reply first. ==Win the booking.==",
-             "sub": "AI drafts every WhatsApp enquiry reply. Your team approves rates and date holds.", "chips": ["Date free?", "Guests & rooms", "?You approve"]}]))
+Comment CONSENT for a free 20-minute call and a cost and timeline estimate.""",
+    slides=[{"kind": "headline", "eyebrow": "Schools & coaching institutes", "title": "13 May 2027. ==Is your portal ready?==",
+             "sub": "DPDP Rules: a parent's consent before you process a child's data.", "chips": ["Admission form", "Fee portal", "?Parent app"]}]))
 
-add(dict(id="ig-sun-aisearch-card", day="sun", platform="instagram", type="post", pair=("S10", "I8"), pillar="Offer",
-    hook="Job B caption · quote card", angle="'If AI can't read your store, it recommends someone else's'", keyword="FOUND", lang="english", src=["adobe_ai"],
-    research="T2, R1", hashtags=["#shopifystore", "#aisearch", "#seotips"],
-    content="""If AI can't read your store, it recommends someone else's.
+add(dict(id="ig-sun-proof", day="sun", platform="instagram", type="post", pair=None, pillar="Proof and people",
+    hook="Job B caption · stat card", angle="since 2018: 500+ apps, 4.8 Clutch, 72-hour onboarding; ask what to cover next", keyword="", lang="english", src=[],
+    research="R1 (proof post; replaces an AI-search single to respect R5)", hashtags=["#softwaredevelopment", "#appdevelopment", "#startupindia"],
+    content="""Since 2018 we've built software for startups, agencies and enterprises in India, the USA, the UK and Europe.
 
-Shoppers now ask ChatGPT or Gemini things like "best cotton kurta under 2,000" and the assistant sends them to the stores it understands. Adobe saw visits from AI assistants to US stores rise 670% on Cyber Monday 2025.
+500+ mobile app projects. A 4.8 rating on Clutch. An NDA signed before anyone sees your code, a reply within one business day, and a dedicated developer onboarded within 72 hours when you need one.
 
-Three things make your store one of them: product pages that answer size, fabric and delivery questions in plain sentences, structured data on every product, and real reviews on other sites. It's the same work good Shopify SEO always needed.
+This week we posted about Cyber Monday checkouts, loan apps before the RBI decision, wedding-venue WhatsApp replies, AI search and DPDP for schools.
 
-Comment FOUND and we'll set up a free 20-minute call on how your store shows up on Google and in AI search.""",
-    slides=[{"kind": "statement", "eyebrow": "AI search for online stores", "title": "If AI can't read your store, ==it recommends someone else's.==",
-             "sub": "Product pages that answer questions. Structured data. Real reviews."}]))
+Which one should we go deeper on next week? Tell us in the comments.""",
+    slides=[{"kind": "stat", "eyebrow": "Softnear since 2018", "big": "72 hrs", "title": "to onboard a dedicated developer",
+             "body": "500+ mobile app projects. 4.8 on Clutch. NDA on every engagement."}]))
 
 # ======================= Facebook =======================
 add(dict(id="fb-tue-emi", day="tue", platform="facebook", type="post", pair=("S2", "I3"), pillar="Buyer pain + fix",
