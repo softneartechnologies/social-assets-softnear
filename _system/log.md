@@ -74,3 +74,32 @@ Extra Hindi/English reels had been added on top of the week of 2026-11-09 (every
 - FB Thu · S8xI1 · Offer · "Sir, where is my loan?" AI drafts the reply, your team approves · AGENT · PostDesk 58
 - IG Fri · S10xI2 · Buyer pain + fix (Teach) · #14 The Callout · parents Google you first: 4 coaching SEO checks + net & water · GOOGLE · PostDesk 59
 - FB Sat · S13xI5 · Offer · small software firm/agency: 72 hours, 7-day trial, 500+ projects, 4.8 Clutch · TRIAL · PostDesk 60
+
+## Week of 2026-11-30 (W49) · five accounts, 34 posts (FB Mon held by #31)
+
+Research first (`2026-11/week-11-30/research.md`). Pairs: S9xI8 Cyber Monday checkout · S1xI2 DPDP consent · S2xI3 RBI "will my EMI change?" · S8xI6 wedding-venue WhatsApp · S10xI8 AI-assistant search. Reels: music cut only, voiceovers pending (Bloom out of credits).
+
+- LI Mon · S9xI8 · Buyer pain + fix · F19 · 57% of Cyber Monday sales on a phone, 4 checkout fixes · CHECKOUT · #61
+- LI Tue · S8xI6 · Buyer pain + fix · F12 · wedding season, AI drafts WhatsApp replies, team approves · VENUE · #62
+- LI Wed · S10xI8 · Buyer pain + fix · F9 · AI-assistant visits +670%, 3 things that make a store readable · FOUND · #63
+- LI Thu · S2xI3 · How we build · F11 (scenario) · 6-slide doc: loan screen for the RBI weekend · EMI · #64
+- LI Fri · S1xI2 · Offer · F3 · admission form becomes a consent record by 13 May 2027 · CONSENT · #65
+- LI Sat · none · Proof · F16 · 500+ apps vs the first bad day after launch · – · #66
+- LI Sun · S9xI8 · Offer · reel #23 (EN VO pending) · 3 checkout fixes video · CHECKOUT · #67
+- IG Mon · S8xI6 · Buyer pain + fix · #17 Head To Head reel · first reply wins the wedding · VENUE · #68
+- IG Tue · S10xI8 · Buyer pain + fix · #24 The Reveal reel · ChatGPT picks stores now · FOUND · #69
+- IG Wed · S2xI3 · Buyer pain + fix · #16 Verbatim Question reel · "Will my EMI change?" · EMI · #70
+- IG Thu · S1xI2 · Teach · carousel (8) · DPDP checklist for school portals · CONSENT · #71
+- IG Fri · S9xI8 · Offer · #23 The Statistic reel · 57% on a phone, 3 checkout fixes · CHECKOUT · #72
+- IG Sat · S1xI2 · Offer · single · 13 May 2027, is your portal ready? · CONSENT · #73
+- IG Sun · none · Proof · stat card · since 2018, 72-hour onboarding; ask what to cover next · – · #74
+- FB Tue · S2xI3 · Buyer pain + fix · RBI meets this week · EMI · #75
+- FB Wed · S1xI2 · Buyer pain + fix · enquiry form needs a parent's consent · CONSENT · #76
+- FB Thu · S9xI8 · Buyer pain + fix · checkout reel · CHECKOUT · #77
+- FB Fri · S8xI6 · Offer · venue reel · VENUE · #78
+- FB Sat · S10xI8 · Buyer pain + fix · AI-search reel · FOUND · #79
+- FB Sun · S2xI3 · Offer · after the RBI decision: app or phone? · EMI · #80
+- Threads Mon-Sun · S2xI3 RBI question (#81) · S1xI2 DPDP data map (#82) · S9xI8 cheap-phone checkout test, image (#83) · S8xI6 which enquiry most, image, DM VENUE (#84) · S10xI8 AI search = SEO without shortcuts, DM FOUND (#85) · none: what "done" looks like (#86) · none: what you'd cut from v1 (#87)
+- LI personal Mon-Sun · A8 "it should be simple" (#88) · A5 smaller v1 (#89) · A6 AI agents and what got cheap, Vembu ref (#90) · A4 trial week, P.S. S13 (#91) · A1 trust from boring promises (#92) · A9 white-label, P.S. S13 (#93) · F4 NEEDS STORY (#94)
+
+Tracking problems (insights 2026-11-27): LinkedIn 401 (token needs rw_organization_admin + r_organization_social, 13 posts); Facebook (#10) needs read_insights + pages_read_engagement (7) and (#100) insights field (3); Instagram needs instagram_manage_insights (1). 0 leads recorded.

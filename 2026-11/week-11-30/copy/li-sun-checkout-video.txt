@@ -2,7 +2,7 @@
 
 If your store had a quieter Cyber Monday than you hoped, the checkout is the first place to look, before the ad budget.
 
-Three fixes in this 20-second video:
+Three fixes in this short video:
 1. Guest checkout, no forced account
 2. Address autocomplete, less typing on a small screen
 3. The full price, delivery included, shown early

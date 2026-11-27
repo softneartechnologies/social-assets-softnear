@@ -4,6 +4,6 @@ The RBI's policy committee meets from 2 to 4 December, and the decision is due o
 
 A good loan app answers that on the loan screen. Fixed or floating. The next EMI date and amount. What changes, and from when. Then one in-app message, sent only once your rates are updated in the loan system.
 
-We build loan app features like this, so your support team keeps the hardship cases instead of 200 copies of the same question.
+We build loan app features like this, so your support team keeps the hardship cases instead of answering the same question all weekend.
 
 #fintechindia #loanapp #nbfc

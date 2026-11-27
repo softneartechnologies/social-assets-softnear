@@ -298,7 +298,7 @@ add(dict(id="li-sun-checkout-video", day="sun", platform="linkedin", type="reel"
 
 If your store had a quieter Cyber Monday than you hoped, the checkout is the first place to look, before the ad budget.
 
-Three fixes in this 20-second video:
+Three fixes in this short video:
 1. Guest checkout, no forced account
 2. Address autocomplete, less typing on a small screen
 3. The full price, delivery included, shown early
@@ -341,7 +341,7 @@ The RBI's policy committee meets from 2 to 4 December, and the decision is due o
 
 A good loan app answers that on the loan screen. Fixed or floating. The next EMI date and amount. What changes, and from when. Then one in-app message, sent only once your rates are updated in the loan system.
 
-We build loan app features like this, so your support team keeps the hardship cases instead of 200 copies of the same question."""))
+We build loan app features like this, so your support team keeps the hardship cases instead of answering the same question all weekend."""))
 
 add(dict(id="ig-thu-carousel-dpdp", day="thu", platform="instagram", type="carousel", pair=("S1", "I2"), pillar="Buyer pain + fix (Teach)",
     hook="Job B caption · cover 'Your admission form needs consent'", angle="DPDP checklist for school and coaching websites (13 May 2027)", keyword="CONSENT", lang="english", src=["dpdp"],
