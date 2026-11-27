@@ -1,0 +1,7 @@
+Before we quote on any software project, we ask one question. What does "done" look like?
+
+We don't mean the 40-item feature list from the brief, which nearly always grows. We mean the exact moment on launch day, say 10 am on a Monday, when the client opens the app and says "yes, this works".
+
+Founders, what's yours?
+
+#softwaredevelopment

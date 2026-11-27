@@ -1,0 +1,22 @@
+The most expensive sentence I hear on a new software project is "it should be simple".
+
+It's always said kindly. Nobody means harm by it. And it skips the one thing that decides the budget: what "done" looks like.
+
+I've been building software since 2018, for startups, agencies and enterprises in India, the USA, the UK and Europe. I'm convinced most projects that go over don't fail on bad code. They fail because two people agreed on a sentence that meant different things to each of them.
+
+"Users can log in." With what? Email, phone OTP, Google? What happens on the fifth wrong password? Who resets it?
+
+"Simple" hides about twenty decisions like that. Each one is cheap to make in a meeting and expensive to discover in week six.
+
+So I now treat "it should be simple" the way a doctor treats "it's probably nothing". Not as a reason to relax. As a reason to ask a few more questions.
+
+Three that do most of the work:
+1. Who is the first user, by name or by job title?
+2. What is the one thing they must be able to do on day one?
+3. How will we both know it's finished?
+
+If we can't answer the third one together, we're not ready to estimate yet.
+
+What's the sentence on your projects that sounds harmless and costs the most?
+
+#softwaredevelopment

@@ -1,0 +1,26 @@
+57% of last year's Cyber Monday sales in the US were made on a phone, and today is Cyber Monday again.
+
+When we look at a store's checkout, the first thing we do is buy from it on a phone. Most stores are built and tested on a laptop, then bought from with one thumb.
+
+Turns out the numbers were measured already:
+
+→ 57% of US Cyber Monday 2025 online sales were on mobile (Adobe)
+→ about 70% of carts are abandoned before payment (Baymard, 50 studies)
+→ extra costs shown late are the top reason shoppers quit at checkout (Baymard)
+
+So the leak is rarely the ads. It's the last four screens.
+
+What we change first on a phone checkout, in this order:
+
+1. Guest checkout on, account creation after payment
+2. Address autocomplete and the right keyboard for each field
+3. Delivery charge and full price visible before the payment step
+4. UPI, wallets and card on one screen for Indian stores; Apple Pay and Shop Pay for US stores
+
+None of it needs a redesign of the store. It needs someone to buy from it on a cheap Android phone on mobile data and write down every moment they hesitate.
+
+If you run a Shopify or D2C store, which step on your checkout loses the most people?
+
+P.S. If you'd like a second pair of eyes on it, DM us CHECKOUT for a free 20-minute call. The link to our UI/UX page is in the first comment.
+
+#ecommerce #Shopify

@@ -1,0 +1,18 @@
+
+BEAT SHEET  ·  74 words  ·  ~26.9s at 165 wpm  ·  target 30.0s
+========================================================================
+  0:00.0   2.9s  HOOK    Will my EMI change? Your app should say.
+  0:02.9   2.5s          RBI decides on the fourth of December.
+  0:05.5   3.6s          If your app can't answer, borrowers call you that weekend.
+  0:09.1   5.1s  MID     Put the answer on the loan screen. Fixed or floating, next EMI, what changes.
+                         ^ 5.1s on one beat
+  0:14.2   4.4s          Send one in-app message before they ask, once your rates are updated.
+                         ^ 4.4s on one beat
+  0:18.6   3.6s          Your support team keeps the real cases. Hardship, disputes, restructuring.
+  0:22.2   4.7s  CTA     Comment EMI. At Softnear, we build loan apps that answer before borrowers ask.
+                         ^ 4.7s on one beat
+------------------------------------------------------------------------
+  - Beat(s) 4, 5, 7 run past 4s. Either split the line or change what is on screen inside it. A static frame is where people leave.
+  - Loops: the last beat repeats "emi" from the hook. Second watches are free reach.
+  - 3.1s under target. Either add 8 words or shoot it short. Short is usually right.
+

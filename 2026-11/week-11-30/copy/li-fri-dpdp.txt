@@ -1,0 +1,23 @@
+In 2026, a school's online admission form was a lead form.
+
+By 13 May 2027, it's a consent record.
+
+That's the date most of the DPDP Rules 2025 start to apply: notices, consent, security safeguards, breach reporting to the Data Protection Board, and rule 10, verifiable consent from a parent before processing a child's personal data. The Consent Manager rule already applied from 13 November 2026.
+
+For schools, coaching institutes and ed-tech platforms, almost every student is a child under the Act. And student data lives in more places than anyone lists: the admission form, the fee portal, the parent app, the WhatsApp group, the spreadsheet the counsellor exports every evening.
+
+The legal review is your lawyer's job. The software work is ours, and it's more concrete than it sounds:
+
+1. A plain notice on every form that collects data, in the language parents read
+2. A parent consent step that is recorded, with a date and a way to withdraw it
+3. Collect less: drop the fields nobody uses
+4. Access by role, so a counsellor doesn't see fee records
+5. A log, so you can tell the Board what happened if something leaks
+
+Five and a half months is enough to do this properly, if the portal work starts in December and not in April.
+
+Schools and ed-tech teams: which system holds the most student data that nobody has mapped yet?
+
+P.S. DM us CONSENT for a free 20-minute call and a cost and timeline estimate for the portal work. Link in the first comment.
+
+#DPDP #edtech

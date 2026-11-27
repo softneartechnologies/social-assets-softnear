@@ -1,0 +1,549 @@
+{
+ "handle": "@official_softnear",
+ "posts": [
+  {
+   "id": "reel-venue",
+   "platform": "instagram",
+   "format": "reel",
+   "seconds_per_slide": 3.2,
+   "music": "warm",
+   "slides": [
+    {
+     "kind": "statement",
+     "eyebrow": "Wedding venues & hotels",
+     "title": "Form vs WhatsApp. ==First reply wins.==",
+     "sub": "Wedding season is on."
+    },
+    {
+     "kind": "statement",
+     "eyebrow": "The enquiry",
+     "title": "\"Is 12 December free?\" ==Again.==",
+     "sub": "Date, guests, rooms, parking. All day."
+    },
+    {
+     "kind": "statement",
+     "eyebrow": "What AI does",
+     "title": "Checks the calendar. ==Drafts the reply.==",
+     "sub": "Date, hall, capacity, rooms."
+    },
+    {
+     "kind": "statement",
+     "eyebrow": "The guardrail",
+     "title": "Rates and holds: ==your team approves.==",
+     "sub": "Nothing is promised without you."
+    },
+    {
+     "kind": "statement",
+     "eyebrow": "Your team",
+     "title": "Keeps the ==site visits.==",
+     "sub": "And the calls that close the booking."
+    },
+    {
+     "kind": "cta",
+     "eyebrow": "AI automations",
+     "title": "Comment ==VENUE==",
+     "body": "Free 20-minute call on your WhatsApp enquiries.",
+     "button": "Comment VENUE"
+    }
+   ]
+  },
+  {
+   "id": "reel-aisearch",
+   "platform": "instagram",
+   "format": "reel",
+   "seconds_per_slide": 3.2,
+   "music": "drive",
+   "slides": [
+    {
+     "kind": "statement",
+     "eyebrow": "Online stores & D2C",
+     "title": "ChatGPT picks stores now. ==Can it read yours?==",
+     "sub": "Shoppers ask AI before they buy."
+    },
+    {
+     "kind": "stat",
+     "eyebrow": "Cyber Monday 2025",
+     "big": "+670%",
+     "title": "visits from AI assistants",
+     "body": "To US retail sites, year on year. Source: Adobe."
+    },
+    {
+     "kind": "statement",
+     "eyebrow": "Fix 1",
+     "title": "Product pages that ==answer questions.==",
+     "sub": "Size, material, delivery, returns."
+    },
+    {
+     "kind": "statement",
+     "eyebrow": "Fix 2",
+     "title": "Structured data ==on every product.==",
+     "sub": "Price, stock and reviews a machine can read."
+    },
+    {
+     "kind": "statement",
+     "eyebrow": "Fix 3",
+     "title": "Get ==mentioned elsewhere.==",
+     "sub": "Reviews, guides and lists AI already trusts."
+    },
+    {
+     "kind": "cta",
+     "eyebrow": "SEO for online stores",
+     "title": "Comment ==FOUND==",
+     "body": "Free 20-minute call: how your store shows up on Google and in AI search.",
+     "button": "Comment FOUND"
+    }
+   ]
+  },
+  {
+   "id": "reel-emi",
+   "platform": "instagram",
+   "format": "reel",
+   "seconds_per_slide": 3.2,
+   "music": "uplift",
+   "slides": [
+    {
+     "kind": "statement",
+     "eyebrow": "Lenders & loan apps",
+     "title": "\"Will my ==EMI change?==\"",
+     "sub": "RBI decides on 4 December."
+    },
+    {
+     "kind": "statement",
+     "eyebrow": "The weekend after",
+     "title": "The question lands ==on Saturday.==",
+     "sub": "Calls, WhatsApp, branch visits."
+    },
+    {
+     "kind": "statement",
+     "eyebrow": "Fix 1",
+     "title": "Answer it ==on the loan screen.==",
+     "sub": "Fixed or floating. Next EMI. What changes."
+    },
+    {
+     "kind": "statement",
+     "eyebrow": "Fix 2",
+     "title": "One message, ==before they ask.==",
+     "sub": "Sent once your rates are updated."
+    },
+    {
+     "kind": "statement",
+     "eyebrow": "Your team",
+     "title": "Support keeps ==the real cases.==",
+     "sub": "Hardship, disputes, restructuring."
+    },
+    {
+     "kind": "cta",
+     "eyebrow": "Loan app development",
+     "title": "Comment ==EMI==",
+     "body": "Free 20-minute call on your loan app.",
+     "button": "Comment EMI"
+    }
+   ]
+  },
+  {
+   "id": "reel-checkout",
+   "platform": "instagram",
+   "format": "reel",
+   "seconds_per_slide": 3.2,
+   "music": "drive",
+   "slides": [
+    {
+     "kind": "statement",
+     "eyebrow": "Online stores & Shopify",
+     "title": "57% of Cyber Monday sales ==were on a phone.==",
+     "sub": "Source: Adobe, 2025."
+    },
+    {
+     "kind": "statement",
+     "eyebrow": "The leak",
+     "title": "7 in 10 carts ==never pay.==",
+     "sub": "Baymard: 70% cart abandonment."
+    },
+    {
+     "kind": "statement",
+     "eyebrow": "Fix 1",
+     "title": "Guest checkout. ==No forced account.==",
+     "sub": "Let them pay first."
+    },
+    {
+     "kind": "statement",
+     "eyebrow": "Fix 2",
+     "title": "Address ==autocomplete.==",
+     "sub": "Less typing on a small screen."
+    },
+    {
+     "kind": "statement",
+     "eyebrow": "Fix 3",
+     "title": "Show the ==full price early.==",
+     "sub": "Surprise costs kill sales."
+    },
+    {
+     "kind": "cta",
+     "eyebrow": "Checkout UX design",
+     "title": "Comment ==CHECKOUT==",
+     "body": "Free 20-minute call on your Shopify checkout.",
+     "button": "Comment CHECKOUT"
+    }
+   ]
+  },
+  {
+   "id": "li-mon-checkout",
+   "platform": "linkedin",
+   "format": "image",
+   "slides": [
+    {
+     "kind": "headline",
+     "eyebrow": "Online stores & Shopify",
+     "title": "57% of Cyber Monday sales ==were on a phone.==",
+     "sub": "Is your checkout built for one thumb?",
+     "chips": [
+      "Guest checkout",
+      "Address autocomplete",
+      "?Full price early"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "li-tue-venue",
+   "platform": "linkedin",
+   "format": "image",
+   "slides": [
+    {
+     "kind": "headline",
+     "eyebrow": "Wedding venues & hotels",
+     "title": "\"Is 12 December free?\" ==Again.==",
+     "sub": "AI checks your calendar and drafts the reply. Your team approves rates and holds.",
+     "chips": [
+      "Reads WhatsApp",
+      "Checks the calendar",
+      "?Your team approves"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "li-wed-aisearch",
+   "platform": "linkedin",
+   "format": "image",
+   "slides": [
+    {
+     "kind": "headline",
+     "eyebrow": "Online stores & D2C",
+     "title": "Shoppers ask ==ChatGPT== first.",
+     "sub": "Visits from AI assistants to US stores: +670% on Cyber Monday 2025 (Adobe).",
+     "chips": [
+      "Answer-first product pages",
+      "Structured data",
+      "?Mentions AI trusts"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "li-thu-emi",
+   "platform": "linkedin",
+   "format": "carousel",
+   "slides": [
+    {
+     "kind": "headline",
+     "eyebrow": "Lenders & loan apps",
+     "title": "\"Will my ==EMI change?==\"",
+     "sub": "RBI decides on 4 December. Your app should answer before support does.",
+     "chips": [
+      "Fixed or floating",
+      "Next EMI",
+      "?What changes"
+     ]
+    },
+    {
+     "kind": "point",
+     "eyebrow": "Screen 1",
+     "title": "Say ==fixed or floating== on the loan card",
+     "body": "In plain words, right where the borrower looks first."
+    },
+    {
+     "kind": "point",
+     "eyebrow": "Screen 2",
+     "title": "Show the ==next EMI==, date and amount",
+     "body": "And a clear line when it is about to change."
+    },
+    {
+     "kind": "point",
+     "eyebrow": "Screen 3",
+     "title": "If it changes: ==new EMI or new tenure==",
+     "body": "From which date, and what the borrower can choose."
+    },
+    {
+     "kind": "point",
+     "eyebrow": "Message",
+     "title": "One message, ==after rates update==",
+     "body": "Never before your loan system has the new numbers."
+    },
+    {
+     "kind": "cta",
+     "eyebrow": "Loan app development",
+     "title": "DM us ==EMI==",
+     "body": "Free 20-minute call on your loan app. Link in the first comment.",
+     "button": "DM EMI"
+    }
+   ]
+  },
+  {
+   "id": "li-fri-dpdp",
+   "platform": "linkedin",
+   "format": "image",
+   "slides": [
+    {
+     "kind": "headline",
+     "eyebrow": "Schools, coaching & ed-tech",
+     "title": "Your admission form is now ==a consent record.==",
+     "sub": "DPDP Rules: notice, consent and parental consent apply from 13 May 2027.",
+     "chips": [
+      "Plain notice",
+      "Parent consent, recorded",
+      "?Collect less"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "li-sat-proof",
+   "platform": "linkedin",
+   "format": "image",
+   "slides": [
+    {
+     "kind": "stat",
+     "eyebrow": "Softnear since 2018",
+     "big": "500+",
+     "title": "mobile app projects delivered",
+     "body": "4.8 on Clutch. NDA on every engagement. A reply within one business day."
+    }
+   ]
+  },
+  {
+   "id": "ig-thu-carousel-dpdp",
+   "platform": "instagram",
+   "format": "carousel",
+   "slides": [
+    {
+     "kind": "headline",
+     "eyebrow": "Schools & coaching institutes",
+     "title": "Your admission form ==needs consent==",
+     "sub": "India's DPDP Rules apply from 13 May 2027. Start with the website."
+    },
+    {
+     "kind": "statement",
+     "eyebrow": "Why it matters",
+     "title": "Most of your students are ==children under the law.==",
+     "sub": "Rule 10: verifiable consent from a parent before you process their data."
+    },
+    {
+     "kind": "point",
+     "eyebrow": "Check 1",
+     "title": "A ==plain notice== on every form",
+     "body": "What you collect, why, and who to contact. In the language parents read."
+    },
+    {
+     "kind": "point",
+     "eyebrow": "Check 2",
+     "title": "Parent consent, ==recorded==",
+     "body": "A real consent step with a date, and a way to withdraw it later."
+    },
+    {
+     "kind": "point",
+     "eyebrow": "Check 3",
+     "title": "Collect ==less==",
+     "body": "Drop the fields nobody uses. Less data, less to protect."
+    },
+    {
+     "kind": "point",
+     "eyebrow": "Check 4",
+     "title": "Access ==by role==",
+     "body": "A counsellor doesn't need fee records. A teacher doesn't need Aadhaar numbers."
+    },
+    {
+     "kind": "list",
+     "eyebrow": "Screenshot this",
+     "title": "DPDP checklist for your portal",
+     "items": [
+      {
+       "text": "Plain notice on every form"
+      },
+      {
+       "text": "Parent consent, recorded and withdrawable"
+      },
+      {
+       "text": "Collect less data"
+      },
+      {
+       "text": "Access by role"
+      },
+      {
+       "text": "A log of who saw what"
+      }
+     ],
+     "highlight": 1
+    },
+    {
+     "kind": "cta",
+     "eyebrow": "Web development for education",
+     "title": "Comment ==CONSENT==",
+     "body": "Free 20-minute call on your school website, portal or parent app.",
+     "button": "Comment CONSENT"
+    }
+   ]
+  },
+  {
+   "id": "ig-sat-venue-offer",
+   "platform": "instagram",
+   "format": "image",
+   "slides": [
+    {
+     "kind": "headline",
+     "eyebrow": "Wedding venues & hotels",
+     "title": "Reply first. ==Win the booking.==",
+     "sub": "AI drafts every WhatsApp enquiry reply. Your team approves rates and date holds.",
+     "chips": [
+      "Date free?",
+      "Guests & rooms",
+      "?You approve"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ig-sun-aisearch-card",
+   "platform": "instagram",
+   "format": "image",
+   "slides": [
+    {
+     "kind": "statement",
+     "eyebrow": "AI search for online stores",
+     "title": "If AI can't read your store, ==it recommends someone else's.==",
+     "sub": "Product pages that answer questions. Structured data. Real reviews."
+    }
+   ]
+  },
+  {
+   "id": "fb-tue-emi",
+   "platform": "facebook",
+   "format": "image",
+   "slides": [
+    {
+     "kind": "headline",
+     "eyebrow": "Loan businesses & NBFCs",
+     "title": "\"Will my EMI change?\" ==Answer it in the app.==",
+     "sub": "RBI decides on 4 December. Show the answer before they call.",
+     "chips": [
+      "Fixed or floating",
+      "Next EMI",
+      "?What changes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fb-wed-dpdp",
+   "platform": "facebook",
+   "format": "image",
+   "slides": [
+    {
+     "kind": "headline",
+     "eyebrow": "Schools & coaching centres",
+     "title": "Your enquiry form needs ==a parent's consent.==",
+     "sub": "India's DPDP Rules apply from 13 May 2027. Fix the form now, not in April.",
+     "chips": [
+      "Short notice",
+      "Consent saved",
+      "?Fewer fields"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fb-sun-emi-offer",
+   "platform": "facebook",
+   "format": "image",
+   "slides": [
+    {
+     "kind": "headline",
+     "eyebrow": "Lenders & NBFCs",
+     "title": "Did your app answer, ==or did your phone ring?==",
+     "sub": "Get the loan screen ready before the next RBI meeting in February.",
+     "chips": [
+      "Fixed or floating",
+      "Next EMI",
+      "?One clear message"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "th-wed-checkout",
+   "platform": "instagram",
+   "format": "image",
+   "slides": [
+    {
+     "kind": "statement",
+     "eyebrow": "The 10-minute checkout test",
+     "title": "Buy from your own store ==on a cheap phone.==",
+     "sub": "Mobile data. One thumb. Write down every pause."
+    }
+   ]
+  },
+  {
+   "id": "th-thu-venue",
+   "platform": "instagram",
+   "format": "image",
+   "slides": [
+    {
+     "kind": "list",
+     "eyebrow": "Wedding season on WhatsApp",
+     "title": "Which one does your team ==type most?==",
+     "items": [
+      {
+       "text": "\"Is 12 December free?\""
+      },
+      {
+       "text": "\"How many guests does the lawn take?\""
+      },
+      {
+       "text": "\"Do you have 20 rooms?\""
+      },
+      {
+       "text": "\"Is parking included?\""
+      }
+     ],
+     "highlight": 0
+    }
+   ]
+  },
+  {
+   "id": "lp-mon-scope",
+   "platform": "linkedin",
+   "format": "image",
+   "slides": [
+    {
+     "kind": "statement",
+     "eyebrow": "A note from our co-founder",
+     "title": "\"It should be simple\" ==is the most expensive sentence== in software.",
+     "sub": "It hides twenty decisions nobody has made yet."
+    }
+   ]
+  },
+  {
+   "id": "lp-thu-trial",
+   "platform": "linkedin",
+   "format": "image",
+   "slides": [
+    {
+     "kind": "statement",
+     "eyebrow": "A note from our co-founder",
+     "title": "Five days of real commits ==beat three interviews.==",
+     "sub": "A real ticket on day 1. The first pull request by day 3."
+    }
+   ]
+  }
+ ]
+}

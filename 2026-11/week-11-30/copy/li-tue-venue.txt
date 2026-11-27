@@ -1,0 +1,24 @@
+Between 21 November and 15 December, India is expected to host around 52 lakh weddings (CAIT's estimate). If you run a banquet hall, a resort or a wedding hotel, you already know what that looks like on WhatsApp.
+
+"Is 12 December free?"
+"How many guests does the lawn take?"
+"Do you have 20 rooms for the family?"
+"Is parking included?"
+
+The same five questions, from dozens of families, at 11 at night.
+
+You're allowed to stop typing those answers by hand.
+
+Not by handing your bookings to a chatbot. The version we'd build for a venue is quieter than that. An AI agent reads the WhatsApp message, checks your booking calendar and hall capacity, and drafts the reply. Someone on your team reads it and taps send.
+
+Anything that commits you stays with a person: a rate, a discount, a date hold, a deposit. The agent never blocks a date on its own.
+
+Your sales team keeps what actually closes a wedding booking: the site visit, the call with the family, the negotiation.
+
+The couple who asked at 11 pm gets an answer before they ask the next venue. That's most of the advantage in peak season.
+
+Venue and hotel owners: which enquiry does your team answer most often in December?
+
+P.S. DM us VENUE for a free 20-minute call on your WhatsApp enquiries. Link in the first comment.
+
+#hospitality #AIautomation

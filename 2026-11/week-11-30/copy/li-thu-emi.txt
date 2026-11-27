@@ -1,0 +1,23 @@
+It's Friday night, 4 December. A borrower has just read a headline about the RBI's decision and opens your loan app.
+
+They want one answer: will my EMI change?
+
+If the app shows only the outstanding amount and a "Pay now" button, they'll call your support line on Saturday. So will a lot of other people.
+
+The RBI's Monetary Policy Committee meets from 2 to 4 December. Whatever it decides, the questions land on lenders, not on the RBI.
+
+It's a small product decision with a big support cost. This is how we'd design the loan screen for that weekend, screen by screen in the slides:
+
+1. Fixed or floating, in plain words, on the loan card itself
+2. The next EMI date and amount, and whether it is about to change
+3. If it changes: the new EMI or the new tenure, and from which date
+4. One in-app message, sent once your rates are actually updated, never before
+5. A "talk to us" path that goes straight to a person for hardship or restructuring
+
+None of this needs AI or a new platform. It needs the loan system's rate data to reach the app the same day, and a screen designed for a worried person rather than for a dashboard demo.
+
+If you're on a lending product or ops team: what does your app show a borrower the day after a rate decision?
+
+P.S. DM us EMI for a free 20-minute call on your loan app. Link in the first comment.
+
+#fintech #lending

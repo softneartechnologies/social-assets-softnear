@@ -1,0 +1,18 @@
+I tell almost every founder the same unpopular thing in the first call: version one should be smaller than you want it to be.
+
+It's not what anyone wants to hear from the team they're about to pay. A smaller first version sounds like a smaller project.
+
+But the products that grow are rarely the ones that launched everything at once. They're usually the ones that shipped the one flow that mattered, watched real people use it, and paid for the second version with what they learned from the first.
+
+The big launch has a hidden cost. Every feature in it is a guess, and every guess has to be built, tested and maintained before a single user has said whether they want it.
+
+What I ask instead:
+- Which single action, if it works, proves the product is worth more money?
+- What can be done by a person, by hand, for the first 50 users?
+- What would you be embarrassed not to have, versus what would just be nice?
+
+The answer to the first question is version one. The rest is a list for later.
+
+Founders who launched small: what did you cut that you never ended up building at all?
+
+#startups #MVP

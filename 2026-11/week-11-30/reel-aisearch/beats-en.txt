@@ -1,0 +1,17 @@
+
+BEAT SHEET  ·  73 words  ·  ~26.6s at 165 wpm  ·  target 30.0s
+========================================================================
+  0:00.0   2.9s  HOOK    ChatGPT picks stores now. You could lose yours.
+  0:02.9   6.2s          Last Cyber Monday, visits from AI assistants to US stores went up six hundred and seventy percent.
+                         ^ 6.2s on one beat
+  0:09.1   3.6s          Write product pages that answer real questions. Size, delivery, returns.
+  0:12.7   3.6s  MID     Add structured data, so price, stock and reviews are readable.
+  0:16.4   4.4s          And get mentioned on the sites AI already trusts. Reviews, guides, lists.
+                         ^ 4.4s on one beat
+  0:20.7   5.8s  CTA     Comment FOUND. At Softnear, we make stores easy to find, on Google and in AI answers.
+                         ^ 5.8s on one beat
+------------------------------------------------------------------------
+  - Beat(s) 2, 5, 6 run past 4s. Either split the line or change what is on screen inside it. A static frame is where people leave.
+  - Loops: the last beat repeats "stores" from the hook. Second watches are free reach.
+  - 3.5s under target. Either add 9 words or shoot it short. Short is usually right.
+

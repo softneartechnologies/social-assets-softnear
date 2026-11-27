@@ -1,0 +1,19 @@
+
+BEAT SHEET  ·  72 words  ·  ~26.2s at 165 wpm  ·  target 30.0s
+========================================================================
+  0:00.0   3.3s  HOOK    Form or WhatsApp? The first reply wins the wedding.
+                         ^ hook runs 3.3s, past the 3s mark
+  0:03.3   5.8s          Is the twelfth free? Guests? Rooms? Parking? All day long. And couples book whoever replies first.
+                         ^ 5.8s on one beat
+  0:09.1   3.3s          AI checks your booking calendar and drafts the reply.
+  0:12.4   4.0s  MID     Rates and date holds? Your team approves before anything is sent.
+  0:16.4   4.7s          Your team keeps the site visits, and the calls that close the booking.
+                         ^ 4.7s on one beat
+  0:21.1   5.1s  CTA     Comment VENUE. At Softnear, we build AI that drafts the reply while you're busy.
+                         ^ 5.1s on one beat
+------------------------------------------------------------------------
+  - Beat 1 takes 3.3s to say. Cut it to 8 words or fewer, or the hook lands after the decision has been made.
+  - Beat(s) 2, 5, 6 run past 4s. Either split the line or change what is on screen inside it. A static frame is where people leave.
+  - Loops: the last beat repeats "reply" from the hook. Second watches are free reach.
+  - 3.8s under target. Either add 10 words or shoot it short. Short is usually right.
+

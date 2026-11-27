@@ -1,0 +1,17 @@
+Picture two agencies building the same app for the same client, with the same outside development partner.
+
+Agency A gets asked in month three, "who actually wrote this?" and has to explain, apologise and rebuild some trust.
+
+Agency B never gets asked, because the code, the commits, the documentation and the handover all look like the agency's own work. The partner joins standups under the agency's name and talks to the client the way the agency would.
+
+The code could be identical. The client relationship isn't.
+
+I've believed for a long time that an agency should never have to explain to its client who wrote the code. Not because anything is being hidden. The agency owns the relationship, the quality and the result, so the work should feel like theirs from the first commit to the last.
+
+That shapes how a white-label team has to behave: your naming conventions, your tools, your tone with the client, an NDA before anything starts, and a handover that leaves nothing that needs explaining.
+
+Agency owners: what's the one thing an outside dev team did that made your client notice them?
+
+P.S. We work this way for agencies at Softnear: white-label development, QA and SEO under your name. Link in the first comment.
+
+#agencies #whitelabel

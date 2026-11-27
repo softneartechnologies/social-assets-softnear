@@ -1,0 +1,19 @@
+This month I've seen two answers to "what do AI coding agents mean for software teams?", and I don't think either is right.
+
+Answer one: AI writes the code now, so you need far fewer engineers. Sridhar Vembu said publicly in October that AI could soon out-code most programmers, and plenty of founders took that as a hiring plan.
+
+Answer two: nothing changes, AI is autocomplete with good marketing.
+
+Both miss where the cost of software actually sits.
+
+Writing code has become cheaper. But writing code was never the expensive part of a project. The expensive part was deciding what to build, finding out what the client actually meant, and fixing the thing that worked in the demo and broke in production.
+
+None of that got cheaper. Some of it got harder, because a team can now produce a lot of plausible code very quickly, and somebody still has to read it, question it and own it.
+
+So the people I value more this year are the ones who can say "this is the wrong feature" before anyone writes it, and the ones who review generated code like it was written by a confident stranger.
+
+AI belongs where a task repeats. Judgement doesn't repeat, so it stays with people.
+
+If you lead an engineering team: what has AI made cheaper for you, and what has it made more expensive?
+
+#AI #softwareengineering

@@ -1,0 +1,19 @@
+
+BEAT SHEET  ·  66 words  ·  ~24.0s at 165 wpm  ·  target 30.0s
+========================================================================
+  0:00.0   4.4s  HOOK    Fifty-seven percent of Cyber Monday sales were lost or won on phones.
+                         ^ hook runs 4.4s, past the 3s mark
+                         ^ 4.4s on one beat
+  0:04.4   4.4s          Seven out of ten shoppers add to cart. And leave without paying.
+                         ^ 4.4s on one beat
+  0:08.7   3.6s  MID     Let them check out as a guest. No forced account.
+  0:12.4   3.3s          Autocomplete the address. Less typing on a small screen.
+  0:15.6   4.0s          Show delivery and the full price early. Surprise costs kill sales.
+  0:19.6   4.4s  CTA     Comment CHECKOUT. At Softnear, we design checkouts people finish on a phone.
+                         ^ 4.4s on one beat
+------------------------------------------------------------------------
+  - Beat 1 takes 4.4s to say. Cut it to 8 words or fewer, or the hook lands after the decision has been made.
+  - Beat(s) 1, 2, 6 run past 4s. Either split the line or change what is on screen inside it. A static frame is where people leave.
+  - No loop. The last beat shares no word with the hook, so the video ends flat. Echoing one word from beat 1 is the cheapest replay you get.
+  - 6.0s under target. Either add 16 words or shoot it short. Short is usually right.
+

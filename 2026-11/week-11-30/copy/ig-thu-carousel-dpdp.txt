@@ -1,0 +1,11 @@
+Your school's admission form needs a parent's consent by 13 May 2027.
+
+That's when most of India's DPDP Rules 2025 apply, including rule 10: verifiable consent from a parent before you process a child's data. For a school, a coaching institute or an ed-tech app, that's almost every student under 18.
+
+Inside is a 5-point DPDP compliance checklist for your website, fee portal and school management software, written for your next meeting with the IT team.
+
+Ask your lawyer about the law. Ask your developer about the forms.
+
+Comment CONSENT and we'll set up a free 20-minute call on your portal.
+
+#dpdp #schoolmanagement #coachinginstitute

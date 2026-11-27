@@ -1,0 +1,15 @@
+In {{story: year}}, we lost {{story: what was lost: a client, a deadline, a month of work}} on a project I still think about.
+
+{{story: two or three lines on what happened, with no client name. What did the client expect, what did we deliver, when did you realise it had gone wrong?}}
+
+The code wasn't the problem. {{story: what the real cause was, in one sentence. e.g. we estimated before agreeing what done looked like}}
+
+What we changed afterwards:
+
+{{story: the one rule you introduced because of it, and that you still follow today}}
+
+I don't tell this story because it's comfortable. I tell it because almost every rule we work by now came from a week like that one.
+
+Founders: which rule in your company exists because of one bad project?
+
+#founders

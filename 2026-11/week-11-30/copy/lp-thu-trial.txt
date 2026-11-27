@@ -1,0 +1,18 @@
+A CV, a take-home test and three interviews tell you less about a developer than five days of real commits.
+
+The interview loop measures how well someone interviews. A week in your codebase measures how they work: whether they ask before they build, how small their first pull request is, what they say in standup when they're stuck.
+
+That's why I believe in trial weeks over long hiring loops, especially for a startup that is one engineer short and losing a sprint every week the seat stays empty.
+
+The way I'd run one:
+- Day 1: a real ticket from the backlog, not a puzzle
+- Day 3: read the first pull request together
+- Day 5: ask the rest of the team one question, "do you want to keep working with this person?"
+
+If the answer is no, you've lost a week. If you hire wrong after a six-week loop, you've lost a quarter.
+
+Founders and CTOs: what's the earliest signal that told you a hire was going to work out?
+
+P.S. At Softnear we offer exactly this: dedicated React, Node.js and Python developers, onboarded within 72 hours, with a 7-day risk-free trial. Link in the first comment.
+
+#hiring #startups

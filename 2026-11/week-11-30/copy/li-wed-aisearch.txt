@@ -1,0 +1,23 @@
+Last Cyber Monday, a new kind of visitor showed up on US store sites.
+
+It didn't come from Google or from an ad.
+
+Adobe measured visits from AI assistants to US retail sites up 670% on Cyber Monday 2025, year on year. The shopper asked ChatGPT or Gemini what to buy, and the assistant sent them to a store.
+
+The question for an online store owner is simple: when someone asks an assistant for "the best cotton kurta under 2,000" or "a gift for a runner", does your store come up?
+
+"AI search optimization" is now a 4,400-a-month search in the US alone, so plenty of owners are asking the same thing.
+
+In our view, three things decide whether an assistant can use your store:
+
+1. Product pages that answer the questions people ask out loud. Size, fabric, delivery time, returns, written as sentences rather than only as a spec table.
+2. Structured data on every product, so price, stock and reviews are readable by a machine and not only by a person.
+3. Mentions on the pages assistants already trust: reviews, buying guides, comparison lists.
+
+The good news is that it's the same work good SEO always needed. The bad news is that a store with thin product pages is now invisible in two places instead of one.
+
+Have you checked what an AI assistant says when someone asks it for a store like yours?
+
+P.S. DM us FOUND for a free 20-minute call on how your store shows up on Google and in AI answers. Link in the first comment.
+
+#SEO #ecommerce

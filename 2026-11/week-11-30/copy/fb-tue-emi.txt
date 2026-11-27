@@ -1,0 +1,11 @@
+If you run a loan business, an NBFC or a small finance company, this week will end with one question from your customers: "Will my EMI change?"
+
+The RBI's policy meeting runs from 2 to 4 December. On Friday evening, people will read the news and open your app or call your office.
+
+Your app can answer before they call. Show them on the loan screen whether their rate is fixed or floating, the next EMI date and amount, and what changes, if anything. Then send one message once your rates are updated.
+
+We build loan apps that work like this. Comment EMI and we'll set up a free 20-minute call.
+
+What does your app show a borrower today?
+
+#loanapp #fintech
