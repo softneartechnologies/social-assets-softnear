@@ -103,3 +103,33 @@ Research first (`2026-11/week-11-30/research.md`). Pairs: S9xI8 Cyber Monday che
 - LI personal Mon-Sun · A8 "it should be simple" (#88) · A5 smaller v1 (#89) · A6 AI agents and what got cheap, Vembu ref (#90) · A4 trial week, P.S. S13 (#91) · A1 trust from boring promises (#92) · A9 white-label, P.S. S13 (#93) · F4 NEEDS STORY (#94)
 
 Tracking problems (insights 2026-11-27): LinkedIn 401 (token needs rw_organization_admin + r_organization_social, 13 posts); Facebook (#10) needs read_insights + pages_read_engagement (7) and (#100) insights field (3); Instagram needs instagram_manage_insights (1). 0 leads recorded.
+
+## Week of 2026-12-07 (W50) · five accounts, 35 posts · PostDesk 95-129
+
+Research first (`2026-12/week-12-07/research.md`); insights ready for the first time (reels and Hindi up, carousels down). Pairs: S7xI9 e-way bill 14 digits (EWAY) · S10xI7 Google December core update for clinics (CLINIC) · S8xI4 "where is my order" (TRACK) · S9xI6 New Year booking flow (BOOKING) · S3xI2 school website your office can update (UPDATE). No IG carousels. Experiment: Hindi captions on the 3 IG singles. Rejected #31 (repeat of the website reel) left rejected; lesson applied: nothing rerun. Reels: music cut only, voiceovers pending (Bloom 0.21 credits).
+
+- LI Mon · S7xI9 · Buyer pain + fix · F15 Explain-to-Kids · e-way bill 12 to 14 digits, check every field · EWAY · #95
+- LI Tue · S10xI7 · Buyer pain + fix · F18 False-Binary · Google vs patients is a false choice · CLINIC · #96
+- LI Wed · S8xI4 · How we build / AI · F4 Time-Anchor (17 Dec) · 3-image doc: AI drafts from courier scan, people decide · TRACK · #97
+- LI Thu · S9xI6 · Buyer pain + fix · F10 Contrarian · peak season: take steps out of the booking flow · BOOKING · #98
+- LI Fri · S3xI2 · Offer · F6 Comment-Gate · CMS your office can run, principal approves · UPDATE · #99
+- LI Sat · none · Proof and people · F14 Named Gratitude · badges are a start, proof is what you ship · – · #100
+- LI Sun · S10xI7 · Offer · reel #19 (EN VO pending) · 3 clinic fixes video · CLINIC · #101
+- IG Mon · S10xI7 · Buyer pain + fix · #19 The Deadline reel · clinic pages must answer whole questions · CLINIC · #102
+- IG Tue · S8xI4 · Buyer pain + fix · #21 Mid-Sentence Start reel · where is my order · TRACK · #103
+- IG Wed · S9xI6 · Buyer pain + fix · #26 The Superlative reel · New Year booking page fixes · BOOKING · #104
+- IG Thu · S3xI2 · Buyer pain + fix · #20 Permission reel · no new school site, one you can edit · UPDATE · #105
+- IG Fri · S7xI9 · Buyer pain + fix · single, Hindi caption (experiment) · e-way bill 14 digits · EWAY · #106
+- IG Sat · S10xI7 · Offer · single, Hindi caption (experiment) · search your clinic like a patient · CLINIC · #107
+- IG Sun · S8xI4 · Offer · single, Hindi caption (experiment) · busiest question already written · TRACK · #108
+- FB Mon · S8xI4 · reel (Hindi VO) · online shops: where is my order · TRACK · #109
+- FB Tue · S9xI6 · reel (Hindi VO) · homestays: New Year guests on phones · BOOKING · #110
+- FB Wed · S3xI2 · reel (Hindi VO) · schools: update your own website · UPDATE · #111
+- FB Thu · S7xI9 · image · 14-digit e-way bill, check your software · EWAY · #112
+- FB Fri · S10xI7 · image · patients type whole questions · CLINIC · #113
+- FB Sat · S8xI4 · Offer · image, Hindi caption · WhatsApp sellers: AI drafts tracking replies · TRACK · #114
+- FB Sun · S9xI6 · Offer · image, Hindi caption · homestay booking page, free estimate · BOOKING · #115
+- Threads Mon-Sun · S9xI6 New Year drop-off question (#116) · S3xI2 date sheet on your website? DM UPDATE (#117) · S7xI9 who checks the 12-digit fields, image (#118) · S10xI7 does your site answer the whole question (#119) · S8xI4 busiest question, image, DM TRACK (#120) · none: message you'd never let AI send alone (#121) · none: most expensive small change (#122)
+- LI personal Mon-Sun · A10 agent rules outside the agent, AWS ref (#123) · F13 "also" is the most expensive word, P.S. estimate (#124) · F10 test reading code, not typing (#125) · F13 a website alone won't bring customers (#126) · F11 NEEDS STORY decision I'd make differently (#127) · F15 6 questions before the price, P.S. S13 (#128) · F18 replace the part that hurts first (#129)
+
+Tracking problems (insights 2026-12-04): LinkedIn 401 (17 posts, token needs rw_organization_admin + r_organization_social); Facebook (#10) read_insights + pages_read_engagement (10) and (#100) insights field (4); Instagram instagram_manage_insights (1); LinkedIn personal posted manually can't be tracked (2), use Publish now/auto-post. 0 leads recorded.

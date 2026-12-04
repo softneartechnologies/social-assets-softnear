@@ -546,7 +546,7 @@ add(dict(id="th-sun-scope", day="sun", platform="threads", type="post", pair=Non
     research="Section 5, R9 (brand position 1)", role="", hashtags=["#startups"],
     content="""Founders: what's the most expensive "small change" you've ever asked a developer for?
 
-Ours usually start with one word. "Also."
+The ones we hear most sound harmless. "Can it just email the Excel report to the CEO every Monday?" Tiny. Then it needs a scheduler, a template and a permissions check.
 
 Most software projects don't fail on bad code. They fail on scope that nobody wrote down in January and that everybody remembers differently by June, right about when the invoice arrives and the launch date has moved twice."""))
 
