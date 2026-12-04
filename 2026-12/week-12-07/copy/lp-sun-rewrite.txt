@@ -1,0 +1,17 @@
+Every December, someone decides that next year is the year the old system finally gets rewritten.
+
+There are usually two options on the table. Rewrite everything from scratch, or keep living with it.
+
+Both are expensive. The rewrite takes longer than anyone plans, and the old system still has to run the business until the new one is ready. Living with it means paying the same pain every month, quietly.
+
+There's a third option that almost always gets skipped: replace the part that hurts most, and leave the rest alone for now.
+
+→ find the one workflow where the old system costs the most time or the most errors
+→ build that piece new, with a clean API between it and the old system
+→ move the users over, then pick the next piece
+
+It's less exciting than a fresh start. It's also how version one stays smaller than everyone wants, and how you learn what the new system really needs before you've built all of it.
+
+Enterprise IT and product leads: which piece of your old system would you replace first?
+
+#legacymodernization

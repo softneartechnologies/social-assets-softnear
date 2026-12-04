@@ -1,0 +1,7 @@
+1 January 2027: e-way bill numbers go from 12 digits to 14.
+
+Somewhere in India, an ERP field, an Excel template or a transporter portal was built for exactly 12 digits, years ago, by someone who's since left.
+
+Who's checking yours this month? Your tax team, IT, or nobody yet?
+
+#GST

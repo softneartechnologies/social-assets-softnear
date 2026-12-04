@@ -1,0 +1,21 @@
+There are two easy answers to "how do we let AI agents act for the business?" Both are wrong.
+
+Ban them from anything that matters? People paste customer data into a chatbot on the side, and you've lost control anyway.
+
+Review every single output? That works for a week. Then the reviewer becomes the bottleneck, starts approving without reading, and you're back to no control.
+
+Both fail for the same reason. They treat the agent's judgement as the thing to manage. The thing to manage is the rules.
+
+This week AWS announced a tool that lets teams write agent rules in plain language and enforces them outside the agent, and gave each agent its own identity. Whatever you think of the product, the idea is right. The rule shouldn't live in the prompt, where the agent can talk itself out of it.
+
+How I'd set it up for a client:
+
+Week one, the agent drafts and a person approves everything.
+Then we look at what the person changed. The cases they never change become automatic.
+Anything with a price, a date promise, a refund or personal data stays with a person, permanently, enforced in code.
+
+Month one, heavy review. Month six, people only see the new cases.
+
+CTOs and founders: where do the rules for your AI agents live today?
+
+#AIagents

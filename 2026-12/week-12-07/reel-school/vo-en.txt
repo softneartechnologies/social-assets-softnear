@@ -1,0 +1,6 @@
+You don't need a new school website. You need one your office can edit.
+CBSE board exams start on the sixteenth of February. Practicals start in January. Parents check your website for every date.
+But every notice waits for the website guy. Date sheets, circulars, holiday lists.
+The fix is a simple CMS. Your office posts the notice, like attaching a file to an email.
+Staff post, the principal approves. Nothing goes live by mistake.
+Comment UPDATE. At Softnear, we build school websites your office can update on its own.

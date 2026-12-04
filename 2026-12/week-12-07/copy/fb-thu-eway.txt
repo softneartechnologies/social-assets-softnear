@@ -1,0 +1,11 @@
+Factory owners and traders: from 1 January 2027, e-way bill numbers will be 14 digits long instead of 12.
+
+That's from the GSTN advisory of 4 November.
+
+Sounds small. But if your billing software, your Tally reports, your ERP or the transporter's portal only has room for 12 digits, the new number can get cut off or rejected, and you'll find out on 2 January with a truck waiting at the gate.
+
+Check it before Christmas.
+
+Do you know which software in your business stores the e-way bill number? Comment EWAY and we'll set up a free 20-minute call with Softnear.
+
+#GST #ewaybill

@@ -1,0 +1,485 @@
+{
+ "handle": "@official_softnear",
+ "posts": [
+  {
+   "id": "reel-clinic",
+   "platform": "instagram",
+   "format": "reel",
+   "seconds_per_slide": 3.2,
+   "music": "uplift",
+   "slides": [
+    {
+     "kind": "statement",
+     "eyebrow": "Clinics & hospitals",
+     "title": "Google updates in December. ==Is your clinic page ready?==",
+     "sub": "Patients ask whole questions now."
+    },
+    {
+     "kind": "statement",
+     "eyebrow": "How patients search",
+     "title": "Not \"dentist\". ==\"Dentist open Sunday near me?\"==",
+     "sub": "Google: this update is about longer questions."
+    },
+    {
+     "kind": "statement",
+     "eyebrow": "Fix 1",
+     "title": "One page ==per treatment.==",
+     "sub": "What it is, who does it, how long it takes."
+    },
+    {
+     "kind": "statement",
+     "eyebrow": "Fix 2",
+     "title": "Same timings, address, ==doctors. Everywhere.==",
+     "sub": "Website and Google profile match."
+    },
+    {
+     "kind": "statement",
+     "eyebrow": "Fix 3",
+     "title": "Answer what patients ==ask at reception.==",
+     "sub": "Insurance, parking, Sunday hours."
+    },
+    {
+     "kind": "cta",
+     "eyebrow": "SEO for clinics",
+     "title": "Comment ==CLINIC==",
+     "body": "Free 20-minute call on your clinic's Google search.",
+     "button": "Comment CLINIC"
+    }
+   ]
+  },
+  {
+   "id": "reel-wismo",
+   "platform": "instagram",
+   "format": "reel",
+   "seconds_per_slide": 3.2,
+   "music": "drive",
+   "slides": [
+    {
+     "kind": "statement",
+     "eyebrow": "Couriers & D2C brands",
+     "title": "...and your customer still doesn't know ==where the order is.==",
+     "sub": "December, every day."
+    },
+    {
+     "kind": "statement",
+     "eyebrow": "The December inbox",
+     "title": "\"Where is my order?\" ==On repeat.==",
+     "sub": "WhatsApp, email, calls. Same question."
+    },
+    {
+     "kind": "statement",
+     "eyebrow": "What AI does",
+     "title": "Reads the courier scan. ==Drafts the reply.==",
+     "sub": "Order number, last scan, delivery date."
+    },
+    {
+     "kind": "statement",
+     "eyebrow": "The guardrail",
+     "title": "Delays and refunds: ==your team decides.==",
+     "sub": "No promise the tracking can't back."
+    },
+    {
+     "kind": "statement",
+     "eyebrow": "Your team",
+     "title": "Keeps the ==hard conversations.==",
+     "sub": "The easy questions get answered first."
+    },
+    {
+     "kind": "cta",
+     "eyebrow": "AI automations",
+     "title": "Comment ==TRACK==",
+     "body": "Free 20-minute call on your order-status messages.",
+     "button": "Comment TRACK"
+    }
+   ]
+  },
+  {
+   "id": "reel-booking",
+   "platform": "instagram",
+   "format": "reel",
+   "seconds_per_slide": 3.2,
+   "music": "warm",
+   "slides": [
+    {
+     "kind": "statement",
+     "eyebrow": "Hotels & homestays",
+     "title": "The fastest way to lose a New Year booking? ==A slow booking page.==",
+     "sub": "Guests book on a phone."
+    },
+    {
+     "kind": "stat",
+     "eyebrow": "Christmas & New Year",
+     "big": "~40%",
+     "title": "above regular room rates",
+     "body": "Scapia data, 2026 season forecast."
+    },
+    {
+     "kind": "statement",
+     "eyebrow": "Fix 1",
+     "title": "Dates first. ==Total price next.==",
+     "sub": "Taxes included. No surprise at the end."
+    },
+    {
+     "kind": "statement",
+     "eyebrow": "Fix 2",
+     "title": "Real photos of ==the room they'll get.==",
+     "sub": "Not just the lobby."
+    },
+    {
+     "kind": "statement",
+     "eyebrow": "Fix 3",
+     "title": "UPI, card, or ==a WhatsApp button.==",
+     "sub": "Let them pay, or ask first."
+    },
+    {
+     "kind": "cta",
+     "eyebrow": "Booking UX design",
+     "title": "Comment ==BOOKING==",
+     "body": "Free 20-minute call on your hotel booking page.",
+     "button": "Comment BOOKING"
+    }
+   ]
+  },
+  {
+   "id": "reel-school",
+   "platform": "instagram",
+   "format": "reel",
+   "seconds_per_slide": 3.2,
+   "music": "uplift",
+   "slides": [
+    {
+     "kind": "statement",
+     "eyebrow": "Schools & coaching institutes",
+     "title": "You don't need a new website. ==You need one you can edit.==",
+     "sub": "The CBSE date sheet is out."
+    },
+    {
+     "kind": "statement",
+     "eyebrow": "CBSE 2027",
+     "title": "Board exams from ==16 February.==",
+     "sub": "Practicals from 1 January for most schools."
+    },
+    {
+     "kind": "statement",
+     "eyebrow": "The problem",
+     "title": "Every notice waits ==for \"the website guy\".==",
+     "sub": "Date sheets, circulars, holiday lists."
+    },
+    {
+     "kind": "statement",
+     "eyebrow": "The fix",
+     "title": "Your office posts it, ==in a simple CMS.==",
+     "sub": "Like attaching a file to an email."
+    },
+    {
+     "kind": "statement",
+     "eyebrow": "The guardrail",
+     "title": "Staff post. ==The principal approves.==",
+     "sub": "Nothing goes live by mistake."
+    },
+    {
+     "kind": "cta",
+     "eyebrow": "CMS development",
+     "title": "Comment ==UPDATE==",
+     "body": "Free 20-minute call on your school website.",
+     "button": "Comment UPDATE"
+    }
+   ]
+  },
+  {
+   "id": "li-mon-eway",
+   "platform": "linkedin",
+   "format": "image",
+   "slides": [
+    {
+     "kind": "headline",
+     "eyebrow": "Manufacturers & transporters",
+     "title": "E-way bill numbers: ==12 digits → 14.==",
+     "sub": "From 1 January 2027. Will every system fit it?",
+     "chips": [
+      "ERP field",
+      "Portal integration",
+      "?Exports & reports"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "li-tue-clinic",
+   "platform": "linkedin",
+   "format": "image",
+   "slides": [
+    {
+     "kind": "headline",
+     "eyebrow": "Clinics & hospitals",
+     "title": "Patients don't search \"dentist\". ==They ask a whole question.==",
+     "sub": "Google's December update is about exactly that.",
+     "chips": [
+      "One page per treatment",
+      "Same timings everywhere",
+      "?Front-desk answers"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "li-wed-wismo",
+   "platform": "linkedin",
+   "format": "carousel",
+   "slides": [
+    {
+     "kind": "headline",
+     "eyebrow": "Couriers, 3PLs & D2C",
+     "title": "\"Where is my order?\" ==Every December.==",
+     "sub": "The answer is already in your tracking data.",
+     "chips": [
+      "WhatsApp",
+      "Email",
+      "?Courier scan"
+     ]
+    },
+    {
+     "kind": "list",
+     "eyebrow": "How the agent works",
+     "title": "Read. Look up. ==Draft.==",
+     "items": [
+      {
+       "text": "Reads the WhatsApp or email and finds the order"
+      },
+      {
+       "text": "Pulls the latest courier scan"
+      },
+      {
+       "text": "Drafts the reply with the delivery date"
+      }
+     ],
+     "highlight": 2
+    },
+    {
+     "kind": "point",
+     "eyebrow": "The guardrail",
+     "title": "Delays, refunds, lost parcels: ==a person decides.==",
+     "body": "The agent never promises a date the tracking doesn't show. Your team keeps the conversations that need judgement."
+    }
+   ]
+  },
+  {
+   "id": "li-thu-booking",
+   "platform": "linkedin",
+   "format": "image",
+   "slides": [
+    {
+     "kind": "headline",
+     "eyebrow": "Hotels & homestays",
+     "title": "Peak season? ==Take steps out.==",
+     "sub": "Guests paying more check everything twice.",
+     "chips": [
+      "Dates first",
+      "Total price with taxes",
+      "?UPI + WhatsApp"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "li-fri-school",
+   "platform": "linkedin",
+   "format": "image",
+   "slides": [
+    {
+     "kind": "headline",
+     "eyebrow": "Schools & coaching institutes",
+     "title": "Your office posts the notice. ==The principal approves.==",
+     "sub": "A school website you can update yourself.",
+     "chips": [
+      "Date sheets",
+      "Circulars",
+      "?No waiting"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "li-sat-proof",
+   "platform": "linkedin",
+   "format": "image",
+   "slides": [
+    {
+     "kind": "stat",
+     "eyebrow": "Since 2018",
+     "big": "500+",
+     "title": "mobile app projects delivered",
+     "body": "4.8 on Clutch · Google Partner · AWS Partner Network · Meta Ads Expert · Microsoft Advertising certified"
+    }
+   ]
+  },
+  {
+   "id": "ig-fri-eway",
+   "platform": "instagram",
+   "format": "image",
+   "slides": [
+    {
+     "kind": "headline",
+     "eyebrow": "Manufacturers & traders",
+     "title": "E-way bill numbers: ==12 digits → 14.==",
+     "sub": "From 1 January 2027. Will your software fit it?",
+     "chips": [
+      "ERP field",
+      "Transporter portal",
+      "?Excel exports"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ig-sat-clinic",
+   "platform": "instagram",
+   "format": "image",
+   "slides": [
+    {
+     "kind": "statement",
+     "eyebrow": "Clinics & hospitals",
+     "title": "Search your clinic ==like a patient.==",
+     "sub": "A full question, not one word. Does your page answer it?"
+    }
+   ]
+  },
+  {
+   "id": "ig-sun-wismo",
+   "platform": "instagram",
+   "format": "image",
+   "slides": [
+    {
+     "kind": "headline",
+     "eyebrow": "D2C brands & couriers",
+     "title": "Your busiest question is ==already written.==",
+     "sub": "\"Where is my order?\" AI drafts it. Your team approves.",
+     "chips": [
+      "Courier scan",
+      "Draft reply",
+      "?Team approves"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fb-thu-eway",
+   "platform": "facebook",
+   "format": "image",
+   "slides": [
+    {
+     "kind": "headline",
+     "eyebrow": "Factories & traders",
+     "title": "From 1 January: ==14-digit e-way bills.==",
+     "sub": "Does your billing software have room for 2 more digits?",
+     "chips": [
+      "Billing software",
+      "ERP",
+      "?Transporter portal"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fb-fri-clinic",
+   "platform": "facebook",
+   "format": "image",
+   "slides": [
+    {
+     "kind": "headline",
+     "eyebrow": "Doctors & clinics",
+     "title": "Patients type ==a whole question.==",
+     "sub": "\"Physio near me open Saturday for back pain\"",
+     "chips": [
+      "Doctor",
+      "Timings",
+      "?What to expect"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fb-sat-wismo",
+   "platform": "facebook",
+   "format": "image",
+   "slides": [
+    {
+     "kind": "statement",
+     "eyebrow": "WhatsApp sellers",
+     "title": "Stop typing ==the tracking update.==",
+     "sub": "AI drafts it from the courier. You tap send."
+    }
+   ]
+  },
+  {
+   "id": "fb-sun-booking",
+   "platform": "facebook",
+   "format": "image",
+   "slides": [
+    {
+     "kind": "headline",
+     "eyebrow": "Homestays & small hotels",
+     "title": "New Year guests are ==booking now.==",
+     "sub": "Full price up front. Fast on a phone. UPI.",
+     "chips": [
+      "Dates",
+      "Full price",
+      "?Pay by UPI"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "th-wed-eway",
+   "platform": "instagram",
+   "format": "image",
+   "slides": [
+    {
+     "kind": "statement",
+     "eyebrow": "1 January 2027",
+     "title": "12 digits ==→ 14.==",
+     "sub": "Every e-way bill field. Checked yet?"
+    }
+   ]
+  },
+  {
+   "id": "th-fri-wismo",
+   "platform": "instagram",
+   "format": "image",
+   "slides": [
+    {
+     "kind": "statement",
+     "eyebrow": "December support",
+     "title": "\"Where is my order?\" ==Already answered.==",
+     "sub": "It's in your courier's tracking data."
+    }
+   ]
+  },
+  {
+   "id": "lp-mon-agents",
+   "platform": "linkedin",
+   "format": "image",
+   "slides": [
+    {
+     "kind": "statement",
+     "eyebrow": "A note from our co-founder",
+     "title": "The rule shouldn't live ==in the prompt.==",
+     "sub": "Agents draft. Rules sit outside. People keep the decisions that commit you."
+    }
+   ]
+  },
+  {
+   "id": "lp-thu-honest",
+   "platform": "linkedin",
+   "format": "image",
+   "slides": [
+    {
+     "kind": "statement",
+     "eyebrow": "A note from our co-founder",
+     "title": "A website is the net. ==Customers are in the water.==",
+     "sub": "Ads cost money. Google costs time. Social costs effort."
+    }
+   ]
+  }
+ ]
+}

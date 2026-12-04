@@ -1,0 +1,26 @@
+On 1 January 2027, an e-way bill number gets two digits longer.
+
+That's the whole change. GSTN's advisory of 4 November moves e-way bill numbers from 12 digits to 14, and consolidated e-way bill numbers from 10 digits to 11.
+
+Explained simply: if a box on any of your screens only has room for 12 digits, the new number won't fit. Some systems will cut it short. Some will reject it. Nobody notices until a truck is waiting at the gate.
+
+In a manufacturing company, that number lives in more places than the tax team expects:
+
+→ the ERP field that stores it
+→ the integration that pulls it from the e-way bill portal
+→ the transporter's app or portal
+→ dispatch PDFs, Excel exports and reconciliation reports
+
+Before the holidays, we'd do three things:
+
+1. List every system that stores or sends the number
+2. Check each field length and validation rule, including the APIs
+3. Test with a 14-digit number as soon as GSTN's sandbox has the new format
+
+It's a small fix in December. It's an expensive surprise on 2 January.
+
+Who owns this check in your company: tax, IT, or the ERP vendor?
+
+P.S. If your ERP talks to the GST portals through custom integrations, DM us EWAY for a free 20-minute call. Link in the first comment.
+
+#GST #manufacturing

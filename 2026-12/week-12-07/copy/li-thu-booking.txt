@@ -1,0 +1,21 @@
+A higher room rate doesn't make a guest book faster. It makes them check everything twice.
+
+Scapia's festive-season data puts Christmas and New Year's Eve room rates at nearly 40% above regular dates, and booking lead times up from about 20 days to 29. Guests are planning New Year stays right now, mostly on their phones, and they're comparing.
+
+The usual instinct in peak season is to add more: more offers, more pop-ups, more banners. We'd go the other way and take things out of the booking flow.
+
+What we'd check on a hotel or homestay booking page this week:
+
+→ dates first, then the total price with taxes, on the first screen
+→ photos of the room category the guest is booking, not only the lobby
+→ cancellation terms in one line, before payment
+→ UPI and cards on one screen, plus a WhatsApp button for the guest who wants to ask first
+→ the whole flow tested on a mid-range Android phone on mobile data
+
+A booking engine doesn't need a rebuild for this. It needs someone to book a room on it the way a guest would, and remove every step that makes them hesitate.
+
+Hoteliers: where do your guests drop off, at the dates, the price or the payment?
+
+P.S. DM us BOOKING for a free 20-minute call on your booking flow. Link in the first comment.
+
+#hospitality #UXdesign

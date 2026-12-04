@@ -1,0 +1,23 @@
+17 December is the last day to send a parcel with USPS Ground Advantage and expect it by Christmas. FedEx Ground's 5-day cut-off is the same day.
+
+Every courier, 3PL and D2C brand knows what the week after looks like in the support inbox. One question, asked every possible way: "Where is my order?"
+
+In the US alone, "where is my order" is searched about 1,900 times a month on Google, and the trend is up.
+
+The answer almost always exists already. It sits in the courier's tracking data. Someone on your team copies it from one screen and types it into another.
+
+That's the kind of work we'd automate first, because it repeats:
+
+1. The AI agent reads the message on WhatsApp or email and finds the order
+2. It pulls the latest courier scan and drafts the reply: where the parcel is and the expected delivery date
+3. Anything that needs a decision goes to a person: a delay, a lost parcel, a refund, an angry customer
+
+The agent never promises a date the tracking doesn't show.
+
+Your team stops being a copy-paste desk in the busiest weeks of the year, and keeps the conversations that need judgement. The three slides show the flow.
+
+Couriers and D2C founders: how much of your December support is order status?
+
+P.S. DM us TRACK for a free 20-minute call on your order-status messages. Link in the first comment.
+
+#logistics #AIautomation

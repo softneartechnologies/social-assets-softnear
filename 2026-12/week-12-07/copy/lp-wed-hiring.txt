@@ -1,0 +1,18 @@
+Typing speed is the least useful thing to test in a developer interview now.
+
+AI tools write a decent first draft of most code. What they don't do is notice that the draft quietly breaks something three files away, or that it closes the ticket but not the problem behind it.
+
+So the skill worth testing has shifted from writing to reading.
+
+What I'd change in a developer interview today:
+
+→ hand over a pull request with a subtle bug and ask for a review, instead of a blank editor and a puzzle
+→ ask them to explain someone else's code back in plain words
+→ watch what they ask before they start. Good developers ask about the user and the edge cases first
+→ ask when they would refuse to use AI for a task, and why
+
+The developers who'll matter most in 2027 aren't the ones who type fastest. They're the ones who can calmly tell you why the code that looks finished isn't.
+
+Engineering leads: has your interview changed since AI started writing first drafts?
+
+#hiring

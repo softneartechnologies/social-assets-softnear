@@ -1,0 +1,17 @@
+{{story: one sentence that drops the reader into the moment you realised a decision had been wrong. No client names.}}
+
+That was {{story: roughly when (year)}}. Softnear had been running since 2018, and I was sure I'd made the right call.
+
+The decision was {{story: what you decided, in one line}}.
+
+What went wrong: {{story: what happened because of it, the cost in time, trust or a client relationship, with no names or private numbers}}.
+
+If I made that decision again today, I'd {{story: what you would do differently}}.
+
+The lesson I took from it, and still repeat to the team: {{story: the rule in one sentence}}.
+
+Every company has a decision like this. Most never talk about it, which is a shame, because it's usually where a company's best rules come from.
+
+Founders: what's a decision you'd make differently today?
+
+#founders

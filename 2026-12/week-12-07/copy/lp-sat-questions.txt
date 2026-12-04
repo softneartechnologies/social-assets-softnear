@@ -1,0 +1,20 @@
+If you're hiring a development team in another country for the first time, here are the questions I'd ask before the price.
+
+1. Who exactly will write the code, and can I speak to them before we start?
+2. Do you sign an NDA before I share anything?
+3. What happens if a developer leaves halfway through?
+4. How quickly do you reply, and who replies?
+5. Can I start with a short trial instead of a long contract?
+6. Who owns the code, the domain and the accounts from day one?
+
+None of these are trick questions. A good team answers them on the first call without checking with anyone.
+
+For the record, some of our answers at Softnear: an NDA before any code is shared, a reply to every enquiry within one business day, dedicated developers onboarded within 72 hours, and a 7-day risk-free trial.
+
+The question I'd add after all of those: "Tell me about a project that went badly, and what you changed." The answer tells you more than any portfolio.
+
+Founders and CTOs: what's the one question you wish you'd asked your last outsourcing partner?
+
+P.S. If you're short of React, Node.js or Python developers, the 7-day trial details are in the first comment.
+
+#outsourcing #startups

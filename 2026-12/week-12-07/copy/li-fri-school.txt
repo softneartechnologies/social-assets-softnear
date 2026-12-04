@@ -1,0 +1,18 @@
+CBSE's 2027 board exams start on 16 February, and practicals for most schools start on 1 January. Parents will look for every one of those dates on your school website.
+
+If posting a date sheet means emailing a PDF to a developer and waiting, this one is for you.
+
+We build school and coaching-institute websites on a CMS your office can run:
+
+→ a notices page where staff upload a circular or date sheet like an email attachment
+→ roles, so a teacher drafts, the principal approves, and nothing goes live by mistake
+→ admissions, fee-payment links and the parent portal kept where parents already look
+→ pages that open fast on a parent's phone
+
+Many schools don't need a new website for this. Often the current design can be kept and moved onto WordPress or a headless CMS.
+
+The offer: DM us UPDATE and we'll set up a free 20-minute call, look at how your site is updated today, and send a free cost and timeline estimate.
+
+Principals and school administrators: who updates your website today?
+
+#education #WordPress

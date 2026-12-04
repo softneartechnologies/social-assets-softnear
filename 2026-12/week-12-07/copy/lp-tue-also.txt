@@ -1,0 +1,24 @@
+The most expensive word in a software project is "also".
+
+"Can it also send a WhatsApp reminder?"
+"Can admins also export to Excel?"
+"Can we also have a mobile app for launch?"
+
+Each one sounds small. Each one is reasonable. Together, they're how a short project becomes a long one, and nobody can point to the day it happened.
+
+I've come to believe most software projects don't fail on bad code. They fail on scope that kept growing while everyone was being polite.
+
+December is when a lot of 2027 projects get scoped. Here's what I'd do with every "also" that comes up:
+
+→ write it down, with who asked for it and why
+→ ask what it replaces, because the time has to come from somewhere
+→ put it on a "version two" list everyone can see
+→ agree that version one ships without it
+
+Version one should be smaller than the client wants. That isn't being difficult. It's the fastest way to find out which "also" actually mattered.
+
+Founders: what's the "also" you're glad you said no to?
+
+P.S. If you're scoping a web or app project for 2027, Softnear does a free cost and timeline estimate. Link in the first comment.
+
+#startups #productmanagement
