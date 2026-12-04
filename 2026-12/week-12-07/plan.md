@@ -18,7 +18,7 @@ Rotation (R4): day d, account k -> pair (d+k) mod 5 on LI (k=0), IG (1), FB (2),
 
 - **Proven (6+):** the 4 Instagram reels with Hindi VO + music (reels 1.33x, Hindi 1.33x), and the 3 Facebook reels reusing them on different days.
 - **Variations (2):** LinkedIn Sunday native video of the clinic reel (English VO); LinkedIn Wednesday 3-image document instead of a single image.
-- **Experiment (1):** Instagram Friday single image with a **Hindi caption** (only the caption language changes; image, slot and CTA format stay the same). Compare with the English-caption singles on Sat/Sun.
+- **Experiment (1 variable):** all 3 Instagram single images (Fri e-way bill, Sat clinic, Sun order tracking) carry a **Hindi caption**; image (English text), slot and CTA format stay as in earlier weeks, whose singles had English captions. Hindi also keeps R5: the CLINIC and TRACK reels run in Hindi on Instagram this week. Facebook Sat/Sun offers are Hindi for the same R5 reason.
 - **Do less:** no Instagram carousels this week (carousel 0.47x).
 
 ## Calendar
@@ -30,8 +30,8 @@ Rotation (R4): day d, account k -> pair (d+k) mod 5 on LI (k=0), IG (1), FB (2),
 | Wed 12-09 | carousel · S8xI4 · where is my order: AI drafts, people decide | post · – · test reading code, not typing | reel · S9xI6 · New Year bookings: 3 booking-page fixes | reel · S3xI2 · schools: update your own website | post · S7xI9 · who checks the 12-digit fields |
 | Thu 12-10 | post · S9xI6 · peak season: take steps out of booking flow | post · – · a website alone won't bring customers | reel · S3xI2 · no new school site, one your office can edit | post · S7xI9 · 14-digit e-way bill, check your software | post · S10xI7 · does your site answer the whole question |
 | Fri 12-11 | post · S3xI2 · school website your office can update | post · – · a decision I'd make differently | post · S7xI9 · EXPERIMENT Hindi caption: e-way bill 14 digits | post · S10xI7 · patients type whole questions | post · S8xI4 · busiest question already answered |
-| Sat 12-12 | post · – · badges are a start, proof is what you ship | post · S13xI5 · 6 questions before the price | post · S10xI7 · search your clinic like a patient | post · S8xI4 · WhatsApp sellers: AI drafts tracking replies | post · – · message you'd never let AI send alone |
-| Sun 12-13 | reel · S10xI7 · video: 3 clinic fixes before Google update | post · – · replace the part that hurts first | post · S8xI4 · busiest question already written, free estimate | post · S9xI6 · homestay booking page, free estimate | post · – · most expensive small change |
+| Sat 12-12 | post · – · badges are a start, proof is what you ship | post · S13xI5 · 6 questions before the price | post · S10xI7 · EXPERIMENT Hindi caption: search like a patient | post · S8xI4 · WhatsApp sellers: AI drafts tracking replies | post · – · message you'd never let AI send alone |
+| Sun 12-13 | reel · S10xI7 · video: 3 clinic fixes before Google update | post · – · replace the part that hurts first | post · S8xI4 · EXPERIMENT Hindi caption: busiest question written | post · S9xI6 · homestay booking page, free estimate | post · – · most expensive small change |
 
 ## Post details
 
@@ -55,16 +55,16 @@ Rotation (R4): day d, account k -> pair (d+k) mod 5 on LI (k=0), IG (1), FB (2),
 | ig-tue-reel-wismo | 2026-12-08 19:30 | Buyer pain + fix | #21 Mid-Sentence Start | TRACK | hindi | proven | T3, R1, R5 |
 | ig-wed-reel-booking | 2026-12-09 19:30 | Buyer pain + fix | #26 The Superlative | BOOKING | hindi | proven | T4, R1, R5 |
 | ig-thu-reel-school | 2026-12-10 19:30 | Buyer pain + fix | #20 Permission | UPDATE | hindi | proven | T5, R1, R5 |
-| ig-fri-eway | 2026-12-11 19:30 | Buyer pain + fix | #19 The Deadline (static) | EWAY | hindi | experiment | T2, R6 (experiment: only the caption language changes) |
-| ig-sat-clinic | 2026-12-12 19:30 | Offer | #10 If This, Then Watch (static) | CLINIC | english | variation | T1, R5 |
-| ig-sun-wismo | 2026-12-13 19:30 | Offer | offer (static) | TRACK | english | variation | T3, R5 |
+| ig-fri-eway | 2026-12-11 19:30 | Buyer pain + fix | #19 The Deadline (static) | EWAY | hindi | experiment | T2, R6 (experiment: Hindi caption on all 3 IG singles; image, slot and CTA unchanged) |
+| ig-sat-clinic | 2026-12-12 19:30 | Offer | #10 If This, Then Watch (static) | CLINIC | hindi | experiment | T1, R5, R6 (Hindi-caption experiment; also keeps R5: the CLINIC reel ran in Hindi on IG this week) |
+| ig-sun-wismo | 2026-12-13 19:30 | Offer | offer (static) | TRACK | hindi | experiment | T3, R5, R6 (Hindi-caption experiment; also keeps R5: the TRACK reel ran in Hindi on IG this week) |
 | fb-mon-reel-wismo | 2026-12-07 18:30 | Buyer pain + fix | #21 Mid-Sentence Start | TRACK | hindi | proven | T3, R1, R8 |
 | fb-tue-reel-booking | 2026-12-08 18:30 | Buyer pain + fix | #26 The Superlative | BOOKING | hindi | proven | T4, R1, R8 |
 | fb-wed-reel-school | 2026-12-09 18:30 | Buyer pain + fix | #20 Permission | UPDATE | hindi | proven | T5, R1, R8 |
 | fb-thu-eway | 2026-12-10 18:30 | Buyer pain + fix | plain-language deadline | EWAY | english | proven | T2, R8 |
 | fb-fri-clinic | 2026-12-11 18:30 | Buyer pain + fix | plain-language search shift | CLINIC | english | proven | T1, R8 |
-| fb-sat-wismo | 2026-12-12 11:00 | Offer | offer | TRACK | english | proven | T3, R8 |
-| fb-sun-booking | 2026-12-13 11:00 | Offer | offer | BOOKING | english | proven | T4, R8 |
+| fb-sat-wismo | 2026-12-12 11:00 | Offer | offer | TRACK | hindi | proven | T3, R8 (Hindi caption: R5, the TRACK reel ran in Hindi on FB Mon) |
+| fb-sun-booking | 2026-12-13 11:00 | Offer | offer | BOOKING | hindi | proven | T4, R8 (Hindi caption: R5, the BOOKING reel ran in Hindi on FB Tue) |
 | th-mon-booking | 2026-12-07 12:30 | Opinion | question | – | english | – | T4, R9 |
 | th-tue-school | 2026-12-08 12:30 | Buyer pain + fix | question + DM | UPDATE | english | – | T5, R9 (DM 1 of 2) |
 | th-wed-eway | 2026-12-09 12:30 | Opinion | question | – | english | – | T2, R9 |
@@ -88,11 +88,12 @@ Instagram and Facebook get the Hindi VO version, LinkedIn the English one (R5). 
 
 ## Checks run
 
-- IG/FB/Threads: `humanize.py` (nothing to strip) and `detect.py` PASS on every English caption; the Hindi experiment caption can't be scored (detector reads English only).
+- IG/FB/Threads: `humanize.py` (nothing to strip) and `detect.py` PASS on every English caption; the 5 Hindi captions can't be scored (the detector reads English only).
 - IG captions: `caption.py` READY on all 7 with the week's search terms.
 - LinkedIn (company + personal): `linkedin-humanizer` audit regexes (reveal bridges, negative parallelism, staccato, sincerity markers, filler closers, vocabulary density): 0 hits; links only in first comments; 0-2 hashtags; closing question on every post.
 - Hooks scored with `ig/skills/ig-reel/hookscore.py`; formulas not used in the last 4 weeks (log.md), except LinkedIn F10/F4/F14/F15/F18/F6 picked from the least recently used.
 - Every image opened and checked; list slide shortened to clear the footer.
+- `calendar.py check` on the planned week: OK (after moving 4 statics to Hindi captions to satisfy R5).
 
 ## Needs a human
 

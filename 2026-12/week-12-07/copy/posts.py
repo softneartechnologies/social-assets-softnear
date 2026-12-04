@@ -353,7 +353,7 @@ Then you don't need a new website. You need a CMS your office can use: staff upl
 
 add(dict(id="ig-fri-eway", day="fri", platform="instagram", type="post", pair=("S7", "I9"), pillar="Buyer pain + fix",
     hook="#19 The Deadline (static)", angle="EXPERIMENT Hindi caption: e-way bill 14 digits", keyword="EWAY", lang="hindi", src=["ewb"],
-    research="T2, R6 (experiment: only the caption language changes)", role="experiment", hashtags=["#ewaybill", "#gstupdate", "#manufacturing"],
+    research="T2, R6 (experiment: Hindi caption on all 3 IG singles; image, slot and CTA unchanged)", role="experiment", hashtags=["#ewaybill", "#gstupdate", "#manufacturing"],
     content="""फ़ैक्ट्री या ट्रेडिंग बिज़नेस चलाते हैं? 1 जनवरी 2027 से ई-वे बिल नंबर 12 नहीं, 14 अंकों का होगा।
 
 GSTN की 4 नवंबर 2026 की एडवाइज़री के मुताबिक़ कंसॉलिडेटेड ई-वे बिल नंबर भी 10 से 11 अंकों का हो जाएगा।
@@ -367,24 +367,26 @@ Comment EWAY करो, Softnear की टीम 20 मिनट की फ्�
              "sub": "From 1 January 2027. Will your software fit it?", "chips": ["ERP field", "Transporter portal", "?Excel exports"]}]))
 
 add(dict(id="ig-sat-clinic", day="sat", platform="instagram", type="post", pair=("S10", "I7"), pillar="Offer",
-    hook="#10 If This, Then Watch (static)", angle="search your clinic like a patient", keyword="CLINIC", lang="english", src=["google_dec"],
-    research="T1, R5", role="variation", hashtags=["#clinicseo", "#physiotherapy", "#dentist"],
-    content="""Doctors and clinic owners: is your clinic SEO ready for Google's December update?
+    hook="#10 If This, Then Watch (static)", angle="EXPERIMENT Hindi caption: search like a patient", keyword="CLINIC", lang="hindi", src=["google_dec"],
+    research="T1, R5, R6 (Hindi-caption experiment; also keeps R5: the CLINIC reel ran in Hindi on IG this week)", role="experiment", hashtags=["#clinicseo", "#physiotherapy", "#dentist"],
+    content="""डॉक्टर्स: Google का December 2026 अपडेट आ रहा है। क्या आपकी clinic SEO तैयार है?
 
-Check it the way a patient would. Search your own treatment as a full question, like "physio near me open Saturday for back pain". Does your page answer it, with the doctor, the timings and what to expect?
+एक बार पेशेंट की तरह चेक कीजिए। अपना ट्रीटमेंट पूरे सवाल की तरह सर्च कीजिए, जैसे "physio near me open Saturday for back pain"। क्या आपका पेज उसका जवाब देता है? डॉक्टर का नाम, टाइमिंग, और पहली विज़िट में क्या होगा?
 
-If not, comment CLINIC. We'll set up a free 20-minute call and walk through how your clinic shows up on Google.""",
+अगर नहीं, तो Comment CLINIC करो। Softnear की टीम 20 मिनट की फ्री कॉल पर बताएगी कि गूगल पर आपका क्लिनिक कैसे दिखता है।""",
     slides=[{"kind": "statement", "eyebrow": "Clinics & hospitals", "title": "Search your clinic ==like a patient.==",
              "sub": "A full question, not one word. Does your page answer it?"}]))
 
 add(dict(id="ig-sun-wismo", day="sun", platform="instagram", type="post", pair=("S8", "I4"), pillar="Offer",
-    hook="offer (static)", angle="busiest question already written, free estimate", keyword="TRACK", lang="english", src=[],
-    research="T3, R5", role="variation", hashtags=["#whatsappbusiness", "#d2cindia", "#ecommerce"],
-    content="""Selling online this Christmas and New Year? Your busiest support question is already written: "where is my order?"
+    hook="offer (static)", angle="EXPERIMENT Hindi caption: busiest question written", keyword="TRACK", lang="hindi", src=[],
+    research="T3, R5, R6 (Hindi-caption experiment; also keeps R5: the TRACK reel ran in Hindi on IG this week)", role="experiment", hashtags=["#whatsappbusiness", "#d2cindia", "#ecommerce"],
+    content="""Christmas और New Year पर WhatsApp से बेच रहे हैं?
 
-We build AI for D2C brands and couriers that drafts the order-status reply from your courier's tracking, on WhatsApp or email. Your team approves anything about delays or refunds.
+आपका सबसे बड़ा सपोर्ट सवाल पहले से लिखा हुआ है: "मेरा ऑर्डर कहां है?" यानी where is my order।
 
-Comment TRACK for a free 20-minute call and a free cost and timeline estimate.""",
+Softnear D2C ब्रांड्स और कूरियर कंपनियों के लिए ऐसा AI बनाता है, जो आपके कूरियर की ट्रैकिंग से WhatsApp या ईमेल पर जवाब ड्राफ्ट करे। डिले या रिफ़ंड वाली बात पर फ़ैसला आपकी टीम का।
+
+Comment TRACK करो, 20 मिनट की फ्री कॉल और फ्री cost और timeline estimate के लिए।""",
     slides=[{"kind": "headline", "eyebrow": "D2C brands & couriers", "title": "Your busiest question is ==already written.==",
              "sub": "\"Where is my order?\" AI drafts it. Your team approves.", "chips": ["Courier scan", "Draft reply", "?Team approves"]}]))
 
@@ -453,28 +455,28 @@ What do patients ask at your reception most often? Comment CLINIC for a free 20-
              "sub": "\"Physio near me open Saturday for back pain\"", "chips": ["Doctor", "Timings", "?What to expect"]}]))
 
 add(dict(id="fb-sat-wismo", day="sat", platform="facebook", type="post", pair=("S8", "I4"), pillar="Offer",
-    hook="offer", angle="WhatsApp sellers: AI drafts tracking replies", keyword="TRACK", lang="english", src=[],
-    research="T3, R8", role="proven", hashtags=["#onlinebusiness"],
-    content="""Small online sellers: if you take orders on WhatsApp and ship by courier, December means typing the same tracking update again and again, often after 9 at night.
+    hook="offer", angle="WhatsApp sellers: AI drafts tracking replies", keyword="TRACK", lang="hindi", src=[],
+    research="T3, R8 (Hindi caption: R5, the TRACK reel ran in Hindi on FB Mon)", role="proven", hashtags=["#onlinebusiness"],
+    content="""छोटे ऑनलाइन सेलर्स: अगर आप WhatsApp पर ऑर्डर लेते हैं और कूरियर से भेजते हैं, तो दिसंबर का मतलब है एक ही ट्रैकिंग अपडेट बार-बार टाइप करना, अक्सर रात 9 बजे के बाद भी।
 
-We can set up AI that drafts the reply from your courier's tracking. You read it. You tap send. For anything tricky, like a delay before Christmas or a refund, you decide.
+हम ऐसा AI सेट कर सकते हैं, जो कूरियर की ट्रैकिंग से जवाब ड्राफ्ट करे। आप पढ़िए, और send दबाइए। डिले या रिफ़ंड जैसी मुश्किल बात पर फ़ैसला आपका।
 
-Comment TRACK and Softnear will send a free cost and timeline estimate after a 20-minute call.
+Comment TRACK करो, 20 मिनट की कॉल के बाद Softnear आपको फ्री cost और timeline estimate भेजेगा।
 
-Which courier do you ship with?""",
+आप किस कूरियर से भेजते हैं?""",
     slides=[{"kind": "statement", "eyebrow": "WhatsApp sellers", "title": "Stop typing ==the tracking update.==",
              "sub": "AI drafts it from the courier. You tap send."}]))
 
 add(dict(id="fb-sun-booking", day="sun", platform="facebook", type="post", pair=("S9", "I6"), pillar="Offer",
-    hook="offer", angle="homestay booking page, free estimate", keyword="BOOKING", lang="english", src=[],
-    research="T4, R8", role="proven", hashtags=["#homestay", "#hotel"],
-    content="""Homestay and small hotel owners: New Year guests are booking right now.
+    hook="offer", angle="homestay booking page, free estimate", keyword="BOOKING", lang="hindi", src=[],
+    research="T4, R8 (Hindi caption: R5, the BOOKING reel ran in Hindi on FB Tue)", role="proven", hashtags=["#homestay", "#hotel"],
+    content="""होमस्टे और छोटे होटल ओनर्स: न्यू ईयर के गेस्ट अभी बुकिंग कर रहे हैं, ज़्यादातर फ़ोन से, Instagram या गूगल पर आपको ढूंढकर। क्या आपका बुकिंग पेज उनके लिए आसान है?
 
-Most of them find you on Instagram or Google, open your page on a phone, and decide in a minute or two whether they trust the price they see. Is your booking page making that easy?
+हम ऐसे बुकिंग पेज डिज़ाइन करते हैं जो शुरुआत में ही पूरा प्राइस दिखाएं, Android फ़ोन पर जल्दी खुलें, और एक स्टेप में UPI लें।
 
-We'd make it simple. Full price up front, a page that loads fast on an Android phone, and UPI in one step.
+Comment BOOKING करो, Softnear के साथ 20 मिनट की फ्री कॉल और फ्री cost और timeline estimate के लिए।
 
-Comment BOOKING for a free 20-minute call with Softnear and a free cost and timeline estimate. What's the one thing guests ask you before they book?""",
+बुकिंग से पहले गेस्ट आपसे सबसे ज़्यादा क्या पूछते हैं?""",
     slides=[{"kind": "headline", "eyebrow": "Homestays & small hotels", "title": "New Year guests are ==booking now.==",
              "sub": "Full price up front. Fast on a phone. UPI.", "chips": ["Dates", "Full price", "?Pay by UPI"]}]))
 
