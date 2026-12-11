@@ -133,3 +133,31 @@ Research first (`2026-12/week-12-07/research.md`); insights ready for the first 
 - LI personal Mon-Sun · A10 agent rules outside the agent, AWS ref (#123) · F13 "also" is the most expensive word, P.S. estimate (#124) · F10 test reading code, not typing (#125) · F13 a website alone won't bring customers (#126) · F11 NEEDS STORY decision I'd make differently (#127) · F15 6 questions before the price, P.S. S13 (#128) · F18 replace the part that hurts first (#129)
 
 Tracking problems (insights 2026-12-04): LinkedIn 401 (17 posts, token needs rw_organization_admin + r_organization_social); Facebook (#10) read_insights + pages_read_engagement (10) and (#100) insights field (4); Instagram instagram_manage_insights (1); LinkedIn personal posted manually can't be tracked (2), use Publish now/auto-post. 0 leads recorded.
+
+## Week of 2026-12-14 (W51) · five accounts, 33 posts · PostDesk 130-162
+
+Research first (`2026-12/week-12-14/research.md`); insights: do more S5 (1.51x) and reels (1.35x), IG I8 and Hindi; do less carousels and Mon 19:30. Pairs: S9xI1 RBI stop-switch draft (SWITCH) · S11xI8 Shopify script tags stop 1 Mar 2027 (CLEANUP) · S5xI2 Delhi nursery forms close 28 Dec (NURSERY) · S5xI8 shop holiday hours online (WEBSITE) · S7xI6 New Year double bookings, channel sync (ROOMS). FB Mon and IG Sun left for failed #77/#71, which the team moved into this week. Experiment: IG Mon 19:30 single image (format changed, slot kept). All IG captions Hindi, no IG carousels. Reels: music cut only, voiceovers pending (Bloom 0.2115 credits).
+
+- LI Mon · S9xI1 · Buyer pain + fix · F1 Anaphora · RBI draft, where does the stop switch go · SWITCH · #130
+- LI Tue · S7xI6 · Buyer pain + fix · F17 A/B thought experiment · two homestays, one synced · ROOMS · #131
+- LI Wed · S5xI2 · Buyer pain + fix · F2 R.I.P. · R.I.P. the admission PDF · NURSERY · #132
+- LI Thu · S5xI8 · Buyer pain + fix · F20 Diverging curves · two shops, holiday hours online · WEBSITE · #133
+- LI Fri · S11xI8 · Offer · F7 Odd-precision · 3-image doc, 53.4% leftover code, 1 Mar · CLEANUP · #134
+- LI Sat · none · Proof and people · F16 · the first 72 hours · – · #135
+- LI Sun · S11xI8 · Offer · reel #2 (EN VO pending) · delete old app code first · CLEANUP · #136
+- IG Mon · S7xI6 · Buyer pain + fix · #13 static, EXPERIMENT Mon single · one room sold twice · ROOMS · #137
+- IG Tue · S5xI2 · Buyer pain + fix · #11 Numbered With A Favourite reel · 3 things parents check · NURSERY · #138
+- IG Wed · S9xI1 · Buyer pain + fix · #18 Cold Open reel · 11 pm panic, stop switch · SWITCH · #139
+- IG Thu · S11xI8 · Buyer pain + fix · #2 Negative Command reel · delete old app code · CLEANUP · #140
+- IG Fri · S5xI8 · Buyer pain + fix · #13 Before And After reel · holiday hours paper vs website · WEBSITE · #141
+- IG Sat · S5xI2 · Offer · single · admission page before 28 Dec · NURSERY · #142
+- FB Tue · S5xI8 · reel (Hindi VO) · shops: holiday hours online · WEBSITE · #143
+- FB Wed · S11xI8 · reel (Hindi VO) · old app code stops 1 March · CLEANUP · #144
+- FB Thu · S5xI2 · reel (Hindi VO) · preschool admission page · NURSERY · #145
+- FB Fri · S7xI6 · image · one room sold twice · ROOMS · #146
+- FB Sat · S9xI1 · image · stop switch for co-op/SFB apps · SWITCH · #147
+- FB Sun · S5xI8 · Offer · image, Hindi · shop website, free estimate · WEBSITE · #148
+- Threads Mon-Sun · S11xI8 apps installed ever (#149) · S9xI1 would you set a limit (#150) · S7xI6 how you find a double booking, image (#151) · none: question customers asked most in 2026 (#152) · S5xI2 PDF or page, DM NURSERY (#153) · S5xI8 hours on the shutter, image, DM WEBSITE (#154) · none: what you won't build in 2027 (#155)
+- LI personal Mon-Sun · F20 AI wrote/reviewed, who approved (#156) · F2 R.I.P. single-number estimate, P.S. estimate (#157) · F1 holiday change freeze (#158) · F4 NEEDS STORY first US/UK client (#159) · F17 overlap hours, P.S. S13 trial (#160) · F12 where not to use AI (#161) · F10 launch is the cheapest day (#162)
+
+Tracking problems (insights 2026-12-11): LinkedIn 401 (23 posts, token needs rw_organization_admin + r_organization_social); Facebook (#10) read_insights + pages_read_engagement (15) and (#100) insights field (4); Instagram (#100) insights field (1); LinkedIn personal posted manually can't be tracked (3). 13 posts missed their time (auto-post off/PostDesk not running), status failed. 0 leads recorded.

@@ -89,7 +89,7 @@ No pair on two accounts the same day (R4, checked by `calendar.py`). LinkedIn co
 - LinkedIn company + personal: humanizer audit regexes (banned vocabulary, 'Here's what', negative parallelism, em-dash density, question-first, links in body): 0 hits after two fixes; 0-2 hashtags; links in first comment.
 - Hooks scored with `hookscore.py`: #2 92.6, #13 81.6, #18 75.1, #11 55.6; none used on IG reels in the last 4 weeks.
 - Every image and reel frame opened and checked: no overflow or clipping.
-- `calendar.py check`: see log.md for the result after create_posts.
+- `calendar.py check` after create_posts (PostDesk 130-162): OK, and still OK if the held #77 and #71 are re-approved on their days.
 
 ## Needs a human
 
