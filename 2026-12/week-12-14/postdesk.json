@@ -1,0 +1,806 @@
+[
+ {
+  "campaign": "Week of 2026-12-14",
+  "platform": "linkedin",
+  "scheduled_at": "2026-12-14 13:30",
+  "title": "W51 – S9xI1 – Buyer pain + fix – RBI draft: where does the stop switch go in your app – keyword SWITCH – English – CHECK: RBI draft 23 Nov, comments 14 Dec, 1 Jul 2027",
+  "service": "S9",
+  "industry": "I1",
+  "pillar": "Buyer pain + fix",
+  "hook": "F1 Platform Risk Anaphora",
+  "lead_keyword": "SWITCH",
+  "language": "english",
+  "content": "Comments on RBI's draft digital-fraud safeguards close today, 14 December.\n\nThe draft, published on 23 November, proposes an emergency stop switch for outgoing debits, limits customers set themselves, an overall daily limit, channel and time restrictions, digital channels switched off by default for new customers, and a trusted person for some high-value transfers. Most of it is proposed from 1 July 2027. It's still a draft.\n\nThe rule will get written in Mumbai. The hard part will get decided on a 6-inch screen.\n\nIf the stop switch sits five menus deep, a panicking customer won't find it at 11 pm.\nIf limits are shown as codes and toggles, nobody will set them.\nIf \"off by default\" has no clear way to switch on, the support queue fills up instead.\n\nWhat we'd start on in January, before the final rules:\n\n→ put the switch two taps from the home screen, with one plain sentence on what it stops\n→ show limits as \"how much can leave my account today\", editable in one place\n→ test both with real customers under time pressure, not only with the product team\n\nBank and fintech product heads: where would the stop switch sit in your app today?\n\nP.S. DM us SWITCH for a free 20-minute call on your app's safety screens. Link in the first comment.",
+  "hashtags": [
+   "#banking",
+   "#UXdesign"
+  ],
+  "first_comment": "More on how we work: https://softnear.com/services/ui-ux-design?utm_source=linkedin&utm_medium=social&utm_campaign=2026-12-14-S9-I1",
+  "link_url": "",
+  "media_urls": [
+   "https://raw.githubusercontent.com/softneartechnologies/social-assets-softnear/main/2026-12/week-12-14/li-mon-switch/slide-01.png"
+  ],
+  "post_type": "post",
+  "media_brief": "Research: T1, R1, R4 (see 2026-12/week-12-14/research.md). Formula/hook: F1 Platform Risk Anaphora. Plan role: proven.\nSlide 1: Banks & payment apps / RBI's draft wants a stop switch. Can your customer find it? / Comments close 14 December. Proposed from 1 July 2027. / chips: Stop switch, Own limits, Off by default\nAlt text: RBI's draft wants a stop switch. Can your customer find it? (Softnear brand card, blue and yellow on white).\nSource (CHECK): RBI draft directions, 23 Nov 2026: additional safeguards for electronic banking transactions (emergency stop switch for customer-initiated outgoing debits; customised transaction and beneficiary limits; overall daily limit across digital channels; channel and time restrictions; digital channels disabled by default for new customers; trusted person mechanism for selected high-value transfers; wider definition of bank negligence). Comments till 14 Dec 2026. Proposed effective 1 Jul 2027 (negligence provisions 1 Jan 2027). DRAFT, not final. Via https://newsonair.gov.in/rbi-proposes-additional-safeguards-for-electronic-banking-transactions-to-protect-customers-from-digital-fraud/ and https://www.barristery.in/2026/11/rbi-digital-payment-rules-2026-proposed.html",
+  "_id": "li-mon-switch"
+ },
+ {
+  "campaign": "Week of 2026-12-14",
+  "platform": "linkedin",
+  "scheduled_at": "2026-12-15 13:30",
+  "title": "W51 – S7xI6 – Buyer pain + fix – New Year peak: one room, three booking sites, one sync – keyword ROOMS – English",
+  "service": "S7",
+  "industry": "I6",
+  "pillar": "Buyer pain + fix",
+  "hook": "F17 Controlled A/B Anecdote (thought experiment)",
+  "lead_keyword": "ROOMS",
+  "language": "english",
+  "content": "Two homestays, same hill station, same number of rooms, same New Year rate.\n\nBoth sell their rooms on their own website and on two booking sites.\n\nHomestay A updates availability by hand. Someone checks the booking sites in the morning and blocks the rooms that sold overnight.\n\nHomestay B has its booking engine, its property management system and the channel manager talking to each other through APIs. A room sold anywhere disappears everywhere within a minute or two.\n\nFor eleven months of the year, you can't tell them apart.\n\nThen comes the last week of December. Bookings arrive at midnight, from three places, for the same few rooms. Homestay A finds out on 31 December that two families have the same room. One of them is standing at reception.\n\nHomestay B has a quiet New Year.\n\nThe difference is whether the systems are connected. What we'd check before Christmas:\n\n→ does every channel update from one source of availability?\n→ what happens when a sync fails? Does anyone get an alert?\n→ are rates and cancellation terms the same on every channel?\n\nHotel and homestay owners: how do you find out about a double booking today?\n\nP.S. DM us ROOMS for a free 20-minute call on your booking integrations. Link in the first comment.",
+  "hashtags": [
+   "#hospitality",
+   "#hoteltech"
+  ],
+  "first_comment": "More on how we work: https://softnear.com/services?utm_source=linkedin&utm_medium=social&utm_campaign=2026-12-14-S7-I6",
+  "link_url": "",
+  "media_urls": [
+   "https://raw.githubusercontent.com/softneartechnologies/social-assets-softnear/main/2026-12/week-12-14/li-tue-rooms/slide-01.png"
+  ],
+  "post_type": "post",
+  "media_brief": "Research: T5, R1, R4 (see 2026-12/week-12-14/research.md). Formula/hook: F17 Controlled A/B Anecdote (thought experiment). Plan role: proven.\nSlide 1: Hotels & homestays / One room. Three booking sites. One source of truth. / New Year week is double-booking week. / chips: Booking engine, Channel manager, Sync alerts\nAlt text: One room. Three booking sites. One source of truth. (Softnear brand card, blue and yellow on white).",
+  "_id": "li-tue-rooms"
+ },
+ {
+  "campaign": "Week of 2026-12-14",
+  "platform": "linkedin",
+  "scheduled_at": "2026-12-16 13:30",
+  "title": "W51 – S5xI2 – Buyer pain + fix – R.I.P. the admission PDF: nursery forms close 28 Dec – keyword NURSERY – English – CHECK: Delhi nursery forms 1-28 Dec, list 20 Jan",
+  "service": "S5",
+  "industry": "I2",
+  "pillar": "Buyer pain + fix",
+  "hook": "F2 R.I.P. Category Obituary",
+  "lead_keyword": "NURSERY",
+  "language": "english",
+  "content": "R.I.P. the admission PDF.\n\nIt served schools well. Dates, fees, documents and the points system, all in one file the office could email around.\n\nIt stopped working the day parents started choosing schools on their phones.\n\nDelhi's nursery admission window for 2027-28 opened on 1 December and closes on 28 December, with the first list due on 20 January, per the Directorate of Education's circular. This fortnight, parents are opening school websites one after another, usually at night, usually on a phone.\n\nWhat they're looking for, in order:\n\n1. The dates and the document list, readable without downloading anything\n2. Real photos of real classrooms\n3. A way to book a visit or message the office\n\nA pinch-to-zoom PDF loses at step 1. Stock photos lose at step 2. A \"contact us\" page with a landline loses at step 3.\n\nNone of this needs a new website. It needs one admission page designed for a parent on a phone, live before the forms close.\n\nPrincipals and school owners: which question does your office answer most often during admissions?\n\nP.S. DM us NURSERY for a free 20-minute call on your admission page. Link in the first comment.",
+  "hashtags": [
+   "#education",
+   "#schools"
+  ],
+  "first_comment": "More on how we work: https://softnear.com/services?utm_source=linkedin&utm_medium=social&utm_campaign=2026-12-14-S5-I2",
+  "link_url": "",
+  "media_urls": [
+   "https://raw.githubusercontent.com/softneartechnologies/social-assets-softnear/main/2026-12/week-12-14/li-wed-nursery/slide-01.png"
+  ],
+  "post_type": "post",
+  "media_brief": "Research: T3, R1, R2 (see 2026-12/week-12-14/research.md). Formula/hook: F2 R.I.P. Category Obituary. Plan role: proven.\nSlide 1: Preschools & schools / R.I.P. the admission PDF. / Delhi nursery forms close 28 December. Parents compare on phones. / chips: Dates on the page, Real photos, Book a visit\nAlt text: R.I.P. the admission PDF. (Softnear brand card, blue and yellow on white).\nSource (CHECK): Delhi DoE circular, 20 Nov 2026: nursery/entry-level admissions 2027-28 in private unaided schools, forms 1-28 Dec 2026, first list 20 Jan 2027 (EWS/DG seats run a separate process, same window). Via https://www.edutribe.in/blog/delhi-nursery-admissions-2027-28-schedule-parent-guide and https://school.careers360.com/articles/delhi-ews-nursery-admission-2027-28",
+  "_id": "li-wed-nursery"
+ },
+ {
+  "campaign": "Week of 2026-12-14",
+  "platform": "linkedin",
+  "scheduled_at": "2026-12-17 13:30",
+  "title": "W51 – S5xI8 – Buyer pain + fix – two shops on one street: holiday hours online – keyword WEBSITE – English",
+  "service": "S5",
+  "industry": "I8",
+  "pillar": "Buyer pain + fix",
+  "hook": "F20 Diverging-Curves Close",
+  "lead_keyword": "WEBSITE",
+  "language": "english",
+  "content": "Two shops on the same street, selling the same things, open the same hours.\n\nOne has a website that shows this week's hours, today's offer and a WhatsApp button. The other has a paper notice taped to the shutter.\n\nIn June, the difference is small. In the last two weeks of December, it isn't.\n\nHours change around Christmas and New Year. Sales start and end. People check before they leave home: are you open today, is the offer still on, do you have it in stock? The shop that answers online gets the visit. The other one gets a closed-door guess.\n\nThat gap grows every season the second shop waits, because the first one keeps collecting the searches, the reviews and the WhatsApp contacts.\n\nFor a shop website, the useful part is small:\n\n→ this week's hours on the home page, matching the Google profile\n→ the current offer, with a WhatsApp button next to it\n→ map, phone and parking on one screen that loads fast on mobile data\n\nRetail and shop owners: what do customers ask you most before they visit?\n\nP.S. DM us WEBSITE for a free 20-minute call on your shop's website. Link in the first comment.",
+  "hashtags": [
+   "#retail",
+   "#smallbusiness"
+  ],
+  "first_comment": "More on how we work: https://softnear.com/services?utm_source=linkedin&utm_medium=social&utm_campaign=2026-12-14-S5-I8",
+  "link_url": "",
+  "media_urls": [
+   "https://raw.githubusercontent.com/softneartechnologies/social-assets-softnear/main/2026-12/week-12-14/li-thu-shop/slide-01.png"
+  ],
+  "post_type": "post",
+  "media_brief": "Research: T4, R1, R2 (see 2026-12/week-12-14/research.md). Formula/hook: F20 Diverging-Curves Close. Plan role: proven.\nSlide 1: Shop owners / Holiday hours on the shutter? Put them online. / Customers check before they leave home. / chips: This week's hours, Today's offer, WhatsApp button\nAlt text: Holiday hours on the shutter? Put them online. (Softnear brand card, blue and yellow on white).",
+  "_id": "li-thu-shop"
+ },
+ {
+  "campaign": "Week of 2026-12-14",
+  "platform": "linkedin",
+  "scheduled_at": "2026-12-18 13:30",
+  "title": "W51 – S11xI8 – Offer – leftover app code; script tags stop 1 Mar – keyword CLEANUP – English – CHECK: 53.4% vendor audit, Shopify script tags 1 Mar 2027",
+  "service": "S11",
+  "industry": "I8",
+  "pillar": "Offer",
+  "hook": "F7 Odd-Precision Ledger",
+  "lead_keyword": "CLEANUP",
+  "language": "english",
+  "content": "53.4% of 1,495 Shopify stores in one recent scan still load code from apps they no longer use.\n\nThe scan was published on 20 November by an app developer, so treat it as one data point. It matches what we see when we open a theme that has been through a few years of apps: snippets, tracking tags and widgets nobody remembers installing.\n\nToday that leftover code mostly costs speed. On 1 March 2027 it starts costing more. Shopify's deprecation notice says storefront script tags stop running on that date, and no new ones could be created or updated after 1 October 2026.\n\nIf a review widget, a tracking pixel or a delivery-date message still loads through a script tag, it will quietly stop working in March.\n\nThe clean-up is short and unglamorous:\n\n1. List every app the store has ever installed, live or deleted\n2. Find the code each one left in the theme and remove what's dead\n3. Move what you still need to theme app extensions or web pixels, and test before Q1 sales start\n\nThe three slides show the plan.\n\nD2C founders and e-commerce heads: when did someone last look at your theme code, not just the theme?\n\nP.S. DM us CLEANUP for a free 20-minute call on your store's leftover code. Link in the first comment.",
+  "hashtags": [
+   "#Shopify",
+   "#ecommerce"
+  ],
+  "first_comment": "More on how we work: https://softnear.com/services?utm_source=linkedin&utm_medium=social&utm_campaign=2026-12-14-S11-I8",
+  "link_url": "",
+  "media_urls": [
+   "https://raw.githubusercontent.com/softneartechnologies/social-assets-softnear/main/2026-12/week-12-14/li-fri-scripts/slide-01.png",
+   "https://raw.githubusercontent.com/softneartechnologies/social-assets-softnear/main/2026-12/week-12-14/li-fri-scripts/slide-02.png",
+   "https://raw.githubusercontent.com/softneartechnologies/social-assets-softnear/main/2026-12/week-12-14/li-fri-scripts/slide-03.png"
+  ],
+  "post_type": "carousel",
+  "media_brief": "Research: T2, R1, R7 (see 2026-12/week-12-14/research.md). Formula/hook: F7 Odd-Precision Ledger. Plan role: variation.\nSlide 1: Shopify stores, Nov 2026 scan / 53.4% / still load leftover app code / 1,495 stores, scanned by an app developer (one data point).\nSlide 2: 1 March 2027 / Storefront script tags stop running. / Shopify's deprecation notice. No new script tags since 1 October. / chips: Review widgets, Tracking, Delivery messages\nSlide 3: The clean-up / List. Remove. Move. / List every app, live or deleted; Remove the code that's dead; Move the rest to theme app extensions or web pixels\nAlt text: still load leftover app code (Softnear brand card, blue and yellow on white).\nSource (CHECK): Shopify script tag deprecation (official): storefront script tags stop running on 1 March 2027; no script tags can be created or updated after 1 Oct 2026; order status page script tags stopped 26 Aug 2026. Replace with theme app extensions / web pixels. https://shopify.dev/docs/apps/build/online-store/script-tag-deprecation\nSource (CHECK): Shopify Community post, 20 Nov 2026, by an app developer (discloses they sell a checker): of 1,495 live stores scanned, 53.4% (798) still fired leftover script code from inactive apps. Vendor data, directional. https://community.shopify.com/t/719625",
+  "_id": "li-fri-scripts"
+ },
+ {
+  "campaign": "Week of 2026-12-14",
+  "platform": "linkedin",
+  "scheduled_at": "2026-12-19 10:30",
+  "title": "W51 – No service – Proof and people – what the first 72 hours with us look like – keyword none – English",
+  "service": "",
+  "industry": "",
+  "pillar": "Proof and people",
+  "hook": "F16 Status-Strip Humility",
+  "lead_keyword": "",
+  "language": "english",
+  "content": "We've been building software since 2018, for startups, agencies and enterprises in India, the USA, the UK and Europe. That sentence is on a lot of websites. In practice, it means the first 72 hours of working with us, which is the part nobody can fake.\n\nBefore anything else, an NDA. We sign it before you share a line of code or a document.\n\nEvery enquiry gets a reply within one business day.\n\nIf you're hiring dedicated developers, they're onboarded within 72 hours. And there's a 7-day risk-free trial, so the decision is made on real work, not on a CV.\n\nNone of this is impressive on its own. It's the boring part. But in our experience, the boring part is what clients remember when they decide whether to come back.\n\nThe 500+ mobile app projects and the 4.8 rating on Clutch are what people see. The first 72 hours, done the same way every time, are how they get built.\n\nFounders and CTOs: what did your best outsourcing partner get right in the first week?",
+  "hashtags": [
+   "#outsourcing"
+  ],
+  "first_comment": "",
+  "link_url": "",
+  "media_urls": [
+   "https://raw.githubusercontent.com/softneartechnologies/social-assets-softnear/main/2026-12/week-12-14/li-sat-proof/slide-01.png"
+  ],
+  "post_type": "post",
+  "media_brief": "Research: R7 (proof post, plain process), Section 5 (see 2026-12/week-12-14/research.md). Formula/hook: F16 Status-Strip Humility. Plan role: proven.\nSlide 1: Since 2018 / 72 hrs / NDA first. Reply in one business day. / Dedicated developers onboarded within 72 hours. 7-day risk-free trial.\nAlt text: NDA first. Reply in one business day. (Softnear brand card, blue and yellow on white).",
+  "_id": "li-sat-proof"
+ },
+ {
+  "campaign": "Week of 2026-12-14",
+  "platform": "linkedin",
+  "scheduled_at": "2026-12-20 10:30",
+  "title": "W51 – S11xI8 – Offer – video: delete old app code first – keyword CLEANUP – English (English VO pending, music cut) – CHECK: 53.4% vendor audit, Shopify script tags 1 Mar 2027",
+  "service": "S11",
+  "industry": "I8",
+  "pillar": "Offer",
+  "hook": "#2 Negative Command",
+  "lead_keyword": "CLEANUP",
+  "language": "english",
+  "content": "Stop adding Shopify apps for a week. Delete what the old ones left behind first.\n\nStorefront script tags stop running on 1 March 2027, per Shopify's deprecation notice. One recent scan of 1,495 stores found that more than half still load code from apps they no longer use.\n\nThe fix takes two steps: list every app the store has installed, live or deleted, and remove the dead code. Then move what you still need to theme app extensions or web pixels.\n\nThe 30-second version is in the video.\n\nShopify store owners: how many apps has your store installed since launch?\n\nP.S. DM us CLEANUP for a free 20-minute call. Link in the first comment.",
+  "hashtags": [
+   "#Shopify"
+  ],
+  "first_comment": "More on how we work: https://softnear.com/services?utm_source=linkedin&utm_medium=social&utm_campaign=2026-12-14-S11-I8",
+  "link_url": "",
+  "media_urls": [
+   "https://raw.githubusercontent.com/softneartechnologies/social-assets-softnear/main/2026-12/week-12-14/reel-scripts/reel.mp4"
+  ],
+  "post_type": "reel",
+  "media_brief": "Research: T2, R1, R7 (see 2026-12/week-12-14/research.md). Formula/hook: #2 Negative Command. Plan role: variation.\nREEL reel-scripts · hook #2 Negative Command scored 92.6 STRONG (hookscore.py) · 6 frames, 1080x1920, English on-screen text · music: original 'drive' bed from _system/music.py.\nVOICEOVER NOT BUILT: Bloom balance 0.2115 credits on 11 Dec 2026, and the cloud run has no other TTS (ElevenLabs/Bing blocked by the network allowlist). Attached = music cut (original bed, no copyright risk). Last week's insights: the one reel that went out without a voice was a bottom-5 post. Build the voiced version with _system/build_vo.py (see script.md in the reel folder) and swap the media before approving.\nFrame 1: on screen \"Stop adding apps. Delete what the old ones left. / Uninstalled apps can leave code behind.\" · VO (en): Stop adding Shopify apps. First, delete the code the old ones left behind.\nFrame 2: on screen \"Storefront script tags stop running. / From Shopify's own deprecation notice.\" · VO (en): On the first of March 2027, Shopify stops running script tags on storefronts. Anything still loading that way stops working.\nFrame 3: on screen \"of stores still load leftover app code / 1,495 stores, scanned by an app developer.\" · VO (en): One audit of about fifteen hundred stores found more than half still load code from apps they no longer use.\nFrame 4: on screen \"List every app, live or deleted. / Then find the code each one added to your theme.\" · VO (en): Step one: list every app you've installed, live or deleted, and find the code each one added to your theme.\nFrame 5: on screen \"Remove the dead code. Move the rest. / To theme app extensions and web pixels.\" · VO (en): Step two: remove what's dead, and move what you still need to theme app extensions or web pixels. Less code to load, and nothing left to break in March.\nFrame 6: on screen \"Comment CLEANUP / Free 20-minute call on your store's leftover code.\" · VO (en): Comment CLEANUP. At Softnear, we clean up Shopify stores before the deadline does it for you.\nSource (CHECK): Shopify script tag deprecation (official): storefront script tags stop running on 1 March 2027; no script tags can be created or updated after 1 Oct 2026; order status page script tags stopped 26 Aug 2026. Replace with theme app extensions / web pixels. https://shopify.dev/docs/apps/build/online-store/script-tag-deprecation\nSource (CHECK): Shopify Community post, 20 Nov 2026, by an app developer (discloses they sell a checker): of 1,495 live stores scanned, 53.4% (798) still fired leftover script code from inactive apps. Vendor data, directional. https://community.shopify.com/t/719625",
+  "_id": "li-sun-video"
+ },
+ {
+  "campaign": "Week of 2026-12-14",
+  "platform": "instagram",
+  "scheduled_at": "2026-12-14 19:30",
+  "title": "W51 – S7xI6 – Buyer pain + fix – EXPERIMENT Mon 19:30 single: one room sold twice – keyword ROOMS – Hindi",
+  "service": "S7",
+  "industry": "I6",
+  "pillar": "Buyer pain + fix",
+  "hook": "#13 Before And After (static)",
+  "lead_keyword": "ROOMS",
+  "language": "hindi",
+  "content": "होमस्टे और होटल ओनर्स: 31 दिसंबर को एक ही रूम दो फ़ैमिली को बिक गया तो?\n\nआपकी वेबसाइट, दो बुकिंग साइट्स, और सुबह कोई हाथ से रूम ब्लॉक करता है। रात 12 बजे दो बुकिंग आ गईं, एक ही रूम के लिए। पता चलता है 31 दिसंबर को, रिसेप्शन पर।\n\nSoftnear में हम आपका booking engine, PMS और channel manager API से जोड़ते हैं। एक जगह रूम बिका, बाकी सब जगह से हट गया।\n\nComment ROOMS करो, 20 मिनट की फ्री कॉल के लिए।",
+  "hashtags": [
+   "#homestay",
+   "#hotelbusiness",
+   "#channelmanager",
+   "#hotelsinindia"
+  ],
+  "first_comment": "",
+  "link_url": "",
+  "media_urls": [
+   "https://raw.githubusercontent.com/softneartechnologies/social-assets-softnear/main/2026-12/week-12-14/ig-mon-rooms/slide-01.png"
+  ],
+  "post_type": "post",
+  "media_brief": "Research: T5, R3, R6 (experiment: Mon 19:30 with a single image instead of a carousel; slot kept) (see 2026-12/week-12-14/research.md). Formula/hook: #13 Before And After (static). Plan role: experiment.\nSlide 1: Hotels & homestays / One room. Sold twice. / New Year week is double-booking week. Connect your channels. / chips: Your website, Booking sites, One sync\nAlt text: One room. Sold twice. (Softnear brand card, blue and yellow on white).",
+  "_id": "ig-mon-rooms"
+ },
+ {
+  "campaign": "Week of 2026-12-14",
+  "platform": "instagram",
+  "scheduled_at": "2026-12-15 19:30",
+  "title": "W51 – S5xI2 – Buyer pain + fix – 3 things parents check, number 3 decides the visit – keyword NURSERY – Hindi (Hindi VO pending, music cut) – CHECK: Delhi nursery forms 1-28 Dec, list 20 Jan",
+  "service": "S5",
+  "industry": "I2",
+  "pillar": "Buyer pain + fix",
+  "hook": "#11 Numbered With A Favourite",
+  "lead_keyword": "NURSERY",
+  "language": "hindi",
+  "content": "प्रीस्कूल ओनर्स: दिल्ली में नर्सरी फ़ॉर्म 28 दिसंबर तक हैं।\n\nपेरेंट्स अभी रात को फ़ोन पर एक के बाद एक preschool website खोल रहे हैं।\n\nवो तीन चीज़ें देखते हैं: तारीख़ें और डॉक्यूमेंट्स (PDF में नहीं), असली क्लासरूम की फ़ोटो, और विज़िट बुक करने का बटन। तीसरी चीज़ तय करती है कि वो आएंगे या नहीं।\n\nComment NURSERY करो, Softnear के साथ 20 मिनट की फ्री कॉल के लिए।",
+  "hashtags": [
+   "#preschool",
+   "#nurseryadmission",
+   "#schoolwebsite",
+   "#delhischools"
+  ],
+  "first_comment": "",
+  "link_url": "",
+  "media_urls": [
+   "https://raw.githubusercontent.com/softneartechnologies/social-assets-softnear/main/2026-12/week-12-14/reel-nursery/reel.mp4"
+  ],
+  "post_type": "reel",
+  "media_brief": "Research: T3, R2, R3 (see 2026-12/week-12-14/research.md). Formula/hook: #11 Numbered With A Favourite. Plan role: proven.\nREEL reel-nursery · hook #11 Numbered With A Favourite scored 55.6 OK (hookscore.py) · 6 frames, 1080x1920, English on-screen text · music: original 'uplift' bed from _system/music.py.\nVOICEOVER NOT BUILT: Bloom balance 0.2115 credits on 11 Dec 2026, and the cloud run has no other TTS (ElevenLabs/Bing blocked by the network allowlist). Attached = music cut (original bed, no copyright risk). Last week's insights: the one reel that went out without a voice was a bottom-5 post. Build the voiced version with _system/build_vo.py (see script.md in the reel folder) and swap the media before approving.\nFrame 1: on screen \"3 things parents check on your website. Number 3 decides the visit. / Delhi nursery forms close on 28 December.\" · VO (hi): पेरेंट्स आपकी प्रीस्कूल वेबसाइट पर तीन चीज़ें देखते हैं। तीसरी तय करती है कि वो विज़िट करेंगे या नहीं।\nFrame 2: on screen \"Forms close 28 December. / First list on 20 January 2027 (DoE).\" · VO (hi): दिल्ली में नर्सरी फ़ॉर्म 28 दिसंबर तक हैं। पेरेंट्स अभी फ़ोन पर स्कूल कंपेयर कर रहे हैं।\nFrame 3: on screen \"Dates and documents, not in a PDF. / Readable on a phone.\" · VO (hi): एक: एडमिशन की तारीख़ें और डॉक्यूमेंट लिस्ट पेज पर ही, PDF के अंदर नहीं।\nFrame 4: on screen \"Real photos of real classrooms. / Not stock photos of somebody else's kids.\" · VO (hi): दो: आपकी असली क्लासरूम की फ़ोटो, स्टॉक फ़ोटो नहीं।\nFrame 5: on screen \"A visit button that works. / Pick a slot, or WhatsApp the office.\" · VO (hi): तीन: विज़िट का बटन जो सच में काम करे। स्लॉट चुनो या ऑफ़िस को WhatsApp करो। यही तय करता है कि पेरेंट्स आएंगे।\nFrame 6: on screen \"Comment NURSERY / Free 20-minute call on your admission page.\" · VO (hi): कमेंट करो NURSERY। Softnear में हम ऐसी स्कूल वेबसाइट बनाते हैं, जो पेरेंट्स फ़ोन पर आसानी से इस्तेमाल करें।\nSource (CHECK): Delhi DoE circular, 20 Nov 2026: nursery/entry-level admissions 2027-28 in private unaided schools, forms 1-28 Dec 2026, first list 20 Jan 2027 (EWS/DG seats run a separate process, same window). Via https://www.edutribe.in/blog/delhi-nursery-admissions-2027-28-schedule-parent-guide and https://school.careers360.com/articles/delhi-ews-nursery-admission-2027-28",
+  "_id": "ig-tue-reel-nursery"
+ },
+ {
+  "campaign": "Week of 2026-12-14",
+  "platform": "instagram",
+  "scheduled_at": "2026-12-16 19:30",
+  "title": "W51 – S9xI1 – Buyer pain + fix – 11 pm panic: find the stop switch – keyword SWITCH – Hindi (Hindi VO pending, music cut) – CHECK: RBI draft 23 Nov, comments 14 Dec, 1 Jul 2027",
+  "service": "S9",
+  "industry": "I1",
+  "pillar": "Buyer pain + fix",
+  "hook": "#18 Cold Open Demo",
+  "lead_keyword": "SWITCH",
+  "language": "hindi",
+  "content": "बैंक ऐप टीम्स: RBI का ड्राफ़्ट हर ऐप में स्टॉप स्विच चाहता है।\n\n23 नवंबर के इस ड्राफ़्ट में इमरजेंसी स्टॉप स्विच, कस्टमर की अपनी लिमिट, और नए कस्टमर के लिए डिजिटल चैनल शुरू में बंद रखने की बात है। ज़्यादातर नियम जुलाई 2027 से प्रस्तावित हैं।\n\nनियम मुंबई में लिखे जाएंगे, पर असली काम ऐप की स्क्रीन पर होगा। रात 11 बजे घबराया हुआ कस्टमर वो स्विच ढूंढ पाएगा?\n\nComment SWITCH करो, आपके ऐप की सेफ़्टी स्क्रीन्स पर 20 मिनट की फ्री कॉल के लिए।",
+  "hashtags": [
+   "#fintech",
+   "#bankingapp",
+   "#uxdesign",
+   "#rbi"
+  ],
+  "first_comment": "",
+  "link_url": "",
+  "media_urls": [
+   "https://raw.githubusercontent.com/softneartechnologies/social-assets-softnear/main/2026-12/week-12-14/reel-switch/reel.mp4"
+  ],
+  "post_type": "reel",
+  "media_brief": "Research: T1, R2, R3 (see 2026-12/week-12-14/research.md). Formula/hook: #18 Cold Open Demo. Plan role: proven.\nREEL reel-switch · hook #18 Cold Open Demo scored 75.1 STRONG (hookscore.py) · 6 frames, 1080x1920, English on-screen text · music: original 'drive' bed from _system/music.py.\nVOICEOVER NOT BUILT: Bloom balance 0.2115 credits on 11 Dec 2026, and the cloud run has no other TTS (ElevenLabs/Bing blocked by the network allowlist). Attached = music cut (original bed, no copyright risk). Last week's insights: the one reel that went out without a voice was a bottom-5 post. Build the voiced version with _system/build_vo.py (see script.md in the reel folder) and swap the media before approving.\nFrame 1: on screen \"Your customer panics at 11 pm. Can they find the stop switch? / RBI's draft wants one in every app.\" · VO (hi): बैंक ऐप्स: रात 11 बजे आपका कस्टमर घबराया हुआ है। क्या उसे स्टॉप स्विच मिलेगा?\nFrame 2: on screen \"Safeguards the customer controls / \" · VO (hi): RBI के 23 नवंबर के ड्राफ़्ट में है: इमरजेंसी स्टॉप स्विच, कस्टमर की अपनी लिमिट, और नए कस्टमर के लिए डिजिटल चैनल शुरू में बंद।\nFrame 3: on screen \"A switch nobody finds isn't a safeguard. / Two taps from the home screen. Not five menus deep.\" · VO (hi): जो स्विच मिले ही नहीं, वो सेफ़्टी नहीं है। होम स्क्रीन से दो टैप में, पांच मेन्यू के अंदर नहीं।\nFrame 4: on screen \"Set a limit in plain words. / \"How much can leave my account today?\"\" · VO (hi): लिमिट आसान भाषा में। कस्टमर देख सके कि आज अकाउंट से कितना पैसा जा सकता है, और एक ही जगह बदल सके।\nFrame 5: on screen \"Design it now. Test it with real customers. / It's a draft. The screens take longer than the rule.\" · VO (hi): ये अभी ड्राफ़्ट है, जुलाई 2027 से प्रस्तावित। डिज़ाइन अभी करो, और असली कस्टमर्स के साथ टेस्ट करो, घबराए हुए कस्टमर के साथ भी।\nFrame 6: on screen \"Comment SWITCH / Free 20-minute call on your app's safety screens.\" · VO (hi): कमेंट करो SWITCH। Softnear में हम ऐसी बैंकिंग स्क्रीन डिज़ाइन करते हैं, जो घबराहट में भी इस्तेमाल हो सकें।\nSource (CHECK): RBI draft directions, 23 Nov 2026: additional safeguards for electronic banking transactions (emergency stop switch for customer-initiated outgoing debits; customised transaction and beneficiary limits; overall daily limit across digital channels; channel and time restrictions; digital channels disabled by default for new customers; trusted person mechanism for selected high-value transfers; wider definition of bank negligence). Comments till 14 Dec 2026. Proposed effective 1 Jul 2027 (negligence provisions 1 Jan 2027). DRAFT, not final. Via https://newsonair.gov.in/rbi-proposes-additional-safeguards-for-electronic-banking-transactions-to-protect-customers-from-digital-fraud/ and https://www.barristery.in/2026/11/rbi-digital-payment-rules-2026-proposed.html",
+  "_id": "ig-wed-reel-switch"
+ },
+ {
+  "campaign": "Week of 2026-12-14",
+  "platform": "instagram",
+  "scheduled_at": "2026-12-17 19:30",
+  "title": "W51 – S11xI8 – Buyer pain + fix – delete old app code first – keyword CLEANUP – Hindi (Hindi VO pending, music cut) – CHECK: 53.4% vendor audit, Shopify script tags 1 Mar 2027",
+  "service": "S11",
+  "industry": "I8",
+  "pillar": "Buyer pain + fix",
+  "hook": "#2 Negative Command",
+  "lead_keyword": "CLEANUP",
+  "language": "hindi",
+  "content": "Shopify स्टोर ओनर्स: नया ऐप डालने से पहले, पुराने ऐप्स का छोड़ा हुआ कोड हटाओ।\n\nShopify के मुताबिक़ 1 मार्च 2027 से स्टोरफ़्रंट पर script tags चलना बंद हो जाएंगे। एक हालिया ऑडिट में आधे से ज़्यादा स्टोर अब भी उन ऐप्स का कोड लोड कर रहे थे, जो इस्तेमाल ही नहीं होते।\n\nहर ऐप की लिस्ट बनाओ, बेकार कोड हटाओ, और ज़रूरी चीज़ें theme app extensions या web pixels पर ले जाओ।\n\nComment CLEANUP करो, Softnear के साथ 20 मिनट की फ्री कॉल के लिए।",
+  "hashtags": [
+   "#shopify",
+   "#shopifystore",
+   "#ecommerceindia",
+   "#d2cbrand"
+  ],
+  "first_comment": "",
+  "link_url": "",
+  "media_urls": [
+   "https://raw.githubusercontent.com/softneartechnologies/social-assets-softnear/main/2026-12/week-12-14/reel-scripts/reel.mp4"
+  ],
+  "post_type": "reel",
+  "media_brief": "Research: T2, R2, R3 (see 2026-12/week-12-14/research.md). Formula/hook: #2 Negative Command. Plan role: proven.\nREEL reel-scripts · hook #2 Negative Command scored 92.6 STRONG (hookscore.py) · 6 frames, 1080x1920, English on-screen text · music: original 'drive' bed from _system/music.py.\nVOICEOVER NOT BUILT: Bloom balance 0.2115 credits on 11 Dec 2026, and the cloud run has no other TTS (ElevenLabs/Bing blocked by the network allowlist). Attached = music cut (original bed, no copyright risk). Last week's insights: the one reel that went out without a voice was a bottom-5 post. Build the voiced version with _system/build_vo.py (see script.md in the reel folder) and swap the media before approving.\nFrame 1: on screen \"Stop adding apps. Delete what the old ones left. / Uninstalled apps can leave code behind.\" · VO (hi): नए Shopify ऐप्स जोड़ना बंद करो। पहले पुराने ऐप्स का छोड़ा हुआ कोड हटाओ।\nFrame 2: on screen \"Storefront script tags stop running. / From Shopify's own deprecation notice.\" · VO (hi): 1 मार्च 2027 से Shopify स्टोरफ़्रंट पर script tags चलना बंद कर देगा। जो कुछ उस तरीके से लोड हो रहा है, वो काम करना बंद कर देगा।\nFrame 3: on screen \"of stores still load leftover app code / 1,495 stores, scanned by an app developer.\" · VO (hi): करीब पंद्रह सौ स्टोर्स के एक ऑडिट में आधे से ज़्यादा स्टोर अब भी उन ऐप्स का कोड लोड कर रहे थे, जो वो इस्तेमाल ही नहीं करते।\nFrame 4: on screen \"List every app, live or deleted. / Then find the code each one added to your theme.\" · VO (hi): पहला: हर ऐप की लिस्ट बनाओ, चालू या डिलीट किया हुआ, और देखो किसने थीम में क्या कोड डाला।\nFrame 5: on screen \"Remove the dead code. Move the rest. / To theme app extensions and web pixels.\" · VO (hi): दूसरा: जो बेकार है उसे हटाओ, और जो चाहिए उसे theme app extensions या web pixels पर ले जाओ। कम कोड लोड होगा, और मार्च में कुछ नहीं टूटेगा।\nFrame 6: on screen \"Comment CLEANUP / Free 20-minute call on your store's leftover code.\" · VO (hi): कमेंट करो CLEANUP। Softnear में हम आपका Shopify स्टोर डेडलाइन से पहले साफ़ करते हैं।\nSource (CHECK): Shopify script tag deprecation (official): storefront script tags stop running on 1 March 2027; no script tags can be created or updated after 1 Oct 2026; order status page script tags stopped 26 Aug 2026. Replace with theme app extensions / web pixels. https://shopify.dev/docs/apps/build/online-store/script-tag-deprecation\nSource (CHECK): Shopify Community post, 20 Nov 2026, by an app developer (discloses they sell a checker): of 1,495 live stores scanned, 53.4% (798) still fired leftover script code from inactive apps. Vendor data, directional. https://community.shopify.com/t/719625",
+  "_id": "ig-thu-reel-scripts"
+ },
+ {
+  "campaign": "Week of 2026-12-14",
+  "platform": "instagram",
+  "scheduled_at": "2026-12-18 19:30",
+  "title": "W51 – S5xI8 – Buyer pain + fix – holiday hours: paper notice vs website – keyword WEBSITE – Hindi (Hindi VO pending, music cut)",
+  "service": "S5",
+  "industry": "I8",
+  "pillar": "Buyer pain + fix",
+  "hook": "#13 Before And After",
+  "lead_keyword": "WEBSITE",
+  "language": "hindi",
+  "content": "दुकान वालों के लिए: 24 दिसंबर से 1 जनवरी की टाइमिंग अब भी शटर पर काग़ज़ चिपकाकर बताते हो?\n\nकस्टमर घर से निकलने से पहले ऑनलाइन चेक करता है। आज खुला है? ऑफ़र चल रहा है? माल है?\n\nवेबसाइट पर तीन चीज़ें काफ़ी हैं: इस हफ़्ते की टाइमिंग (गूगल प्रोफ़ाइल जैसी ही), ऑफ़र के साथ WhatsApp बटन, और मैप, फ़ोन और पार्किंग एक स्क्रीन पर।\n\nComment WEBSITE करो, Softnear के साथ 20 मिनट की फ्री कॉल के लिए।",
+  "hashtags": [
+   "#smallbusinessindia",
+   "#shopowner",
+   "#websitedesign",
+   "#localbusiness"
+  ],
+  "first_comment": "",
+  "link_url": "",
+  "media_urls": [
+   "https://raw.githubusercontent.com/softneartechnologies/social-assets-softnear/main/2026-12/week-12-14/reel-shop/reel.mp4"
+  ],
+  "post_type": "reel",
+  "media_brief": "Research: T4, R2, R3 (see 2026-12/week-12-14/research.md). Formula/hook: #13 Before And After. Plan role: proven.\nREEL reel-shop · hook #13 Before And After scored 81.6 STRONG (hookscore.py) · 6 frames, 1080x1920, English on-screen text · music: original 'warm' bed from _system/music.py.\nVOICEOVER NOT BUILT: Bloom balance 0.2115 credits on 11 Dec 2026, and the cloud run has no other TTS (ElevenLabs/Bing blocked by the network allowlist). Attached = music cut (original bed, no copyright risk). Last week's insights: the one reel that went out without a voice was a bottom-5 post. Build the voiced version with _system/build_vo.py (see script.md in the reel folder) and swap the media before approving.\nFrame 1: on screen \"Before: holiday hours on a paper notice. / After: on Google and on your website.\" · VO (hi): पहले: क्रिसमस और न्यू ईयर की टाइमिंग, शटर पर चिपका एक काग़ज़। अब: गूगल पर और आपकी वेबसाइट पर।\nFrame 2: on screen \"Customers check online first. / Open today? Offer on? In stock?\" · VO (hi): दुकान आने से पहले लोग ऑनलाइन चेक करते हैं। आज खुला है? ऑफ़र चल रहा है? माल है?\nFrame 3: on screen \"This week's hours, on the home page. / The same as your Google profile.\" · VO (hi): पहला: इस हफ़्ते की टाइमिंग होम पेज पर, और वही गूगल प्रोफ़ाइल पर।\nFrame 4: on screen \"The offer, with a WhatsApp button. / \"Is this in stock?\" in one tap.\" · VO (hi): दूसरा: ऑफ़र के साथ WhatsApp बटन, ताकि 'ये है क्या?' एक टैप में पूछ सकें।\nFrame 5: on screen \"Map, phone, parking. One screen. / Fast on a phone, on mobile data.\" · VO (hi): तीसरा: मैप, फ़ोन नंबर और पार्किंग, एक ही स्क्रीन पर, फ़ोन पर फटाफट खुले।\nFrame 6: on screen \"Comment WEBSITE / Free 20-minute call on your shop's website.\" · VO (hi): कमेंट करो WEBSITE। Softnear में हम ऐसी वेबसाइट बनाते हैं, जो कस्टमर दुकान आने से पहले देखें।",
+  "_id": "ig-fri-reel-shop"
+ },
+ {
+  "campaign": "Week of 2026-12-14",
+  "platform": "instagram",
+  "scheduled_at": "2026-12-19 19:30",
+  "title": "W51 – S5xI2 – Offer – admission page live before 28 Dec, free estimate – keyword NURSERY – Hindi – CHECK: Delhi nursery forms 1-28 Dec, list 20 Jan",
+  "service": "S5",
+  "industry": "I2",
+  "pillar": "Offer",
+  "hook": "offer (static)",
+  "lead_keyword": "NURSERY",
+  "language": "hindi",
+  "content": "प्रीस्कूल ओनर्स: नर्सरी फ़ॉर्म 28 दिसंबर तक हैं। अभी भी समय है।\n\nपूरी नई वेबसाइट की ज़रूरत नहीं। एक एडमिशन पेज चाहिए, जो फ़ोन पर ठीक से खुले: तारीख़ें, डॉक्यूमेंट लिस्ट, असली फ़ोटो, और विज़िट बुक करने का बटन।\n\nComment NURSERY करो, 20 मिनट की फ्री कॉल और फ्री cost और timeline estimate के लिए।",
+  "hashtags": [
+   "#preschool",
+   "#nurseryadmission",
+   "#schoolwebsite"
+  ],
+  "first_comment": "",
+  "link_url": "",
+  "media_urls": [
+   "https://raw.githubusercontent.com/softneartechnologies/social-assets-softnear/main/2026-12/week-12-14/ig-sat-nursery/slide-01.png"
+  ],
+  "post_type": "post",
+  "media_brief": "Research: T3, R3 (Hindi caption keeps R5: the NURSERY reel ran in Hindi on IG Tue) (see 2026-12/week-12-14/research.md). Formula/hook: offer (static). Plan role: proven.\nSlide 1: Preschools / One admission page. Live before 28 December. / Dates, documents, real photos, a visit button. / chips: Dates, Documents, Book a visit\nAlt text: One admission page. Live before 28 December. (Softnear brand card, blue and yellow on white).\nSource (CHECK): Delhi DoE circular, 20 Nov 2026: nursery/entry-level admissions 2027-28 in private unaided schools, forms 1-28 Dec 2026, first list 20 Jan 2027 (EWS/DG seats run a separate process, same window). Via https://www.edutribe.in/blog/delhi-nursery-admissions-2027-28-schedule-parent-guide and https://school.careers360.com/articles/delhi-ews-nursery-admission-2027-28",
+  "_id": "ig-sat-nursery"
+ },
+ {
+  "campaign": "Week of 2026-12-14",
+  "platform": "facebook",
+  "scheduled_at": "2026-12-15 18:30",
+  "title": "W51 – S5xI8 – Buyer pain + fix – shops: holiday hours belong online – keyword WEBSITE – Hindi (Hindi VO pending, music cut)",
+  "service": "S5",
+  "industry": "I8",
+  "pillar": "Buyer pain + fix",
+  "hook": "#13 Before And After",
+  "lead_keyword": "WEBSITE",
+  "language": "hindi",
+  "content": "दुकान चलाते हैं? क्रिसमस और न्यू ईयर पर टाइमिंग बदलेगी, ऑफ़र आएंगे और जाएंगे।\n\nकस्टमर आने से पहले फ़ोन पर देखता है कि आज खुला है या नहीं, ऑफ़र चल रहा है या नहीं। अगर आपकी वेबसाइट पर ये नहीं दिखता, तो वो उस दुकान पर जाता है जहां दिखता है।\n\nहम छोटी दुकानों के लिए ऐसी वेबसाइट बनाते हैं जिसमें इस हफ़्ते की टाइमिंग, ऑफ़र के साथ WhatsApp बटन, और मैप-फ़ोन एक ही स्क्रीन पर हो।\n\nआपके कस्टमर आने से पहले सबसे ज़्यादा क्या पूछते हैं? Comment WEBSITE करो, Softnear के साथ 20 मिनट की फ्री कॉल के लिए।",
+  "hashtags": [
+   "#smallbusiness"
+  ],
+  "first_comment": "",
+  "link_url": "https://softnear.com/services?utm_source=facebook&utm_medium=social&utm_campaign=2026-12-14-S5-I8",
+  "media_urls": [
+   "https://raw.githubusercontent.com/softneartechnologies/social-assets-softnear/main/2026-12/week-12-14/reel-shop/reel.mp4"
+  ],
+  "post_type": "reel",
+  "media_brief": "Research: T4, R2 (see 2026-12/week-12-14/research.md). Formula/hook: #13 Before And After. Plan role: proven.\nREEL reel-shop · hook #13 Before And After scored 81.6 STRONG (hookscore.py) · 6 frames, 1080x1920, English on-screen text · music: original 'warm' bed from _system/music.py.\nVOICEOVER NOT BUILT: Bloom balance 0.2115 credits on 11 Dec 2026, and the cloud run has no other TTS (ElevenLabs/Bing blocked by the network allowlist). Attached = music cut (original bed, no copyright risk). Last week's insights: the one reel that went out without a voice was a bottom-5 post. Build the voiced version with _system/build_vo.py (see script.md in the reel folder) and swap the media before approving.\nFrame 1: on screen \"Before: holiday hours on a paper notice. / After: on Google and on your website.\" · VO (hi): पहले: क्रिसमस और न्यू ईयर की टाइमिंग, शटर पर चिपका एक काग़ज़। अब: गूगल पर और आपकी वेबसाइट पर।\nFrame 2: on screen \"Customers check online first. / Open today? Offer on? In stock?\" · VO (hi): दुकान आने से पहले लोग ऑनलाइन चेक करते हैं। आज खुला है? ऑफ़र चल रहा है? माल है?\nFrame 3: on screen \"This week's hours, on the home page. / The same as your Google profile.\" · VO (hi): पहला: इस हफ़्ते की टाइमिंग होम पेज पर, और वही गूगल प्रोफ़ाइल पर।\nFrame 4: on screen \"The offer, with a WhatsApp button. / \"Is this in stock?\" in one tap.\" · VO (hi): दूसरा: ऑफ़र के साथ WhatsApp बटन, ताकि 'ये है क्या?' एक टैप में पूछ सकें।\nFrame 5: on screen \"Map, phone, parking. One screen. / Fast on a phone, on mobile data.\" · VO (hi): तीसरा: मैप, फ़ोन नंबर और पार्किंग, एक ही स्क्रीन पर, फ़ोन पर फटाफट खुले।\nFrame 6: on screen \"Comment WEBSITE / Free 20-minute call on your shop's website.\" · VO (hi): कमेंट करो WEBSITE। Softnear में हम ऐसी वेबसाइट बनाते हैं, जो कस्टमर दुकान आने से पहले देखें।",
+  "_id": "fb-tue-reel-shop"
+ },
+ {
+  "campaign": "Week of 2026-12-14",
+  "platform": "facebook",
+  "scheduled_at": "2026-12-16 18:30",
+  "title": "W51 – S11xI8 – Buyer pain + fix – Shopify sellers: old app code stops 1 March – keyword CLEANUP – Hindi (Hindi VO pending, music cut) – CHECK: Shopify script tags 1 Mar 2027",
+  "service": "S11",
+  "industry": "I8",
+  "pillar": "Buyer pain + fix",
+  "hook": "#2 Negative Command",
+  "lead_keyword": "CLEANUP",
+  "language": "hindi",
+  "content": "Shopify पर स्टोर चलाते हैं? पिछले कुछ सालों में कितने ऐप्स डाले और हटाए?\n\nहटाए गए ऐप्स अक्सर थीम में अपना कोड छोड़ जाते हैं। वो स्टोर को धीमा करता है, और Shopify के मुताबिक़ 1 मार्च 2027 से स्टोरफ़्रंट पर script tags चलने बंद हो जाएंगे। तो जो रिव्यू विजेट या ट्रैकिंग उस तरीके से चल रही है, वो चुपचाप बंद हो जाएगी।\n\nहम ये कोड साफ़ करते हैं, और ज़रूरी चीज़ें नए तरीके पर ले जाते हैं, Q1 सेल से पहले।\n\nComment CLEANUP करो, Softnear के साथ 20 मिनट की फ्री कॉल के लिए।",
+  "hashtags": [
+   "#shopify"
+  ],
+  "first_comment": "",
+  "link_url": "https://softnear.com/services?utm_source=facebook&utm_medium=social&utm_campaign=2026-12-14-S11-I8",
+  "media_urls": [
+   "https://raw.githubusercontent.com/softneartechnologies/social-assets-softnear/main/2026-12/week-12-14/reel-scripts/reel.mp4"
+  ],
+  "post_type": "reel",
+  "media_brief": "Research: T2, R2 (see 2026-12/week-12-14/research.md). Formula/hook: #2 Negative Command. Plan role: proven.\nREEL reel-scripts · hook #2 Negative Command scored 92.6 STRONG (hookscore.py) · 6 frames, 1080x1920, English on-screen text · music: original 'drive' bed from _system/music.py.\nVOICEOVER NOT BUILT: Bloom balance 0.2115 credits on 11 Dec 2026, and the cloud run has no other TTS (ElevenLabs/Bing blocked by the network allowlist). Attached = music cut (original bed, no copyright risk). Last week's insights: the one reel that went out without a voice was a bottom-5 post. Build the voiced version with _system/build_vo.py (see script.md in the reel folder) and swap the media before approving.\nFrame 1: on screen \"Stop adding apps. Delete what the old ones left. / Uninstalled apps can leave code behind.\" · VO (hi): नए Shopify ऐप्स जोड़ना बंद करो। पहले पुराने ऐप्स का छोड़ा हुआ कोड हटाओ।\nFrame 2: on screen \"Storefront script tags stop running. / From Shopify's own deprecation notice.\" · VO (hi): 1 मार्च 2027 से Shopify स्टोरफ़्रंट पर script tags चलना बंद कर देगा। जो कुछ उस तरीके से लोड हो रहा है, वो काम करना बंद कर देगा।\nFrame 3: on screen \"of stores still load leftover app code / 1,495 stores, scanned by an app developer.\" · VO (hi): करीब पंद्रह सौ स्टोर्स के एक ऑडिट में आधे से ज़्यादा स्टोर अब भी उन ऐप्स का कोड लोड कर रहे थे, जो वो इस्तेमाल ही नहीं करते।\nFrame 4: on screen \"List every app, live or deleted. / Then find the code each one added to your theme.\" · VO (hi): पहला: हर ऐप की लिस्ट बनाओ, चालू या डिलीट किया हुआ, और देखो किसने थीम में क्या कोड डाला।\nFrame 5: on screen \"Remove the dead code. Move the rest. / To theme app extensions and web pixels.\" · VO (hi): दूसरा: जो बेकार है उसे हटाओ, और जो चाहिए उसे theme app extensions या web pixels पर ले जाओ। कम कोड लोड होगा, और मार्च में कुछ नहीं टूटेगा।\nFrame 6: on screen \"Comment CLEANUP / Free 20-minute call on your store's leftover code.\" · VO (hi): कमेंट करो CLEANUP। Softnear में हम आपका Shopify स्टोर डेडलाइन से पहले साफ़ करते हैं।\nSource (CHECK): Shopify script tag deprecation (official): storefront script tags stop running on 1 March 2027; no script tags can be created or updated after 1 Oct 2026; order status page script tags stopped 26 Aug 2026. Replace with theme app extensions / web pixels. https://shopify.dev/docs/apps/build/online-store/script-tag-deprecation",
+  "_id": "fb-wed-reel-scripts"
+ },
+ {
+  "campaign": "Week of 2026-12-14",
+  "platform": "facebook",
+  "scheduled_at": "2026-12-17 18:30",
+  "title": "W51 – S5xI2 – Buyer pain + fix – preschools: admission page for phones – keyword NURSERY – Hindi (Hindi VO pending, music cut) – CHECK: Delhi nursery forms 1-28 Dec, list 20 Jan",
+  "service": "S5",
+  "industry": "I2",
+  "pillar": "Buyer pain + fix",
+  "hook": "#11 Numbered With A Favourite",
+  "lead_keyword": "NURSERY",
+  "language": "hindi",
+  "content": "प्रीस्कूल या स्कूल चलाते हैं? दिल्ली में नर्सरी एडमिशन के फ़ॉर्म 28 दिसंबर तक हैं, और पहली लिस्ट 20 जनवरी को आएगी।\n\nपेरेंट्स इन दिनों रात को फ़ोन पर स्कूल की वेबसाइट देखते हैं। तारीख़ें PDF में छिपी हों, फ़ोटो स्टॉक वाली हों, या विज़िट बुक करने का कोई तरीका न हो, तो वो अगली वेबसाइट खोल लेते हैं।\n\nComment NURSERY करो, Softnear के साथ 20 मिनट की फ्री कॉल के लिए।",
+  "hashtags": [
+   "#preschool"
+  ],
+  "first_comment": "",
+  "link_url": "https://softnear.com/services?utm_source=facebook&utm_medium=social&utm_campaign=2026-12-14-S5-I2",
+  "media_urls": [
+   "https://raw.githubusercontent.com/softneartechnologies/social-assets-softnear/main/2026-12/week-12-14/reel-nursery/reel.mp4"
+  ],
+  "post_type": "reel",
+  "media_brief": "Research: T3, R2 (see 2026-12/week-12-14/research.md). Formula/hook: #11 Numbered With A Favourite. Plan role: proven.\nREEL reel-nursery · hook #11 Numbered With A Favourite scored 55.6 OK (hookscore.py) · 6 frames, 1080x1920, English on-screen text · music: original 'uplift' bed from _system/music.py.\nVOICEOVER NOT BUILT: Bloom balance 0.2115 credits on 11 Dec 2026, and the cloud run has no other TTS (ElevenLabs/Bing blocked by the network allowlist). Attached = music cut (original bed, no copyright risk). Last week's insights: the one reel that went out without a voice was a bottom-5 post. Build the voiced version with _system/build_vo.py (see script.md in the reel folder) and swap the media before approving.\nFrame 1: on screen \"3 things parents check on your website. Number 3 decides the visit. / Delhi nursery forms close on 28 December.\" · VO (hi): पेरेंट्स आपकी प्रीस्कूल वेबसाइट पर तीन चीज़ें देखते हैं। तीसरी तय करती है कि वो विज़िट करेंगे या नहीं।\nFrame 2: on screen \"Forms close 28 December. / First list on 20 January 2027 (DoE).\" · VO (hi): दिल्ली में नर्सरी फ़ॉर्म 28 दिसंबर तक हैं। पेरेंट्स अभी फ़ोन पर स्कूल कंपेयर कर रहे हैं।\nFrame 3: on screen \"Dates and documents, not in a PDF. / Readable on a phone.\" · VO (hi): एक: एडमिशन की तारीख़ें और डॉक्यूमेंट लिस्ट पेज पर ही, PDF के अंदर नहीं।\nFrame 4: on screen \"Real photos of real classrooms. / Not stock photos of somebody else's kids.\" · VO (hi): दो: आपकी असली क्लासरूम की फ़ोटो, स्टॉक फ़ोटो नहीं।\nFrame 5: on screen \"A visit button that works. / Pick a slot, or WhatsApp the office.\" · VO (hi): तीन: विज़िट का बटन जो सच में काम करे। स्लॉट चुनो या ऑफ़िस को WhatsApp करो। यही तय करता है कि पेरेंट्स आएंगे।\nFrame 6: on screen \"Comment NURSERY / Free 20-minute call on your admission page.\" · VO (hi): कमेंट करो NURSERY। Softnear में हम ऐसी स्कूल वेबसाइट बनाते हैं, जो पेरेंट्स फ़ोन पर आसानी से इस्तेमाल करें।\nSource (CHECK): Delhi DoE circular, 20 Nov 2026: nursery/entry-level admissions 2027-28 in private unaided schools, forms 1-28 Dec 2026, first list 20 Jan 2027 (EWS/DG seats run a separate process, same window). Via https://www.edutribe.in/blog/delhi-nursery-admissions-2027-28-schedule-parent-guide and https://school.careers360.com/articles/delhi-ews-nursery-admission-2027-28",
+  "_id": "fb-thu-reel-nursery"
+ },
+ {
+  "campaign": "Week of 2026-12-14",
+  "platform": "facebook",
+  "scheduled_at": "2026-12-18 18:30",
+  "title": "W51 – S7xI6 – Buyer pain + fix – homestays: one room sold twice on New Year – keyword ROOMS – English",
+  "service": "S7",
+  "industry": "I6",
+  "pillar": "Buyer pain + fix",
+  "hook": "plain-language peak-week risk",
+  "lead_keyword": "ROOMS",
+  "language": "english",
+  "content": "Running a homestay, guest house or small hotel? Next week is New Year week.\n\nIf you sell rooms on your own website and on one or two booking sites, and someone blocks sold rooms by hand every morning, there's a real chance one room gets sold twice overnight. You find out when both families arrive.\n\nThe fix is to connect your booking engine and your channel manager, so a room sold in one place disappears from all the others within minutes, and you get an alert if the sync ever stops.\n\nHas a double booking ever happened to you? Comment ROOMS for a free 20-minute call with Softnear.",
+  "hashtags": [
+   "#homestay",
+   "#hotel"
+  ],
+  "first_comment": "",
+  "link_url": "https://softnear.com/services?utm_source=facebook&utm_medium=social&utm_campaign=2026-12-14-S7-I6",
+  "media_urls": [
+   "https://raw.githubusercontent.com/softneartechnologies/social-assets-softnear/main/2026-12/week-12-14/fb-fri-rooms/slide-01.png"
+  ],
+  "post_type": "post",
+  "media_brief": "Research: T5, R1 (see 2026-12/week-12-14/research.md). Formula/hook: plain-language peak-week risk. Plan role: proven.\nSlide 1: Homestays & small hotels / Sold online. Gone everywhere. / Connect your booking channels before New Year week. / chips: Website, Booking sites, Sync alert\nAlt text: Sold online. Gone everywhere. (Softnear brand card, blue and yellow on white).",
+  "_id": "fb-fri-rooms"
+ },
+ {
+  "campaign": "Week of 2026-12-14",
+  "platform": "facebook",
+  "scheduled_at": "2026-12-19 11:00",
+  "title": "W51 – S9xI1 – Buyer pain + fix – co-op banks and NBFC apps: stop switch customers can find – keyword SWITCH – English – CHECK: RBI draft 23 Nov, comments 14 Dec, 1 Jul 2027",
+  "service": "S9",
+  "industry": "I1",
+  "pillar": "Buyer pain + fix",
+  "hook": "plain-language question",
+  "lead_keyword": "SWITCH",
+  "language": "english",
+  "content": "Running a co-operative bank, a small finance bank or a payments app?\n\nRBI's draft of 23 November proposes an emergency stop switch for outgoing payments, daily limits customers set themselves, and digital channels switched off by default for new customers. Most of it is proposed from July 2027. It's still a draft.\n\nBut the screens take longer than the rule. A stop switch only helps if a scared customer can find it in five seconds, at night, on an old Android phone.\n\nWhere is it in your app today? Comment SWITCH and we'll set up a free 20-minute call with Softnear on your app's safety screens.",
+  "hashtags": [
+   "#banking",
+   "#fintech"
+  ],
+  "first_comment": "",
+  "link_url": "https://softnear.com/services/ui-ux-design?utm_source=facebook&utm_medium=social&utm_campaign=2026-12-14-S9-I1",
+  "media_urls": [
+   "https://raw.githubusercontent.com/softneartechnologies/social-assets-softnear/main/2026-12/week-12-14/fb-sat-switch/slide-01.png"
+  ],
+  "post_type": "post",
+  "media_brief": "Research: T1, R1 (see 2026-12/week-12-14/research.md). Formula/hook: plain-language question. Plan role: proven.\nSlide 1: Bank & payment apps / A stop switch they can find in a panic. / RBI's draft, 23 November 2026. Proposed from July 2027. / chips: Stop switch, Own limits, 2 taps away\nAlt text: A stop switch they can find in a panic. (Softnear brand card, blue and yellow on white).\nSource (CHECK): RBI draft directions, 23 Nov 2026: additional safeguards for electronic banking transactions (emergency stop switch for customer-initiated outgoing debits; customised transaction and beneficiary limits; overall daily limit across digital channels; channel and time restrictions; digital channels disabled by default for new customers; trusted person mechanism for selected high-value transfers; wider definition of bank negligence). Comments till 14 Dec 2026. Proposed effective 1 Jul 2027 (negligence provisions 1 Jan 2027). DRAFT, not final. Via https://newsonair.gov.in/rbi-proposes-additional-safeguards-for-electronic-banking-transactions-to-protect-customers-from-digital-fraud/ and https://www.barristery.in/2026/11/rbi-digital-payment-rules-2026-proposed.html",
+  "_id": "fb-sat-switch"
+ },
+ {
+  "campaign": "Week of 2026-12-14",
+  "platform": "facebook",
+  "scheduled_at": "2026-12-20 11:00",
+  "title": "W51 – S5xI8 – Offer – shop website before New Year, free estimate – keyword WEBSITE – Hindi",
+  "service": "S5",
+  "industry": "I8",
+  "pillar": "Offer",
+  "hook": "offer",
+  "lead_keyword": "WEBSITE",
+  "language": "hindi",
+  "content": "दुकान वालों के लिए: न्यू ईयर से पहले अपनी दुकान की वेबसाइट बनवानी है, या पुरानी ठीक करवानी है?\n\nहम ऐसी वेबसाइट डिज़ाइन करते हैं जो फ़ोन पर जल्दी खुले, गूगल प्रोफ़ाइल जैसी ही टाइमिंग दिखाए, और हर ऑफ़र के साथ WhatsApp बटन दे।\n\nComment WEBSITE करो, Softnear के साथ 20 मिनट की फ्री कॉल और फ्री cost और timeline estimate के लिए।\n\nआपकी दुकान किस चीज़ की है?",
+  "hashtags": [
+   "#smallbusiness",
+   "#localbusiness"
+  ],
+  "first_comment": "",
+  "link_url": "https://softnear.com/services?utm_source=facebook&utm_medium=social&utm_campaign=2026-12-14-S5-I8",
+  "media_urls": [
+   "https://raw.githubusercontent.com/softneartechnologies/social-assets-softnear/main/2026-12/week-12-14/fb-sun-shop/slide-01.png"
+  ],
+  "post_type": "post",
+  "media_brief": "Research: T4, R2 (Hindi caption: R5, the WEBSITE reel ran in Hindi on FB Tue) (see 2026-12/week-12-14/research.md). Formula/hook: offer. Plan role: proven.\nSlide 1: Shop owners / Your shop, open online too. / Hours, offers and a WhatsApp button. Fast on a phone. / chips: Hours, Offers, WhatsApp\nAlt text: Your shop, open online too. (Softnear brand card, blue and yellow on white).",
+  "_id": "fb-sun-shop"
+ },
+ {
+  "campaign": "Week of 2026-12-14",
+  "platform": "threads",
+  "scheduled_at": "2026-12-14 12:30",
+  "title": "W51 – S11xI8 – Opinion – how many apps has your store installed since launch – keyword none – English – CHECK: Shopify script tags 1 Mar 2027",
+  "service": "S11",
+  "industry": "I8",
+  "pillar": "Opinion",
+  "hook": "question",
+  "lead_keyword": "",
+  "language": "english",
+  "content": "Shopify store owners, honest count: how many apps has your store installed since launch? Not live today. Ever.\n\nHere's why it matters. Shopify says storefront script tags stop running on 1 March 2027, and plenty of old app code still loads that way, years after you clicked \"uninstall\".\n\nIf one thing quietly stopped that day, which would hurt you most: reviews, the Meta pixel, or the delivery-date message?",
+  "hashtags": [
+   "#Shopify"
+  ],
+  "first_comment": "",
+  "link_url": "",
+  "media_urls": [],
+  "post_type": "post",
+  "media_brief": "Research: T2, R9 (see 2026-12/week-12-14/research.md). Formula/hook: question.\nText-only post.\nSource (CHECK): Shopify script tag deprecation (official): storefront script tags stop running on 1 March 2027; no script tags can be created or updated after 1 Oct 2026; order status page script tags stopped 26 Aug 2026. Replace with theme app extensions / web pixels. https://shopify.dev/docs/apps/build/online-store/script-tag-deprecation",
+  "_id": "th-mon-scripts"
+ },
+ {
+  "campaign": "Week of 2026-12-14",
+  "platform": "threads",
+  "scheduled_at": "2026-12-15 12:30",
+  "title": "W51 – S9xI1 – Opinion – would you use a stop switch in your bank app – keyword none – English – CHECK: RBI draft 23 Nov, comments 14 Dec, 1 Jul 2027",
+  "service": "S9",
+  "industry": "I1",
+  "pillar": "Opinion",
+  "hook": "question",
+  "lead_keyword": "",
+  "language": "english",
+  "content": "RBI's draft wants bank apps to carry an emergency stop switch that blocks outgoing payments, plus daily limits you set yourself.\n\nComments closed yesterday, 14 December. Most of it is proposed from 1 July 2027.\n\nQuestion for everyone, not just bankers. Would you actually set a ₹ limit in your own banking app? Or would it annoy you the first time rent was due?",
+  "hashtags": [
+   "#fintech"
+  ],
+  "first_comment": "",
+  "link_url": "",
+  "media_urls": [],
+  "post_type": "post",
+  "media_brief": "Research: T1, R9 (see 2026-12/week-12-14/research.md). Formula/hook: question.\nText-only post.\nSource (CHECK): RBI draft directions, 23 Nov 2026: additional safeguards for electronic banking transactions (emergency stop switch for customer-initiated outgoing debits; customised transaction and beneficiary limits; overall daily limit across digital channels; channel and time restrictions; digital channels disabled by default for new customers; trusted person mechanism for selected high-value transfers; wider definition of bank negligence). Comments till 14 Dec 2026. Proposed effective 1 Jul 2027 (negligence provisions 1 Jan 2027). DRAFT, not final. Via https://newsonair.gov.in/rbi-proposes-additional-safeguards-for-electronic-banking-transactions-to-protect-customers-from-digital-fraud/ and https://www.barristery.in/2026/11/rbi-digital-payment-rules-2026-proposed.html",
+  "_id": "th-tue-switch"
+ },
+ {
+  "campaign": "Week of 2026-12-14",
+  "platform": "threads",
+  "scheduled_at": "2026-12-16 12:30",
+  "title": "W51 – S7xI6 – Opinion – how do you find out about a double booking – keyword none – English",
+  "service": "S7",
+  "industry": "I6",
+  "pillar": "Opinion",
+  "hook": "question",
+  "lead_keyword": "",
+  "language": "english",
+  "content": "Hotel and homestay owners: New Year week is when one room gets sold twice, on two booking sites, at 12:40 am.\n\nYou'll find out one of three ways. An alert from your channel manager. Your own check of every booking site at 8 am with chai. Or a second family standing at your reception on 31 December.\n\nWhich one is yours?",
+  "hashtags": [
+   "#hospitality"
+  ],
+  "first_comment": "",
+  "link_url": "",
+  "media_urls": [
+   "https://raw.githubusercontent.com/softneartechnologies/social-assets-softnear/main/2026-12/week-12-14/th-wed-rooms/slide-01.png"
+  ],
+  "post_type": "post",
+  "media_brief": "Research: T5, R9 (see 2026-12/week-12-14/research.md). Formula/hook: question.\nSlide 1: New Year week / One room. Two bookings. / How would you find out?\nAlt text: One room. Two bookings. (Softnear brand card, blue and yellow on white).",
+  "_id": "th-wed-rooms"
+ },
+ {
+  "campaign": "Week of 2026-12-14",
+  "platform": "threads",
+  "scheduled_at": "2026-12-17 12:30",
+  "title": "W51 – No service – Opinion – the question customers asked most in 2026 – keyword none – English",
+  "service": "",
+  "industry": "",
+  "pillar": "Opinion",
+  "hook": "question",
+  "lead_keyword": "",
+  "language": "english",
+  "content": "Quick one before the year closes, for founders and shop owners.\n\nWhat's the one question your customers asked you most in 2026? Not the nice one. The one you typed out 40 times a week on WhatsApp, at 10 pm, from your phone.\n\nThat question is usually the first thing worth fixing on your website or in your app. It's free research you've already paid for.\n\nSo what was yours?",
+  "hashtags": [
+   "#smallbusiness"
+  ],
+  "first_comment": "",
+  "link_url": "",
+  "media_urls": [],
+  "post_type": "post",
+  "media_brief": "Research: R9 (year-end question; kept apart from LP Wed freeze idea) (see 2026-12/week-12-14/research.md). Formula/hook: question.\nText-only post.",
+  "_id": "th-thu-freeze"
+ },
+ {
+  "campaign": "Week of 2026-12-14",
+  "platform": "threads",
+  "scheduled_at": "2026-12-18 12:30",
+  "title": "W51 – S5xI2 – Buyer pain + fix – admission dates in a PDF or on the page – keyword NURSERY – English – CHECK: Delhi nursery forms 1-28 Dec, list 20 Jan",
+  "service": "S5",
+  "industry": "I2",
+  "pillar": "Buyer pain + fix",
+  "hook": "question + DM",
+  "lead_keyword": "NURSERY",
+  "language": "english",
+  "content": "Delhi nursery admission forms close on 28 December. First list: 20 January.\n\nSo every night this week, parents are opening one preschool website after another on their phones, usually after the kids are asleep.\n\nPreschool owners, quick check. Are your admission dates and document list on the page itself? Or are they inside a PDF you have to pinch and zoom?\n\nIf it's the PDF, we can fix that fast. DM us NURSERY.",
+  "hashtags": [
+   "#education"
+  ],
+  "first_comment": "",
+  "link_url": "",
+  "media_urls": [],
+  "post_type": "post",
+  "media_brief": "Research: T3, R9 (DM 1 of 2) (see 2026-12/week-12-14/research.md). Formula/hook: question + DM.\nText-only post.\nSource (CHECK): Delhi DoE circular, 20 Nov 2026: nursery/entry-level admissions 2027-28 in private unaided schools, forms 1-28 Dec 2026, first list 20 Jan 2027 (EWS/DG seats run a separate process, same window). Via https://www.edutribe.in/blog/delhi-nursery-admissions-2027-28-schedule-parent-guide and https://school.careers360.com/articles/delhi-ews-nursery-admission-2027-28",
+  "_id": "th-fri-nursery"
+ },
+ {
+  "campaign": "Week of 2026-12-14",
+  "platform": "threads",
+  "scheduled_at": "2026-12-19 12:30",
+  "title": "W51 – S5xI8 – Buyer pain + fix – Christmas hours on the shutter vs online – keyword WEBSITE – English",
+  "service": "S5",
+  "industry": "I8",
+  "pillar": "Buyer pain + fix",
+  "hook": "opinion + DM",
+  "lead_keyword": "WEBSITE",
+  "language": "english",
+  "content": "Shop owners: your Christmas and New Year hours shouldn't live only on a paper notice taped to the shutter.\n\nPeople check on Google before they leave home. Open today? Sale still on? Got it in size 8?\n\nPut this week's hours and a WhatsApp button on your website, and match your Google profile. DM us WEBSITE if you'd like a hand.\n\nWhat do customers ask you most before they visit?",
+  "hashtags": [
+   "#smallbusiness"
+  ],
+  "first_comment": "",
+  "link_url": "",
+  "media_urls": [
+   "https://raw.githubusercontent.com/softneartechnologies/social-assets-softnear/main/2026-12/week-12-14/th-sat-shop/slide-01.png"
+  ],
+  "post_type": "post",
+  "media_brief": "Research: T4, R9 (DM 2 of 2) (see 2026-12/week-12-14/research.md). Formula/hook: opinion + DM.\nSlide 1: Shop owners / Holiday hours: online, not on the shutter. / Customers check before they leave home.\nAlt text: Holiday hours: online, not on the shutter. (Softnear brand card, blue and yellow on white).",
+  "_id": "th-sat-shop"
+ },
+ {
+  "campaign": "Week of 2026-12-14",
+  "platform": "threads",
+  "scheduled_at": "2026-12-20 12:30",
+  "title": "W51 – No service – Opinion – what you decided not to build in 2027 – keyword none – English",
+  "service": "",
+  "industry": "",
+  "pillar": "Opinion",
+  "hook": "question",
+  "lead_keyword": "",
+  "language": "english",
+  "content": "Founders, it's 20 December. Most 2027 plans are written by now.\n\nSo here's the more useful question: what have you decided not to build next year?\n\nWe think that list matters as much as the roadmap. A feature you said no to in December can't eat your March, your budget or your team's weekends.\n\nOne thing you're cutting. Go.",
+  "hashtags": [
+   "#startups"
+  ],
+  "first_comment": "",
+  "link_url": "",
+  "media_urls": [],
+  "post_type": "post",
+  "media_brief": "Research: Section 5 (year-end scoping), R9 (brand position 2) (see 2026-12/week-12-14/research.md). Formula/hook: question.\nText-only post.",
+  "_id": "th-sun-ai"
+ },
+ {
+  "campaign": "Week of 2026-12-14",
+  "platform": "linkedin_personal",
+  "scheduled_at": "2026-12-14 18:30",
+  "title": "W51 – Founder (no service) – Conviction – AI wrote it, AI reviewed it, a person approves it – keyword none – English",
+  "service": "",
+  "industry": "",
+  "pillar": "Conviction",
+  "hook": "F20 Diverging-Curves Close",
+  "lead_keyword": "",
+  "language": "english",
+  "content": "In the last two weeks, AI coding tools learned to open a browser and test the app they just changed, and AI reviewers started blocking merges on pull requests.\n\nSo a change can now be written by AI, tested by AI and reviewed by AI.\n\nI think that's useful. I also think it moves the question a team has to answer. It used to be \"who wrote this?\" Now it's \"who approved this, and do they understand it?\"\n\nPicture two teams using the same tools.\n\nTeam one lets the review step decide. Merges get faster every month. Nobody on the team can explain the payment flow any more, because nobody has had to read it.\n\nTeam two lets AI write, test and flag, but a named person approves every change that touches money, personal data or a promise to a customer. They're a bit slower in month one.\n\nIn month twelve, something breaks at 2 am. Team two fixes it in an hour, because someone has read the code. Team one starts by reading it for the first time.\n\nAI belongs where a process repeats. Approving changes to the parts that commit your business isn't one of those processes.\n\nCTOs and engineering leads: who approves an AI-written change in your team?",
+  "hashtags": [
+   "#AI",
+   "#softwareengineering"
+  ],
+  "first_comment": "",
+  "link_url": "",
+  "media_urls": [
+   "https://raw.githubusercontent.com/softneartechnologies/social-assets-softnear/main/2026-12/week-12-14/lp-mon-review/slide-01.png"
+  ],
+  "post_type": "post",
+  "media_brief": "Research: T6, Section 5, R8 (brand position 3) (see 2026-12/week-12-14/research.md). Formula/hook: F20 Diverging-Curves Close.\nSlide 1: A note from our co-founder / AI wrote it. AI reviewed it. Who approved it? / A named person, for anything that touches money, data or a promise.\nAlt text: AI wrote it. AI reviewed it. Who approved it? (Softnear brand card, blue and yellow on white).",
+  "_id": "lp-mon-review"
+ },
+ {
+  "campaign": "Week of 2026-12-14",
+  "platform": "linkedin_personal",
+  "scheduled_at": "2026-12-15 18:30",
+  "title": "W51 – S1xI5 – Conviction – R.I.P. the single-number estimate – keyword none – English",
+  "service": "S1",
+  "industry": "I5",
+  "pillar": "Conviction",
+  "hook": "F2 R.I.P. Category Obituary",
+  "lead_keyword": "",
+  "language": "english",
+  "content": "R.I.P. the single-number estimate.\n\n\"How long will it take?\" \"Twelve weeks.\"\n\nIt sounds confident. It's usually the least honest sentence in a software project, because it hides every assumption behind it.\n\nDecember is when a lot of 2027 budgets get set, so a lot of these numbers are being given right now. What I'd rather see in an estimate, from us or from anyone:\n\n→ a range, with what has to be true for the low end and what pushes it to the high end\n→ the assumptions written down: which integrations exist, who provides content, how fast feedback comes back\n→ what version one leaves out, on purpose\n→ the first thing that will be finished and shown, and when\n\nA range feels weaker in a meeting. It's much stronger in month three, when one assumption turns out to be wrong and everyone can see which one.\n\nMost software projects don't fail on bad code. They fail on scope nobody wrote down, and a single number is the easiest place for it to hide.\n\nFounders: what was the assumption that broke your last estimate?\n\nP.S. If you're planning a web or app project for 2027, Softnear does a free cost and timeline estimate, with the assumptions written out. Link in the first comment.",
+  "hashtags": [
+   "#startups",
+   "#projectmanagement"
+  ],
+  "first_comment": "More on how we work: https://softnear.com/services/web-development?utm_source=linkedin&utm_medium=social&utm_campaign=2026-12-14-S1-I5",
+  "link_url": "",
+  "media_urls": [],
+  "post_type": "post",
+  "media_brief": "Research: Section 5 (estimates in December), R8 (positions 1, 2; P.S. service mention 1 of 2) (see 2026-12/week-12-14/research.md). Formula/hook: F2 R.I.P. Category Obituary.\nText-only post.",
+  "_id": "lp-tue-estimate"
+ },
+ {
+  "campaign": "Week of 2026-12-14",
+  "platform": "linkedin_personal",
+  "scheduled_at": "2026-12-16 18:30",
+  "title": "W51 – Founder (no service) – Conviction – holiday change freeze: ship small, not big, before Christmas – keyword none – English",
+  "service": "",
+  "industry": "",
+  "pillar": "Conviction",
+  "hook": "F1 Platform Risk Anaphora",
+  "lead_keyword": "",
+  "language": "english",
+  "content": "The most dangerous deploy of the year is the one on the Friday before Christmas.\n\nNot because the code is worse. Because everything around it is.\n\nHalf the people who'd notice a problem are on leave.\nThe person who wrote the feature is on a train.\nCustomers are using the product more than any other week.\nAnd nobody wants to be the one who calls for a rollback at 9 pm on 24 December.\n\nSo every year, the rule I'd push for in December is simple. Small fixes ship. Big releases wait until January.\n\nWhat that looks like in practice:\n\n→ agree a freeze date for big changes, and say it out loud early\n→ keep a short on-call list with names and phone numbers, not \"the team\"\n→ every change that does ship has a rollback someone has actually tested\n→ write down what's waiting, so January starts with a plan instead of a pile\n\nIt's not exciting. It's the reason the first week of January can be about new work, not apologies.\n\nEngineering leads: when does your freeze start this year?",
+  "hashtags": [
+   "#softwaredevelopment",
+   "#devops"
+  ],
+  "first_comment": "",
+  "link_url": "",
+  "media_urls": [
+   "https://raw.githubusercontent.com/softneartechnologies/social-assets-softnear/main/2026-12/week-12-14/lp-wed-freeze/slide-01.png"
+  ],
+  "post_type": "post",
+  "media_brief": "Research: Section 5 (holiday change freeze), R8 (see 2026-12/week-12-14/research.md). Formula/hook: F1 Platform Risk Anaphora.\nSlide 1: A note from our co-founder / Small fixes ship. Big releases wait for January. / The riskiest deploy of the year is the one before Christmas.\nAlt text: Small fixes ship. Big releases wait for January. (Softnear brand card, blue and yellow on white).",
+  "_id": "lp-wed-freeze"
+ },
+ {
+  "campaign": "Week of 2026-12-14",
+  "platform": "linkedin_personal",
+  "scheduled_at": "2026-12-17 18:30",
+  "title": "NEEDS STORY – W51 – Founder (no service) – Story – the first US/UK client who trusted an Indian team – keyword none – English",
+  "service": "",
+  "industry": "",
+  "pillar": "Story",
+  "hook": "F4 Time-Anchor (story slots)",
+  "lead_keyword": "",
+  "language": "english",
+  "content": "{{story: the year and the moment, in one line: e.g. the call or email when a client in the USA or UK said yes for the first time. No client names.}}\n\nSoftnear had been running since {{story: year, 2018 or later}}, and until then most of our work had come from {{story: where the earlier work came from}}.\n\nWhat they were worried about: {{story: the client's real concern, in their words if you remember them: time zones, code quality, disappearing, IP}}.\n\nWhat actually won it wasn't our portfolio. It was {{story: the specific thing that earned trust: an NDA before anything else, a reply within a day, a small paid trial, showing the developer, etc.}}.\n\nWhat I learned from it, and still tell the team: {{story: the rule in one sentence}}.\n\nTrust across borders is rarely won by a big promise. In my experience it's won by a small one, kept early.\n\nFounders who work with clients in other countries: what earned you your first \"yes\"?",
+  "hashtags": [
+   "#founders",
+   "#outsourcing"
+  ],
+  "first_comment": "",
+  "link_url": "",
+  "media_urls": [],
+  "post_type": "post",
+  "media_brief": "Research: Section 5 (founder-stories.md 'Stories wanted': first USA/UK client), R8 (see 2026-12/week-12-14/research.md). Formula/hook: F4 Time-Anchor (story slots).\nText-only post.\nNEEDS STORY: the co-founder must fill every {{story: ...}} with a real event (no client names), or reject this post. Do not publish with placeholders.",
+  "_id": "lp-thu-story"
+ },
+ {
+  "campaign": "Week of 2026-12-14",
+  "platform": "linkedin_personal",
+  "scheduled_at": "2026-12-18 18:30",
+  "title": "W51 – S13xI5 – Conviction – overlap hours and written handovers beat the time zone – keyword none – English",
+  "service": "S13",
+  "industry": "I5",
+  "pillar": "Conviction",
+  "hook": "F17 Controlled A/B Anecdote (thought experiment)",
+  "lead_keyword": "",
+  "language": "english",
+  "content": "The time zone is rarely the problem when you work with a team in another country. The handover is.\n\nImagine two companies in London, each hiring a developer in India.\n\nCompany one asks for \"full UK hours\". The developer works late every night, joins every meeting, and is tired by the second month. Questions still sit unanswered, because the person who could answer them has gone home.\n\nCompany two agrees on two hours of overlap a day and a written handover at both ends. Every evening the developer writes what they did, what's blocked and what they need. Every morning the London team answers before standup.\n\nCompany two ends up with a better-rested developer, fewer meetings, and decisions written down where everyone can find them.\n\nWhat I'd set up with any team across time zones:\n\n→ a fixed overlap window, kept short and protected\n→ a written handover at the end of each day, on both sides\n→ one person on each side who can say yes or no\n→ a short trial first, so both sides see how it really works before anyone commits\n\nFounders who work with remote developers: how many hours of overlap do you actually need?\n\nP.S. If you need React, Node.js or Python developers, our 7-day risk-free trial details are in the first comment.",
+  "hashtags": [
+   "#remotework",
+   "#startups"
+  ],
+  "first_comment": "More on how we work: https://softnear.com/hire?utm_source=linkedin&utm_medium=social&utm_campaign=2026-12-14-S13-I5",
+  "link_url": "",
+  "media_urls": [],
+  "post_type": "post",
+  "media_brief": "Research: Section 5 (time zones with US/UK/EU clients), R8 (position 4; P.S. service mention 2 of 2) (see 2026-12/week-12-14/research.md). Formula/hook: F17 Controlled A/B Anecdote (thought experiment).\nText-only post.",
+  "_id": "lp-fri-overlap"
+ },
+ {
+  "campaign": "Week of 2026-12-14",
+  "platform": "linkedin_personal",
+  "scheduled_at": "2026-12-19 18:30",
+  "title": "W51 – Founder (no service) – Conviction – 3 places I tell clients not to use AI – keyword none – English",
+  "service": "",
+  "industry": "",
+  "pillar": "Conviction",
+  "hook": "F12 Permission Slip",
+  "lead_keyword": "",
+  "language": "english",
+  "content": "You don't need AI in every part of your product. You have my permission to leave it out.\n\nWe build AI features for clients, and some of the most useful conversations I have are about where not to put them.\n\nThree places I'd usually say no:\n\n→ anything that happens a few times a month. If a person does it in ten minutes, the AI version costs more to build and check than it will ever save\n→ the final step of anything that commits the business: a price, a refund, a delivery date, a medical or legal answer. AI can draft it. A person sends it\n→ a process nobody has written down yet. If the team can't explain the steps, the AI will just automate the confusion\n\nWhere I'd say yes: the work that repeats, all day, with the same shape every time. Reading a document and filling a form. Answering \"where is my order?\" from the tracking data. Sorting enquiries before a person replies.\n\nAI belongs where a process repeats, not where a demo impresses.\n\nFounders: where did you decide not to use AI, and was it the right call?",
+  "hashtags": [
+   "#AI"
+  ],
+  "first_comment": "",
+  "link_url": "",
+  "media_urls": [],
+  "post_type": "post",
+  "media_brief": "Research: Section 5 (where not to use AI; 'Stories wanted' item as opinion), R8 (brand position 3) (see 2026-12/week-12-14/research.md). Formula/hook: F12 Permission Slip.\nText-only post.",
+  "_id": "lp-sat-noai"
+ },
+ {
+  "campaign": "Week of 2026-12-14",
+  "platform": "linkedin_personal",
+  "scheduled_at": "2026-12-20 18:30",
+  "title": "W51 – Founder (no service) – Conviction – launch is the cheapest day in a product's life – keyword none – English",
+  "service": "",
+  "industry": "",
+  "pillar": "Conviction",
+  "hook": "F10 Contrarian",
+  "lead_keyword": "",
+  "language": "english",
+  "content": "Launch day is the cheapest day in a software product's life.\n\nEverything after it costs more: the bugs real users find, the operating system updates, the payment provider changing an API, the first security patch, the feature the biggest customer asks for in week three.\n\nYet most budgets I see are built as if launch were the finish line. Everything goes into version one, and nothing is left for the year after.\n\nWhat I'd plan for any product launching in 2027:\n\n→ a maintenance budget agreed before launch, not discovered after\n→ someone who owns the product after go-live, by name\n→ a short list of what gets checked every month: errors, speed, dependencies, backups\n→ the first three months after launch planned as carefully as the three before it\n\nA product that launches small and keeps improving usually beats one that launches big and then stands still.\n\nFounders and product leads: what surprised you most in the first year after launch?",
+  "hashtags": [
+   "#productmanagement"
+  ],
+  "first_comment": "",
+  "link_url": "",
+  "media_urls": [],
+  "post_type": "post",
+  "media_brief": "Research: Section 5 (after launch), R8 (see 2026-12/week-12-14/research.md). Formula/hook: F10 Contrarian.\nText-only post.",
+  "_id": "lp-sun-launch"
+ }
+]

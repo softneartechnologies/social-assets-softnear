@@ -1,0 +1,22 @@
+R.I.P. the single-number estimate.
+
+"How long will it take?" "Twelve weeks."
+
+It sounds confident. It's usually the least honest sentence in a software project, because it hides every assumption behind it.
+
+December is when a lot of 2027 budgets get set, so a lot of these numbers are being given right now. What I'd rather see in an estimate, from us or from anyone:
+
+→ a range, with what has to be true for the low end and what pushes it to the high end
+→ the assumptions written down: which integrations exist, who provides content, how fast feedback comes back
+→ what version one leaves out, on purpose
+→ the first thing that will be finished and shown, and when
+
+A range feels weaker in a meeting. It's much stronger in month three, when one assumption turns out to be wrong and everyone can see which one.
+
+Most software projects don't fail on bad code. They fail on scope nobody wrote down, and a single number is the easiest place for it to hide.
+
+Founders: what was the assumption that broke your last estimate?
+
+P.S. If you're planning a web or app project for 2027, Softnear does a free cost and timeline estimate, with the assumptions written out. Link in the first comment.
+
+#startups #projectmanagement

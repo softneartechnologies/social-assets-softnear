@@ -1,0 +1,6 @@
+Stop adding Shopify apps. First, delete the code the old ones left behind.
+On the first of March 2027, Shopify stops running script tags on storefronts. Anything still loading that way stops working.
+One audit of about fifteen hundred stores found more than half still load code from apps they no longer use.
+Step one: list every app you've installed, live or deleted, and find the code each one added to your theme.
+Step two: remove what's dead, and move what you still need to theme app extensions or web pixels. Less code to load, and nothing left to break in March.
+Comment CLEANUP. At Softnear, we clean up Shopify stores before the deadline does it for you.

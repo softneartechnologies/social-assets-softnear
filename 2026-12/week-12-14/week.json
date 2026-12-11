@@ -1,0 +1,471 @@
+{
+ "handle": "@official_softnear",
+ "posts": [
+  {
+   "id": "reel-scripts",
+   "platform": "instagram",
+   "format": "reel",
+   "seconds_per_slide": 3.2,
+   "music": "drive",
+   "slides": [
+    {
+     "kind": "statement",
+     "eyebrow": "Shopify store owners",
+     "title": "Stop adding apps. ==Delete what the old ones left.==",
+     "sub": "Uninstalled apps can leave code behind."
+    },
+    {
+     "kind": "statement",
+     "eyebrow": "1 March 2027",
+     "title": "Storefront script tags ==stop running.==",
+     "sub": "From Shopify's own deprecation notice."
+    },
+    {
+     "kind": "stat",
+     "eyebrow": "One audit, November 2026",
+     "big": "53%",
+     "title": "of stores still load ==leftover app code==",
+     "body": "1,495 stores, scanned by an app developer."
+    },
+    {
+     "kind": "statement",
+     "eyebrow": "Step 1",
+     "title": "List every app, ==live or deleted.==",
+     "sub": "Then find the code each one added to your theme."
+    },
+    {
+     "kind": "statement",
+     "eyebrow": "Step 2",
+     "title": "Remove the dead code. ==Move the rest.==",
+     "sub": "To theme app extensions and web pixels."
+    },
+    {
+     "kind": "cta",
+     "eyebrow": "Shopify development",
+     "title": "Comment ==CLEANUP==",
+     "body": "Free 20-minute call on your store's leftover code.",
+     "button": "Comment CLEANUP"
+    }
+   ]
+  },
+  {
+   "id": "reel-shop",
+   "platform": "instagram",
+   "format": "reel",
+   "seconds_per_slide": 3.2,
+   "music": "warm",
+   "slides": [
+    {
+     "kind": "statement",
+     "eyebrow": "Shop owners",
+     "title": "Before: holiday hours ==on a paper notice.==",
+     "sub": "After: on Google and on your website."
+    },
+    {
+     "kind": "statement",
+     "eyebrow": "Before they walk in",
+     "title": "Customers check ==online first.==",
+     "sub": "Open today? Offer on? In stock?"
+    },
+    {
+     "kind": "statement",
+     "eyebrow": "Fix 1",
+     "title": "This week's hours, ==on the home page.==",
+     "sub": "The same as your Google profile."
+    },
+    {
+     "kind": "statement",
+     "eyebrow": "Fix 2",
+     "title": "The offer, ==with a WhatsApp button.==",
+     "sub": "\"Is this in stock?\" in one tap."
+    },
+    {
+     "kind": "statement",
+     "eyebrow": "Fix 3",
+     "title": "Map, phone, parking. ==One screen.==",
+     "sub": "Fast on a phone, on mobile data."
+    },
+    {
+     "kind": "cta",
+     "eyebrow": "Website designing",
+     "title": "Comment ==WEBSITE==",
+     "body": "Free 20-minute call on your shop's website.",
+     "button": "Comment WEBSITE"
+    }
+   ]
+  },
+  {
+   "id": "reel-switch",
+   "platform": "instagram",
+   "format": "reel",
+   "seconds_per_slide": 3.2,
+   "music": "drive",
+   "slides": [
+    {
+     "kind": "statement",
+     "eyebrow": "Banks & payment apps",
+     "title": "Your customer panics at 11 pm. ==Can they find the stop switch?==",
+     "sub": "RBI's draft wants one in every app."
+    },
+    {
+     "kind": "list",
+     "eyebrow": "RBI draft, 23 Nov 2026",
+     "title": "Safeguards the ==customer controls==",
+     "items": [
+      {
+       "text": "Emergency stop switch for outgoing payments"
+      },
+      {
+       "text": "Limits the customer sets"
+      },
+      {
+       "text": "Digital channels off by default for new customers"
+      }
+     ],
+     "highlight": 0
+    },
+    {
+     "kind": "statement",
+     "eyebrow": "The design problem",
+     "title": "A switch nobody finds ==isn't a safeguard.==",
+     "sub": "Two taps from the home screen. Not five menus deep."
+    },
+    {
+     "kind": "statement",
+     "eyebrow": "Limits",
+     "title": "Set a limit ==in plain words.==",
+     "sub": "\"How much can leave my account today?\""
+    },
+    {
+     "kind": "statement",
+     "eyebrow": "Proposed from July 2027",
+     "title": "Design it now. ==Test it with real customers.==",
+     "sub": "It's a draft. The screens take longer than the rule."
+    },
+    {
+     "kind": "cta",
+     "eyebrow": "UI/UX for banking apps",
+     "title": "Comment ==SWITCH==",
+     "body": "Free 20-minute call on your app's safety screens.",
+     "button": "Comment SWITCH"
+    }
+   ]
+  },
+  {
+   "id": "reel-nursery",
+   "platform": "instagram",
+   "format": "reel",
+   "seconds_per_slide": 3.2,
+   "music": "uplift",
+   "slides": [
+    {
+     "kind": "statement",
+     "eyebrow": "Preschools & schools",
+     "title": "3 things parents check on your website. ==Number 3 decides the visit.==",
+     "sub": "Delhi nursery forms close on 28 December."
+    },
+    {
+     "kind": "statement",
+     "eyebrow": "Delhi nursery admissions",
+     "title": "Forms close ==28 December.==",
+     "sub": "First list on 20 January 2027 (DoE)."
+    },
+    {
+     "kind": "statement",
+     "eyebrow": "1",
+     "title": "Dates and documents, ==not in a PDF.==",
+     "sub": "Readable on a phone."
+    },
+    {
+     "kind": "statement",
+     "eyebrow": "2",
+     "title": "Real photos ==of real classrooms.==",
+     "sub": "Not stock photos of somebody else's kids."
+    },
+    {
+     "kind": "statement",
+     "eyebrow": "3",
+     "title": "A visit button ==that works.==",
+     "sub": "Pick a slot, or WhatsApp the office."
+    },
+    {
+     "kind": "cta",
+     "eyebrow": "Website designing",
+     "title": "Comment ==NURSERY==",
+     "body": "Free 20-minute call on your admission page.",
+     "button": "Comment NURSERY"
+    }
+   ]
+  },
+  {
+   "id": "li-mon-switch",
+   "platform": "linkedin",
+   "format": "image",
+   "slides": [
+    {
+     "kind": "headline",
+     "eyebrow": "Banks & payment apps",
+     "title": "RBI's draft wants a stop switch. ==Can your customer find it?==",
+     "sub": "Comments close 14 December. Proposed from 1 July 2027.",
+     "chips": [
+      "Stop switch",
+      "Own limits",
+      "?Off by default"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "li-tue-rooms",
+   "platform": "linkedin",
+   "format": "image",
+   "slides": [
+    {
+     "kind": "headline",
+     "eyebrow": "Hotels & homestays",
+     "title": "One room. Three booking sites. ==One source of truth.==",
+     "sub": "New Year week is double-booking week.",
+     "chips": [
+      "Booking engine",
+      "Channel manager",
+      "?Sync alerts"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "li-wed-nursery",
+   "platform": "linkedin",
+   "format": "image",
+   "slides": [
+    {
+     "kind": "headline",
+     "eyebrow": "Preschools & schools",
+     "title": "R.I.P. ==the admission PDF.==",
+     "sub": "Delhi nursery forms close 28 December. Parents compare on phones.",
+     "chips": [
+      "Dates on the page",
+      "Real photos",
+      "?Book a visit"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "li-thu-shop",
+   "platform": "linkedin",
+   "format": "image",
+   "slides": [
+    {
+     "kind": "headline",
+     "eyebrow": "Shop owners",
+     "title": "Holiday hours on the shutter? ==Put them online.==",
+     "sub": "Customers check before they leave home.",
+     "chips": [
+      "This week's hours",
+      "Today's offer",
+      "?WhatsApp button"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "li-fri-scripts",
+   "platform": "linkedin",
+   "format": "carousel",
+   "slides": [
+    {
+     "kind": "stat",
+     "eyebrow": "Shopify stores, Nov 2026 scan",
+     "big": "53.4%",
+     "title": "still load ==leftover app code==",
+     "body": "1,495 stores, scanned by an app developer (one data point)."
+    },
+    {
+     "kind": "headline",
+     "eyebrow": "1 March 2027",
+     "title": "Storefront script tags ==stop running.==",
+     "sub": "Shopify's deprecation notice. No new script tags since 1 October.",
+     "chips": [
+      "Review widgets",
+      "Tracking",
+      "?Delivery messages"
+     ]
+    },
+    {
+     "kind": "list",
+     "eyebrow": "The clean-up",
+     "title": "List. Remove. ==Move.==",
+     "items": [
+      {
+       "text": "List every app, live or deleted"
+      },
+      {
+       "text": "Remove the code that's dead"
+      },
+      {
+       "text": "Move the rest to theme app extensions or web pixels"
+      }
+     ],
+     "highlight": 2
+    }
+   ]
+  },
+  {
+   "id": "li-sat-proof",
+   "platform": "linkedin",
+   "format": "image",
+   "slides": [
+    {
+     "kind": "stat",
+     "eyebrow": "Since 2018",
+     "big": "72 hrs",
+     "title": "NDA first. Reply in ==one business day.==",
+     "body": "Dedicated developers onboarded within 72 hours. 7-day risk-free trial."
+    }
+   ]
+  },
+  {
+   "id": "ig-mon-rooms",
+   "platform": "instagram",
+   "format": "image",
+   "slides": [
+    {
+     "kind": "headline",
+     "eyebrow": "Hotels & homestays",
+     "title": "One room. ==Sold twice.==",
+     "sub": "New Year week is double-booking week. Connect your channels.",
+     "chips": [
+      "Your website",
+      "Booking sites",
+      "?One sync"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ig-sat-nursery",
+   "platform": "instagram",
+   "format": "image",
+   "slides": [
+    {
+     "kind": "headline",
+     "eyebrow": "Preschools",
+     "title": "One admission page. ==Live before 28 December.==",
+     "sub": "Dates, documents, real photos, a visit button.",
+     "chips": [
+      "Dates",
+      "Documents",
+      "?Book a visit"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fb-fri-rooms",
+   "platform": "facebook",
+   "format": "image",
+   "slides": [
+    {
+     "kind": "headline",
+     "eyebrow": "Homestays & small hotels",
+     "title": "Sold online. ==Gone everywhere.==",
+     "sub": "Connect your booking channels before New Year week.",
+     "chips": [
+      "Website",
+      "Booking sites",
+      "?Sync alert"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fb-sat-switch",
+   "platform": "facebook",
+   "format": "image",
+   "slides": [
+    {
+     "kind": "headline",
+     "eyebrow": "Bank & payment apps",
+     "title": "A stop switch ==they can find in a panic.==",
+     "sub": "RBI's draft, 23 November 2026. Proposed from July 2027.",
+     "chips": [
+      "Stop switch",
+      "Own limits",
+      "?2 taps away"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fb-sun-shop",
+   "platform": "facebook",
+   "format": "image",
+   "slides": [
+    {
+     "kind": "headline",
+     "eyebrow": "Shop owners",
+     "title": "Your shop, ==open online too.==",
+     "sub": "Hours, offers and a WhatsApp button. Fast on a phone.",
+     "chips": [
+      "Hours",
+      "Offers",
+      "?WhatsApp"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "th-wed-rooms",
+   "platform": "instagram",
+   "format": "image",
+   "slides": [
+    {
+     "kind": "statement",
+     "eyebrow": "New Year week",
+     "title": "One room. ==Two bookings.==",
+     "sub": "How would you find out?"
+    }
+   ]
+  },
+  {
+   "id": "th-sat-shop",
+   "platform": "instagram",
+   "format": "image",
+   "slides": [
+    {
+     "kind": "statement",
+     "eyebrow": "Shop owners",
+     "title": "Holiday hours: ==online, not on the shutter.==",
+     "sub": "Customers check before they leave home."
+    }
+   ]
+  },
+  {
+   "id": "lp-mon-review",
+   "platform": "linkedin",
+   "format": "image",
+   "slides": [
+    {
+     "kind": "statement",
+     "eyebrow": "A note from our co-founder",
+     "title": "AI wrote it. AI reviewed it. ==Who approved it?==",
+     "sub": "A named person, for anything that touches money, data or a promise."
+    }
+   ]
+  },
+  {
+   "id": "lp-wed-freeze",
+   "platform": "linkedin",
+   "format": "image",
+   "slides": [
+    {
+     "kind": "statement",
+     "eyebrow": "A note from our co-founder",
+     "title": "Small fixes ship. ==Big releases wait for January.==",
+     "sub": "The riskiest deploy of the year is the one before Christmas."
+    }
+   ]
+  }
+ ]
+}

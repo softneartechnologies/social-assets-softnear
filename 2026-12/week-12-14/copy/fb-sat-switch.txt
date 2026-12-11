@@ -1,0 +1,9 @@
+Running a co-operative bank, a small finance bank or a payments app?
+
+RBI's draft of 23 November proposes an emergency stop switch for outgoing payments, daily limits customers set themselves, and digital channels switched off by default for new customers. Most of it is proposed from July 2027. It's still a draft.
+
+But the screens take longer than the rule. A stop switch only helps if a scared customer can find it in five seconds, at night, on an old Android phone.
+
+Where is it in your app today? Comment SWITCH and we'll set up a free 20-minute call with Softnear on your app's safety screens.
+
+#banking #fintech

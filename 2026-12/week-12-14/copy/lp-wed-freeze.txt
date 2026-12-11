@@ -1,0 +1,23 @@
+The most dangerous deploy of the year is the one on the Friday before Christmas.
+
+Not because the code is worse. Because everything around it is.
+
+Half the people who'd notice a problem are on leave.
+The person who wrote the feature is on a train.
+Customers are using the product more than any other week.
+And nobody wants to be the one who calls for a rollback at 9 pm on 24 December.
+
+So every year, the rule I'd push for in December is simple. Small fixes ship. Big releases wait until January.
+
+What that looks like in practice:
+
+→ agree a freeze date for big changes, and say it out loud early
+→ keep a short on-call list with names and phone numbers, not "the team"
+→ every change that does ship has a rollback someone has actually tested
+→ write down what's waiting, so January starts with a plan instead of a pile
+
+It's not exciting. It's the reason the first week of January can be about new work, not apologies.
+
+Engineering leads: when does your freeze start this year?
+
+#softwaredevelopment #devops

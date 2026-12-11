@@ -1,0 +1,21 @@
+Comments on RBI's draft digital-fraud safeguards close today, 14 December.
+
+The draft, published on 23 November, proposes an emergency stop switch for outgoing debits, limits customers set themselves, an overall daily limit, channel and time restrictions, digital channels switched off by default for new customers, and a trusted person for some high-value transfers. Most of it is proposed from 1 July 2027. It's still a draft.
+
+The rule will get written in Mumbai. The hard part will get decided on a 6-inch screen.
+
+If the stop switch sits five menus deep, a panicking customer won't find it at 11 pm.
+If limits are shown as codes and toggles, nobody will set them.
+If "off by default" has no clear way to switch on, the support queue fills up instead.
+
+What we'd start on in January, before the final rules:
+
+→ put the switch two taps from the home screen, with one plain sentence on what it stops
+→ show limits as "how much can leave my account today", editable in one place
+→ test both with real customers under time pressure, not only with the product team
+
+Bank and fintech product heads: where would the stop switch sit in your app today?
+
+P.S. DM us SWITCH for a free 20-minute call on your app's safety screens. Link in the first comment.
+
+#banking #UXdesign

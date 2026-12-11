@@ -1,0 +1,21 @@
+53.4% of 1,495 Shopify stores in one recent scan still load code from apps they no longer use.
+
+The scan was published on 20 November by an app developer, so treat it as one data point. It matches what we see when we open a theme that has been through a few years of apps: snippets, tracking tags and widgets nobody remembers installing.
+
+Today that leftover code mostly costs speed. On 1 March 2027 it starts costing more. Shopify's deprecation notice says storefront script tags stop running on that date, and no new ones could be created or updated after 1 October 2026.
+
+If a review widget, a tracking pixel or a delivery-date message still loads through a script tag, it will quietly stop working in March.
+
+The clean-up is short and unglamorous:
+
+1. List every app the store has ever installed, live or deleted
+2. Find the code each one left in the theme and remove what's dead
+3. Move what you still need to theme app extensions or web pixels, and test before Q1 sales start
+
+The three slides show the plan.
+
+D2C founders and e-commerce heads: when did someone last look at your theme code, not just the theme?
+
+P.S. DM us CLEANUP for a free 20-minute call on your store's leftover code. Link in the first comment.
+
+#Shopify #ecommerce

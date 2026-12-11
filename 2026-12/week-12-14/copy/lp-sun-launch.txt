@@ -1,0 +1,18 @@
+Launch day is the cheapest day in a software product's life.
+
+Everything after it costs more: the bugs real users find, the operating system updates, the payment provider changing an API, the first security patch, the feature the biggest customer asks for in week three.
+
+Yet most budgets I see are built as if launch were the finish line. Everything goes into version one, and nothing is left for the year after.
+
+What I'd plan for any product launching in 2027:
+
+→ a maintenance budget agreed before launch, not discovered after
+→ someone who owns the product after go-live, by name
+→ a short list of what gets checked every month: errors, speed, dependencies, backups
+→ the first three months after launch planned as carefully as the three before it
+
+A product that launches small and keeps improving usually beats one that launches big and then stands still.
+
+Founders and product leads: what surprised you most in the first year after launch?
+
+#productmanagement

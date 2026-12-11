@@ -1,0 +1,6 @@
+Bank apps: your customer panics at 11 pm. Can they find the stop switch?
+RBI's draft from the 23rd of November proposes an emergency stop switch, limits customers set themselves, and digital channels off by default for new customers.
+A switch nobody can find isn't a safeguard. Put it two taps from the home screen, not five menus deep.
+Limits in plain words. The customer should see how much can leave their account today, and change it in one place.
+It's a draft, proposed from July 2027. Design it now, and test it with real customers, including the ones who panic.
+Comment SWITCH. At Softnear, we design banking screens customers can use in a panic.

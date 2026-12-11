@@ -1,0 +1,7 @@
+Shopify store owners, honest count: how many apps has your store installed since launch? Not live today. Ever.
+
+Here's why it matters. Shopify says storefront script tags stop running on 1 March 2027, and plenty of old app code still loads that way, years after you clicked "uninstall".
+
+If one thing quietly stopped that day, which would hurt you most: reviews, the Meta pixel, or the delivery-date message?
+
+#Shopify

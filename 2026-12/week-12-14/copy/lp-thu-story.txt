@@ -1,0 +1,15 @@
+{{story: the year and the moment, in one line: e.g. the call or email when a client in the USA or UK said yes for the first time. No client names.}}
+
+Softnear had been running since {{story: year, 2018 or later}}, and until then most of our work had come from {{story: where the earlier work came from}}.
+
+What they were worried about: {{story: the client's real concern, in their words if you remember them: time zones, code quality, disappearing, IP}}.
+
+What actually won it wasn't our portfolio. It was {{story: the specific thing that earned trust: an NDA before anything else, a reply within a day, a small paid trial, showing the developer, etc.}}.
+
+What I learned from it, and still tell the team: {{story: the rule in one sentence}}.
+
+Trust across borders is rarely won by a big promise. In my experience it's won by a small one, kept early.
+
+Founders who work with clients in other countries: what earned you your first "yes"?
+
+#founders #outsourcing

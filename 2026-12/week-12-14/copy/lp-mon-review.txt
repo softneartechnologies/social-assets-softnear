@@ -1,0 +1,19 @@
+In the last two weeks, AI coding tools learned to open a browser and test the app they just changed, and AI reviewers started blocking merges on pull requests.
+
+So a change can now be written by AI, tested by AI and reviewed by AI.
+
+I think that's useful. I also think it moves the question a team has to answer. It used to be "who wrote this?" Now it's "who approved this, and do they understand it?"
+
+Picture two teams using the same tools.
+
+Team one lets the review step decide. Merges get faster every month. Nobody on the team can explain the payment flow any more, because nobody has had to read it.
+
+Team two lets AI write, test and flag, but a named person approves every change that touches money, personal data or a promise to a customer. They're a bit slower in month one.
+
+In month twelve, something breaks at 2 am. Team two fixes it in an hour, because someone has read the code. Team one starts by reading it for the first time.
+
+AI belongs where a process repeats. Approving changes to the parts that commit your business isn't one of those processes.
+
+CTOs and engineering leads: who approves an AI-written change in your team?
+
+#AI #softwareengineering

@@ -1,0 +1,13 @@
+Stop adding Shopify apps for a week. Delete what the old ones left behind first.
+
+Storefront script tags stop running on 1 March 2027, per Shopify's deprecation notice. One recent scan of 1,495 stores found that more than half still load code from apps they no longer use.
+
+The fix takes two steps: list every app the store has installed, live or deleted, and remove the dead code. Then move what you still need to theme app extensions or web pixels.
+
+The 30-second version is in the video.
+
+Shopify store owners: how many apps has your store installed since launch?
+
+P.S. DM us CLEANUP for a free 20-minute call. Link in the first comment.
+
+#Shopify

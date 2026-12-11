@@ -1,0 +1,22 @@
+The time zone is rarely the problem when you work with a team in another country. The handover is.
+
+Imagine two companies in London, each hiring a developer in India.
+
+Company one asks for "full UK hours". The developer works late every night, joins every meeting, and is tired by the second month. Questions still sit unanswered, because the person who could answer them has gone home.
+
+Company two agrees on two hours of overlap a day and a written handover at both ends. Every evening the developer writes what they did, what's blocked and what they need. Every morning the London team answers before standup.
+
+Company two ends up with a better-rested developer, fewer meetings, and decisions written down where everyone can find them.
+
+What I'd set up with any team across time zones:
+
+→ a fixed overlap window, kept short and protected
+→ a written handover at the end of each day, on both sides
+→ one person on each side who can say yes or no
+→ a short trial first, so both sides see how it really works before anyone commits
+
+Founders who work with remote developers: how many hours of overlap do you actually need?
+
+P.S. If you need React, Node.js or Python developers, our 7-day risk-free trial details are in the first comment.
+
+#remotework #startups

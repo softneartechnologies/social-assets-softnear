@@ -1,0 +1,17 @@
+You don't need AI in every part of your product. You have my permission to leave it out.
+
+We build AI features for clients, and some of the most useful conversations I have are about where not to put them.
+
+Three places I'd usually say no:
+
+→ anything that happens a few times a month. If a person does it in ten minutes, the AI version costs more to build and check than it will ever save
+→ the final step of anything that commits the business: a price, a refund, a delivery date, a medical or legal answer. AI can draft it. A person sends it
+→ a process nobody has written down yet. If the team can't explain the steps, the AI will just automate the confusion
+
+Where I'd say yes: the work that repeats, all day, with the same shape every time. Reading a document and filling a form. Answering "where is my order?" from the tracking data. Sorting enquiries before a person replies.
+
+AI belongs where a process repeats, not where a demo impresses.
+
+Founders: where did you decide not to use AI, and was it the right call?
+
+#AI

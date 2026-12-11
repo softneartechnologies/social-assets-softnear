@@ -1,0 +1,25 @@
+Two homestays, same hill station, same number of rooms, same New Year rate.
+
+Both sell their rooms on their own website and on two booking sites.
+
+Homestay A updates availability by hand. Someone checks the booking sites in the morning and blocks the rooms that sold overnight.
+
+Homestay B has its booking engine, its property management system and the channel manager talking to each other through APIs. A room sold anywhere disappears everywhere within a minute or two.
+
+For eleven months of the year, you can't tell them apart.
+
+Then comes the last week of December. Bookings arrive at midnight, from three places, for the same few rooms. Homestay A finds out on 31 December that two families have the same room. One of them is standing at reception.
+
+Homestay B has a quiet New Year.
+
+The difference is whether the systems are connected. What we'd check before Christmas:
+
+→ does every channel update from one source of availability?
+→ what happens when a sync fails? Does anyone get an alert?
+→ are rates and cancellation terms the same on every channel?
+
+Hotel and homestay owners: how do you find out about a double booking today?
+
+P.S. DM us ROOMS for a free 20-minute call on your booking integrations. Link in the first comment.
+
+#hospitality #hoteltech
