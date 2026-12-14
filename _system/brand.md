@@ -128,7 +128,7 @@ The goal of every post is a conversation with a potential buyer, not likes.
 - **Make two versions of every reel:** the same English visuals with a **Hindi voiceover**, and with an **English voiceover**. Time each version's animation to its own voice.
 - **Scheduling the two versions:** LinkedIn gets the English version, Facebook and Instagram get the Hindi version. The second version never goes to the same platform in the same week; extra reels only use the free extra slots (see "Calendar rules" in PLAYBOOK.md and `_system/calendar.py`).
 - Reels should be cinematic and animated (motion graphics that act out the idea, sound effects on each beat, music under the voice), spread awareness, and end with a clear ask: comment a keyword or DM us.
-- Voice: ElevenLabs v4 via Bloom (brand "Softnear"), voice "christopher", unless the team records its own.
+- Voice (owner, 2026-12-14): **no reel without a voice, ever.** Best: the owner/team records the script themselves (his self-recorded reel beat all of ours). Default when no recording: local Kokoro TTS via `_system/tts.py` (Hindi 'hm_omega', English 'am_michael'). ElevenLabs via Bloom only when credits exist; never wait for it.
 
 ## Off limits
 

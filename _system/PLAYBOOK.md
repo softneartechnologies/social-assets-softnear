@@ -7,7 +7,17 @@ researches before it writes, renders the media (every reel with voiceover **and 
 pushes the media here, and drafts every post into PostDesk for review.
 Nothing is published by this job: PostDesk holds every post as "pending review".
 
-**Owner update 2026-11-26 (overrides anything older in this file):** engagement was low
+**Owner update 2026-12-14 (overrides anything older): every reel ships WITH a voiceover.** Music-only
+cuts got far less interaction, and the owner's own self-recorded reel (a script we wrote, his voice) beat
+every reel we made. So: (1) after `render.py`, always run `python3 _system/tts.py <reel dir> --style <music>`
+for every reel; it voices vo-hi.txt / vo-en.txt locally (Kokoro TTS, no credits needed) and builds
+`reel-hi.mp4` + `reel-en.mp4` with music. Bloom/ElevenLabs is optional, never a blocker. (2) PostDesk reel
+posts use `reel-hi.mp4` (Instagram, Facebook) or `reel-en.mp4` (LinkedIn), never the music-only `reel.mp4`.
+(3) A reel without a voice is a failed render: fix it before create_posts, and never write "VO pending".
+(4) Write every reel script so a person can record it on camera too (short spoken lines, a face-to-camera
+hook), and in the final report offer the week's best script for the owner to record himself.
+
+**Owner update 2026-11-26:** engagement was low
 because posts were written from brand.md alone. From now on: (1) step 1b Research is
 mandatory and every post must trace back to a research finding; (2) every reel/video has
 background music (original, upbeat/motivational, ducked under the voice); (3) PostDesk
@@ -27,6 +37,7 @@ git clone --depth 1 https://github.com/softneartechnologies/social-assets-softne
 mkdir -p ~/.claude/instagram && cp assets/_system/brand.md ~/.claude/instagram/voice.md
 cp assets/_system/brand.md li/references/voice-profile.md     # filled: yes
 python3 -c "import playwright" && which ffmpeg                  # renderer needs both
+pip install --break-system-packages -q kokoro-onnx soundfile   # voiceovers (_system/tts.py fetches the model from GitHub)
 ```
 
 ## 1. Target week and context
@@ -193,7 +204,11 @@ Markup: `==highlight==`, `~~strike~~`, `**blue**`. A chip starting with `?` is t
 
 ```bash
 cd assets && python3 _system/render.py YYYY-MM/week-MM-DD/week.json
+# then voice every reel (mandatory, owner 2026-12-14): writes vo/hi, vo/en, reel-hi.mp4, reel-en.mp4
+for r in YYYY-MM/week-MM-DD/reel-*/; do python3 _system/tts.py "$r" --style <music of that reel>; done
 ```
+
+Check each reel-hi.mp4 / reel-en.mp4 has an audio stream and runs longer than the music cut (cards follow the voice).
 
 Then open every PNG with the Read tool and check: no text overflowing the footer, nothing clipped, headline readable at thumbnail size, slide counter correct. Shorten copy and re-render until clean.
 

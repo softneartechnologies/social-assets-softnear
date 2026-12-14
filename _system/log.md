@@ -161,3 +161,7 @@ Research first (`2026-12/week-12-14/research.md`); insights: do more S5 (1.51x) 
 - LI personal Mon-Sun · F20 AI wrote/reviewed, who approved (#156) · F2 R.I.P. single-number estimate, P.S. estimate (#157) · F1 holiday change freeze (#158) · F4 NEEDS STORY first US/UK client (#159) · F17 overlap hours, P.S. S13 trial (#160) · F12 where not to use AI (#161) · F10 launch is the cheapest day (#162)
 
 Tracking problems (insights 2026-12-11): LinkedIn 401 (23 posts, token needs rw_organization_admin + r_organization_social); Facebook (#10) read_insights + pages_read_engagement (15) and (#100) insights field (4); Instagram (#100) insights field (1); LinkedIn personal posted manually can't be tracked (3). 13 posts missed their time (auto-post off/PostDesk not running), status failed. 0 leads recorded.
+
+## Owner feedback 2026-12-14: voiceover on every reel
+
+Owner: reels without a voiceover get little interaction; his own self-recorded reel (our script) did much better. Done the same day: the 4 W51 reels were voiced locally (Kokoro TTS, Hindi + English, music ducked under), pushed as reel-hi.mp4 / reel-en.mp4, and the 8 PostDesk reel posts (#136, #138-141, #143-145) were switched to them. New `_system/tts.py`; PLAYBOOK and brand.md now make the voice step mandatory in every run. Earlier music-only reels still pending in PostDesk: #77 (FB, W49), plus W50 reels already published.
