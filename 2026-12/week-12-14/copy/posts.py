@@ -18,10 +18,9 @@ TIME = {"linkedin": ("13:30", "10:30"), "linkedin_personal": ("18:30", "18:30"),
         "facebook": ("18:30", "11:00"), "threads": ("12:30", "12:30")}
 PAGES = {"S1": "/services/web-development", "S2": "/services/mobile-app-development", "S8": "/services/ai-development",
          "S9": "/services/ui-ux-design", "S10": "/digital-marketing/white-label-seo", "S13": "/hire"}
-VO_NOTE = ("VOICEOVER NOT BUILT: Bloom balance 0.2115 credits on 11 Dec 2026, and the cloud run has no other TTS "
-           "(ElevenLabs/Bing blocked by the network allowlist). Attached = music cut (original bed, no copyright risk). "
-           "Last week's insights: the one reel that went out without a voice was a bottom-5 post. Build the voiced version with "
-           "_system/build_vo.py (see script.md in the reel folder) and swap the media before approving.")
+VO_NOTE = ("VOICEOVER BUILT 14 Dec 2026 with a local synthetic voice (Kokoro TTS: Hindi 'hm_omega', English 'am_michael'), "
+           "ducked under the original music bed, whoosh on every card (_system/build_vo.py). Instagram/Facebook = reel-hi.mp4, LinkedIn = reel-en.mp4. "
+           "Listen once before approving. A human recording of the same script (script.md) will likely do better: the team's own recorded reel outperformed ours.")
 
 
 def utm(platform, s, i):
@@ -681,9 +680,9 @@ def title(p):
     lang = "Hindi" if p["lang"] == "hindi" else "English"
     t = f"{W} – {pair} – {p['pillar']} – {p['angle']} – keyword {kw} – {lang}"
     if p.get("reel") and p["platform"] in ("instagram", "facebook"):
-        t += " (Hindi VO pending, music cut)"
+        t += " (Hindi VO)"
     elif p.get("reel"):
-        t += " (English VO pending, music cut)"
+        t += " (English VO)"
     if p["src"]:
         t += " – CHECK: " + ", ".join(sorted({CHECK_LABEL[s] for s in p["src"]}))
     if p.get("needs_story"):
@@ -710,7 +709,7 @@ def main():
         wk = p["day"] in ("sat", "sun")
         when = f"{dt} {TIME[p['platform']][1 if wk else 0]}"
         if p.get("reel"):
-            media = [f"{RAW}/{p['reel']}/reel.mp4"]
+            media = [f"{RAW}/{p['reel']}/reel-{'hi' if p['platform'] in ('instagram', 'facebook') else 'en'}.mp4"]
         else:
             n = len(p.get("slides", []))
             media = [f"{RAW}/{p['id']}/slide-{i:02d}.png" for i in range(1, n + 1)]
@@ -764,8 +763,8 @@ def main():
         for i, (s, en, hi) in enumerate(r["frames"], 1):
             on = (s.get("big", "") + " " + s.get("title", "") + " / " + s.get("sub", s.get("body", ""))).strip().replace("==", "**")
             lines.append(f"| {i} | {on} | {en} | {hi} |")
-        lines += ["", "## Files", "", "- `reel.mp4`: music-only cut (render.py, 3.2 s per frame). **Not final**: every reel needs a voiceover.",
-                  "- Voiceover not generated this run: Bloom balance was 0.2115 credits on 2026-12-11, and no other TTS is reachable from the cloud run.", "",
+        lines += ["", "## Files", "", "- `reel-hi.mp4` (Hindi VO, Instagram/Facebook) and `reel-en.mp4` (English VO, LinkedIn): voiced with music, built 14 Dec 2026. `reel.mp4` is the old music-only cut, do not use.",
+                  "- Voice: Kokoro TTS run locally (Hindi hm_omega, English am_michael), clips in vo/hi and vo/en. To use a human or ElevenLabs voice instead, replace the clips and rerun the commands below.", "",
                   "## Build the voiced versions (team, ~5 minutes)", "", "```bash",
                   "# 1. Generate one clip per frame (ElevenLabs v4 'christopher' via Bloom, brand Softnear), from the table above.",
                   f"#    Save as {FOLDER}/{name}/vo/hi/01.mp3 .. 06.mp3 and vo/en/01.mp3 .. 06.mp3",

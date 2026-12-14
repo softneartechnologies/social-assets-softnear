@@ -13,8 +13,8 @@ Hook #18 Cold Open Demo scored 75.1 STRONG · keyword `SWITCH` · 6 frames 1080x
 
 ## Files
 
-- `reel.mp4`: music-only cut (render.py, 3.2 s per frame). **Not final**: every reel needs a voiceover.
-- Voiceover not generated this run: Bloom balance was 0.2115 credits on 2026-12-11, and no other TTS is reachable from the cloud run.
+- `reel-hi.mp4` (Hindi VO, Instagram/Facebook) and `reel-en.mp4` (English VO, LinkedIn): voiced with music, built 14 Dec 2026. `reel.mp4` is the old music-only cut, do not use.
+- Voice: Kokoro TTS run locally (Hindi hm_omega, English am_michael), clips in vo/hi and vo/en. To use a human or ElevenLabs voice instead, replace the clips and rerun the commands below.
 
 ## Build the voiced versions (team, ~5 minutes)
 
