@@ -1,0 +1,6 @@
+Nobody tells you this. Your AI agent needs an off switch. And a person who approves.
+In a new EY survey, ninety-nine percent of companies using AI agents had an issue or a near miss this year.
+Only six percent can watch, stop and undo what their agents do. Yet forty-one percent let agents approve big decisions.
+Rule one: the agent drafts, a person approves. Refunds, limits and loan decisions always go to a human.
+Rule two: one switch stops every agent, and every action is logged so you can undo it.
+Comment AGENT. At Softnear, we build AI agents with the brakes built in.

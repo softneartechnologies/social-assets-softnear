@@ -1,0 +1,465 @@
+{
+ "handle": "@official_softnear",
+ "posts": [
+  {
+   "id": "reel-store",
+   "platform": "instagram",
+   "format": "reel",
+   "seconds_per_slide": 3.2,
+   "music": "drive",
+   "slides": [
+    {
+     "kind": "stat",
+     "eyebrow": "Online store owners",
+     "big": "60%",
+     "title": "of stores were ==never recommended== by AI",
+     "body": "9,720 stores, 58,320 AI shopping queries (Recomaze study)."
+    },
+    {
+     "kind": "statement",
+     "eyebrow": "Christmas week",
+     "title": "Shoppers now ==ask AI== what to buy.",
+     "sub": "Orders from AI channels grew 6.6x over BFCM (Shopify)."
+    },
+    {
+     "kind": "statement",
+     "eyebrow": "Who gets picked",
+     "title": "Not the biggest store. ==The clearest one.==",
+     "sub": "Product data an AI can read and trust."
+    },
+    {
+     "kind": "statement",
+     "eyebrow": "Fix 1",
+     "title": "Say what it is. ==Say who it's for.==",
+     "sub": "Plain titles. Size, material, fit filled in."
+    },
+    {
+     "kind": "statement",
+     "eyebrow": "Fix 2",
+     "title": "Say where it ==doesn't fit.==",
+     "sub": "Honest use. A description on every photo."
+    },
+    {
+     "kind": "cta",
+     "eyebrow": "E-commerce development",
+     "title": "Comment ==PRODUCT==",
+     "body": "Free 20-minute call on your product pages.",
+     "button": "Comment PRODUCT"
+    }
+   ]
+  },
+  {
+   "id": "reel-clinic",
+   "platform": "instagram",
+   "format": "reel",
+   "seconds_per_slide": 3.2,
+   "music": "warm",
+   "slides": [
+    {
+     "kind": "statement",
+     "eyebrow": "Clinics & doctors",
+     "title": "We build clinic websites. ==A website won't bring patients.==",
+     "sub": "Yes, we're the ones saying it."
+    },
+    {
+     "kind": "statement",
+     "eyebrow": "The net",
+     "title": "Your website is ==a net.==",
+     "sub": "It catches nothing until it's in the water."
+    },
+    {
+     "kind": "statement",
+     "eyebrow": "The water",
+     "title": "Ads. Google. ==Social media.==",
+     "sub": "Money, time, effort. Run at least one."
+    },
+    {
+     "kind": "statement",
+     "eyebrow": "New Year check-up season",
+     "title": "Patients search ==on their phones.==",
+     "sub": "Open when? Which doctor? Can I book?"
+    },
+    {
+     "kind": "statement",
+     "eyebrow": "When they land",
+     "title": "Timings, doctor, ==a Book button.==",
+     "sub": "That's when a visitor becomes a patient."
+    },
+    {
+     "kind": "cta",
+     "eyebrow": "Website designing",
+     "title": "Comment ==CLINIC==",
+     "body": "Free 20-minute call on your clinic's website.",
+     "button": "Comment CLINIC"
+    }
+   ]
+  },
+  {
+   "id": "reel-driver",
+   "platform": "instagram",
+   "format": "reel",
+   "seconds_per_slide": 3.2,
+   "music": "drive",
+   "slides": [
+    {
+     "kind": "statement",
+     "eyebrow": "Delivery businesses",
+     "title": "New Year's Eve ==tests your driver app.==",
+     "sub": "The busiest delivery night of the year."
+    },
+    {
+     "kind": "stat",
+     "eyebrow": "31 December 2025",
+     "big": "75 lakh",
+     "title": "orders in one night ==on two apps==",
+     "body": "Company-reported all-time high, 2 January 2026."
+    },
+    {
+     "kind": "statement",
+     "eyebrow": "Must-have 1",
+     "title": "Works ==without signal.==",
+     "sub": "Orders sync when the phone is back online."
+    },
+    {
+     "kind": "statement",
+     "eyebrow": "Must-have 2",
+     "title": "Proof of delivery ==in one tap.==",
+     "sub": "Photo, OTP or signature. No phone calls."
+    },
+    {
+     "kind": "statement",
+     "eyebrow": "Must-have 3",
+     "title": "Drivers see ==today's earnings.==",
+     "sub": "Clear pay, fewer calls to your office."
+    },
+    {
+     "kind": "cta",
+     "eyebrow": "App development",
+     "title": "Comment ==DRIVER==",
+     "body": "Free cost and timeline estimate for your driver app.",
+     "button": "Comment DRIVER"
+    }
+   ]
+  },
+  {
+   "id": "reel-agent",
+   "platform": "instagram",
+   "format": "reel",
+   "seconds_per_slide": 3.2,
+   "music": "uplift",
+   "slides": [
+    {
+     "kind": "statement",
+     "eyebrow": "Fintech & lending teams",
+     "title": "Your AI agent needs ==an off switch.==",
+     "sub": "Nobody tells you. And a person who approves."
+    },
+    {
+     "kind": "stat",
+     "eyebrow": "EY survey, December 2026",
+     "big": "99%",
+     "title": "of companies using agents ==hit an issue or near miss==",
+     "body": "1,754 senior leaders, last 12 months."
+    },
+    {
+     "kind": "stat",
+     "eyebrow": "Same survey",
+     "big": "6%",
+     "title": "can ==watch, stop and undo== their agents",
+     "body": "Yet 41% let agents approve big decisions."
+    },
+    {
+     "kind": "statement",
+     "eyebrow": "Rule 1",
+     "title": "AI drafts. ==A person approves.==",
+     "sub": "Refunds, limits, loan decisions: always a human."
+    },
+    {
+     "kind": "statement",
+     "eyebrow": "Rule 2",
+     "title": "One switch ==stops every agent.==",
+     "sub": "Every action logged. Every action reversible."
+    },
+    {
+     "kind": "cta",
+     "eyebrow": "AI automations",
+     "title": "Comment ==AGENT==",
+     "body": "Free 20-minute call on your AI agent's controls.",
+     "button": "Comment AGENT"
+    }
+   ]
+  },
+  {
+   "id": "li-mon-driver",
+   "platform": "linkedin",
+   "format": "image",
+   "slides": [
+    {
+     "kind": "headline",
+     "eyebrow": "Delivery & logistics",
+     "title": "New Year's Eve: ==75 lakh orders,== two apps, one night",
+     "sub": "31 Dec 2025, company-reported. Your driver app gets the same test.",
+     "chips": [
+      "Offline mode",
+      "Proof of delivery",
+      "?Clear pay"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "li-tue-rcm",
+   "platform": "linkedin",
+   "format": "carousel",
+   "slides": [
+    {
+     "kind": "stat",
+     "eyebrow": "GST, from 1 January 2027",
+     "big": "IRN",
+     "title": "for every ==RCM self-invoice==",
+     "body": "Notification 04/2026-CT. Firms already on e-invoicing."
+    },
+    {
+     "kind": "list",
+     "eyebrow": "Where it breaks",
+     "title": "Bills that ==arrive on paper==",
+     "items": [
+      {
+       "text": "Transport and labour from unregistered suppliers"
+      },
+      {
+       "text": "Photos on WhatsApp, typed in later"
+      },
+      {
+       "text": "No IRN: input tax credit at risk"
+      }
+     ],
+     "highlight": 2
+    },
+    {
+     "kind": "list",
+     "eyebrow": "The fix",
+     "title": "Read. Flag. ==Approve.==",
+     "items": [
+      {
+       "text": "Document AI reads every bill"
+      },
+      {
+       "text": "It flags the ones under reverse charge"
+      },
+      {
+       "text": "Your accountant approves, the system gets the IRN"
+      }
+     ],
+     "highlight": 2
+    }
+   ]
+  },
+  {
+   "id": "li-wed-agent",
+   "platform": "linkedin",
+   "format": "image",
+   "slides": [
+    {
+     "kind": "stat",
+     "eyebrow": "Fintech & lending",
+     "big": "41%",
+     "title": "let AI agents ==approve big decisions==",
+     "body": "Only 6% can watch, stop and undo them. EY survey, Dec 2026."
+    }
+   ]
+  },
+  {
+   "id": "li-thu-clinic",
+   "platform": "linkedin",
+   "format": "image",
+   "slides": [
+    {
+     "kind": "headline",
+     "eyebrow": "Clinics & doctors",
+     "title": "A clinic website is a net. ==Patients are in the water.==",
+     "sub": "Ads, Google, social media: at least one has to run.",
+     "chips": [
+      "Timings",
+      "Doctor",
+      "?Book button"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "li-fri-store",
+   "platform": "linkedin",
+   "format": "image",
+   "slides": [
+    {
+     "kind": "stat",
+     "eyebrow": "Online stores",
+     "big": "60%",
+     "title": "were ==never recommended== by AI",
+     "body": "9,720 stores, 58,320 AI shopping queries. Recomaze, 2026."
+    }
+   ]
+  },
+  {
+   "id": "li-sat-proof",
+   "platform": "linkedin",
+   "format": "image",
+   "slides": [
+    {
+     "kind": "list",
+     "eyebrow": "Behind 500+ app projects",
+     "title": "Our ==everyday== stack",
+     "items": [
+      {
+       "text": "React, Next.js, Node.js"
+      },
+      {
+       "text": "Python: Django, FastAPI"
+      },
+      {
+       "text": "Flutter, React Native, AWS"
+      }
+     ],
+     "highlight": 0
+    }
+   ]
+  },
+  {
+   "id": "lp-mon-reply",
+   "platform": "linkedin",
+   "format": "image",
+   "slides": [
+    {
+     "kind": "statement",
+     "eyebrow": "Holiday inbox",
+     "title": "One business day. ==Every enquiry.==",
+     "sub": "Even in the week between Christmas and New Year."
+    }
+   ]
+  },
+  {
+   "id": "lp-sat-trial",
+   "platform": "linkedin",
+   "format": "image",
+   "slides": [
+    {
+     "kind": "statement",
+     "eyebrow": "Hiring in January",
+     "title": "Try the developer ==for 7 days.==",
+     "sub": "Then decide. Not after five rounds."
+    }
+   ]
+  },
+  {
+   "id": "ig-mon-rcm",
+   "platform": "instagram",
+   "format": "image",
+   "slides": [
+    {
+     "kind": "statement",
+     "eyebrow": "Factories & traders",
+     "title": "1 January: RCM self-invoices ==need an IRN.==",
+     "sub": "If your firm already does e-invoicing."
+    }
+   ]
+  },
+  {
+   "id": "ig-sat-store",
+   "platform": "instagram",
+   "format": "image",
+   "slides": [
+    {
+     "kind": "statement",
+     "eyebrow": "Online store owners",
+     "title": "Can AI read ==your product page?==",
+     "sub": "Comment PRODUCT. Free 20-minute call."
+    }
+   ]
+  },
+  {
+   "id": "ig-sun-clinic",
+   "platform": "instagram",
+   "format": "image",
+   "slides": [
+    {
+     "kind": "statement",
+     "eyebrow": "Clinics & doctors",
+     "title": "Timings. Doctor. ==Book button.==",
+     "sub": "Comment CLINIC. Free cost and timeline estimate."
+    }
+   ]
+  },
+  {
+   "id": "fb-thu-rcm",
+   "platform": "facebook",
+   "format": "image",
+   "slides": [
+    {
+     "kind": "headline",
+     "eyebrow": "Manufacturers & traders",
+     "title": "From 1 January, RCM bills ==need an IRN==",
+     "sub": "Bills from unregistered suppliers, if your firm already does e-invoicing.",
+     "chips": [
+      "Transport",
+      "Labour",
+      "?Self-invoice"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fb-sat-agent",
+   "platform": "facebook",
+   "format": "image",
+   "slides": [
+    {
+     "kind": "statement",
+     "eyebrow": "Loan & payment businesses",
+     "title": "Your AI agent needs ==an off switch.==",
+     "sub": "And a person who approves refunds and limits."
+    }
+   ]
+  },
+  {
+   "id": "fb-sun-store",
+   "platform": "facebook",
+   "format": "image",
+   "slides": [
+    {
+     "kind": "statement",
+     "eyebrow": "Online sellers",
+     "title": "Write product pages ==AI can read.==",
+     "sub": "Comment PRODUCT. Free 20-minute call."
+    }
+   ]
+  },
+  {
+   "id": "th-tue-driver",
+   "platform": "instagram",
+   "format": "image",
+   "slides": [
+    {
+     "kind": "statement",
+     "eyebrow": "New Year's Eve",
+     "title": "What breaks first ==on your busiest night?==",
+     "sub": "Signal, proof of delivery, or payouts?"
+    }
+   ]
+  },
+  {
+   "id": "th-thu-store",
+   "platform": "instagram",
+   "format": "image",
+   "slides": [
+    {
+     "kind": "stat",
+     "eyebrow": "Online stores",
+     "big": "60%",
+     "title": "never ==recommended by AI==",
+     "body": "9,720 stores tested. Recomaze, 2026."
+    }
+   ]
+  }
+ ]
+}

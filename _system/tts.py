@@ -23,7 +23,8 @@ VOICES = {"hi": ("hm_omega", "hi", 0.95), "en": ("am_michael", "en-us", 1.0)}
 TR = [("Softnear", "सॉफ़्टनियर"), ("Shopify", "शॉपिफ़ाई"), ("WhatsApp", "व्हाट्सऐप"), ("Instagram", "इंस्टाग्राम"),
       ("Google", "गूगल"), ("website", "वेबसाइट"), ("WEBSITE", "वेबसाइट"), ("CLEANUP", "क्लीनअप"), ("NURSERY", "नर्सरी"),
       ("SWITCH", "स्विच"), ("RBI", "आर बी आई"), ("PDF", "पी डी एफ"), ("UPI", "यू पी आई"), ("CMS", "सी एम एस"),
-      ("script tags", "स्क्रिप्ट टैग्स"), ("theme app extensions", "थीम ऐप एक्सटेंशन्स"), ("web pixels", "वेब पिक्सल्स"), ("AI", "ए आई")]
+      ("script tags", "स्क्रिप्ट टैग्स"), ("theme app extensions", "थीम ऐप एक्सटेंशन्स"), ("web pixels", "वेब पिक्सल्स"), ("AI", "ए आई"),
+      ("PRODUCT", "प्रोडक्ट"), ("CLINIC", "क्लिनिक"), ("DRIVER", "ड्राइवर"), ("AGENT", "एजेंट"), ("OTP", "ओ टी पी"), ("EY", "ई वाई")]
 
 
 def model():
