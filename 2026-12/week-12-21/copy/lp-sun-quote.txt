@@ -1,8 +1,8 @@
 The cheapest software quote is usually missing a line, not a margin.
 
-When a founder sends me three quotes and asks why ours isn't the lowest, the easy answers are both wrong. "We're better" isn't an answer. "They're cutting corners" might not be true.
+When a founder compares three quotes and asks why one isn't the lowest, the easy answers are both wrong. "We're better" isn't an answer. "They're cutting corners" might not be true.
 
-So I read the cheapest quote line by line. Most of the time, the gap is something that isn't written down:
+Read the cheapest quote line by line. Most of the time, the gap is something that isn't written down:
 
 → testing on real phones, not just a browser
 → the admin panel someone in the office will use every day

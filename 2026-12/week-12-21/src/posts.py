@@ -135,7 +135,7 @@ That's from a study of 9,720 stores by Recomaze, a product-discovery company. Th
 
 Shopify said orders from AI channels grew 6.6 times over this year's Black Friday weekend.
 
-Try this on your own store today. Ask an AI assistant for the thing you sell, the way a customer would: "warm boots for city winters under 5,000". See whether you come up, and what it says about you.
+Try this on your own store today. Ask an AI assistant for the thing you sell, the way a customer would: "warm boots for city winters under ₹5,000". See whether you come up, and what it says about you.
 
 If you don't, the fix is usually on the product page, not in an ad:
 
@@ -174,7 +174,7 @@ Founders and CTOs: what's the one tool in your stack you'd never give up?""",
 
 add(id="li-sun-video", platform="linkedin", day="Sun", pair="S8xI3", pillar="Offer", hook="#3 Nobody Tells You (video)",
     kw="AGENT", lang="english", angle="video: your AI agent needs an off switch", check="EY survey 99%/41%/6%",
-    media=["reel-agent/reel-en.mp4", "reel-agent/slide-01.png"], post_type="reel", research="T2, R2, R7", role="variation (native video, English VO)",
+    media=["reel-agent/reel-en.mp4", "reel-agent/slide-01.png"], post_type="reel", reel="reel-agent", research="T2, R2, R7", role="variation (native video, English VO)",
     content="""Your AI agent needs an off switch. And a person who approves.
 
 In EY's new survey, 99% of companies using AI agents had an issue or a near miss this year. Only 6% can watch, stop and undo what their agents do.
@@ -210,7 +210,7 @@ Founders: what's the longest you've waited for a vendor to reply, and did you st
 add(id="lp-tue-aicost", platform="linkedin_personal", day="Tue", pair=None, pillar="Founder opinion", hook="F17 Controlled A/B Anecdote (thought experiment)",
     kw=None, lang="english", angle="budget AI per workflow, not per call", check=None,
     media=[], research="Section 5 (AI cost per workflow)", role="founder",
-    content="""Budget AI per workflow, not per API call. It's the most useful number I've changed my mind about this year.
+    content="""Budget AI per workflow, not per API call. It's the AI budgeting rule I'd give any founder planning 2027.
 
 Picture two teams building the same AI feature: draft a reply to a customer email.
 
@@ -254,7 +254,7 @@ Agency owners: when you bring in outside developers, what's the first thing you 
     hashtags=["#agencies", "#whitelabel"])
 
 add(id="lp-thu-why2018", platform="linkedin_personal", day="Thu", pair=None, pillar="Founder story", hook="F3 Year-over-Year Pivot",
-    kw=None, lang="english", angle="why I started Softnear in 2018 (NEEDS STORY)", check=None, needs_story=True,
+    kw=None, lang="english", angle="why I started Softnear in 2018", check=None, needs_story=True,
     media=[], research="Section 5 (Stories wanted: why you started Softnear)", role="founder",
     content="""I started Softnear in 2018. Eight Christmas Eves later, here's the reason I still give when people ask why.
 
@@ -276,7 +276,7 @@ add(id="lp-fri-v1", platform="linkedin_personal", day="Fri", pair="S1xI5", pilla
     media=[], research="Section 5 (January roadmaps, position 2)", role="founder (service mention 1 of 2)",
     content="""Cut your January roadmap in half. Then cut version one in half again.
 
-Every year, the week after Christmas, founders write the plan for Q1. Every year it has too much in it. I've helped write a lot of those plans, and the pattern is the same.
+Every year, the week after Christmas, founders write the plan for Q1. Every year it has too much in it, and the pattern is usually the same.
 
 The list starts with the one thing customers asked for. Then it grows: a dashboard for the team, a referral system, an admin panel with roles, notifications, a second language. Each one makes sense. Together they push launch from February to May.
 
@@ -302,7 +302,7 @@ add(id="lp-sat-trial", platform="linkedin_personal", day="Sat", pair="S13xI5", p
     media=["lp-sat-trial/slide-01.png"], research="Section 5 (January hiring, position 4)", role="founder (service mention 2 of 2)",
     content="""You don't need five interview rounds to hire a good developer in January. You need seven days of real work.
 
-I say this as someone who has run a lot of interviews. They tell you how someone talks about code. They don't tell you how they work on yours.
+Interviews tell you how someone talks about code. They don't tell you how they work on yours.
 
 What a trial week shows you that interviews don't:
 
@@ -327,9 +327,9 @@ add(id="lp-sun-quote", platform="linkedin_personal", day="Sun", pair=None, pilla
     media=[], research="Section 5 (cheapest quote, position 7)", role="founder",
     content="""The cheapest software quote is usually missing a line, not a margin.
 
-When a founder sends me three quotes and asks why ours isn't the lowest, the easy answers are both wrong. "We're better" isn't an answer. "They're cutting corners" might not be true.
+When a founder compares three quotes and asks why one isn't the lowest, the easy answers are both wrong. "We're better" isn't an answer. "They're cutting corners" might not be true.
 
-So I read the cheapest quote line by line. Most of the time, the gap is something that isn't written down:
+Read the cheapest quote line by line. Most of the time, the gap is something that isn't written down:
 
 → testing on real phones, not just a browser
 → the admin panel someone in the office will use every day
@@ -606,13 +606,12 @@ def build():
         brief = [f"Research: {p['research']} (see 2026-12/week-12-21/research.md). Formula/hook: {p['hook']}. Plan role: {p['role']}."]
         if p.get("reel"):
             r = p["reel"]
-            brief.append(f"Reel {r}: {'reel-hi.mp4 (Hindi VO + music)' if p['lang']=='hindi' or plat in ('instagram','facebook') else 'reel-en.mp4 (English VO + music)'}; on-screen text English. Script, both voiceovers and beat sheet: 2026-12/week-12-21/{r}/script.md (frame by frame, recordable face-to-camera).")
+            brief.append(f"Reel {r}: {'reel-hi.mp4 (Hindi VO + music)' if plat in ('instagram','facebook') else 'reel-en.mp4 (English VO + music)'}; on-screen text English. Script, both voiceovers and beat sheet: 2026-12/week-12-21/{r}/script.md (frame by frame, recordable face-to-camera).")
             brief.append("VO lines (EN): " + " / ".join((W / r / "vo-en.txt").read_text().strip().splitlines()))
             brief.append("VO lines (HI): " + " / ".join((W / r / "vo-hi.txt").read_text().strip().splitlines()))
         else:
             spec = json.loads((W / "week.json").read_text())
-            for m in p["media"]:
-                pid = m.split("/")[0]
+            for pid in dict.fromkeys(m.split("/")[0] for m in p["media"]):
                 for q in spec["posts"]:
                     if q["id"] == pid:
                         for i, s in enumerate(q["slides"], 1):

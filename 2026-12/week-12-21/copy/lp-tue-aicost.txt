@@ -1,4 +1,4 @@
-Budget AI per workflow, not per API call. It's the most useful number I've changed my mind about this year.
+Budget AI per workflow, not per API call. It's the AI budgeting rule I'd give any founder planning 2027.
 
 Picture two teams building the same AI feature: draft a reply to a customer email.
 

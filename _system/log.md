@@ -165,3 +165,27 @@ Tracking problems (insights 2026-12-11): LinkedIn 401 (23 posts, token needs rw_
 ## Owner feedback 2026-12-14: voiceover on every reel
 
 Owner: reels without a voiceover get little interaction; his own self-recorded reel (our script) did much better. Done the same day: the 4 W51 reels were voiced locally (Kokoro TTS, Hindi + English, music ducked under), pushed as reel-hi.mp4 / reel-en.mp4, and the 8 PostDesk reel posts (#136, #138-141, #143-145) were switched to them. New `_system/tts.py`; PLAYBOOK and brand.md now make the voice step mandatory in every run. Earlier music-only reels still pending in PostDesk: #77 (FB, W49), plus W50 reels already published.
+
+## Week of 2026-12-21 (W52) · five accounts, 34 posts · PostDesk 165-198 (FB Mon held by #164)
+
+Research first (`2026-12/week-12-21/research.md`); insights 18 Dec: do more S5 (1.55x), IG I8 (1.59x) and reels (1.38x); do less Mon 19:30, I6, carousels, IG "Buyer pain + fix" pillar (0.53x) and English on IG. Pairs: S6xI8 AI assistants pick stores with readable product pages (PRODUCT) · S5xI7 clinic website = the net, New Year check-ups (CLINIC) · S8xI3 AI agents need an off switch and an approver, EY survey (AGENT) · S2xI4 driver app on New Year's Eve (DRIVER) · S12xI9 RCM self-invoices need an IRN from 1 Jan 2027 (RCM). Week check: only #164 (team's Duet reel, published 14 Dec, dated Mon 21 Dec) carried the campaign; folder absent, so the week was planned around it. IG reels framed as opinions; all IG captions Hindi; no carousels on IG. Experiment: stat-first frame 1 on the PRODUCT reel (#23). All 4 reels voiced (Kokoro, Hindi + English) with music; hooks 70-84 STRONG. No rejected posts.
+
+- LI Mon · S2xI4 · Buyer pain + fix · F19 · 75 lakh NYE orders, what breaks first · DRIVER · #165
+- LI Tue · S12xI9 · Buyer pain + fix · F3 · 3-image doc: read, flag, approve RCM bills · RCM · #166
+- LI Wed · S8xI3 · Buyer pain + fix · F9 · 41% let agents approve, 6% can stop them · AGENT · #167
+- LI Thu · S5xI7 · Opinion · F8 · clinic website is a net, free 4-point checklist · CLINIC · #168
+- LI Fri · S6xI8 · Offer · F5 · 60% of stores never recommended by AI, test yours · PRODUCT · #169
+- LI Sat · none · Proof and people · F16 · everyday stack behind 500+ apps · – · #170
+- LI Sun · S8xI3 · Offer · reel #3 (EN VO) · AI agent off switch video · AGENT · #171
+- IG Mon · S12xI9 · Offer · #19 static · RCM IRN from 1 Jan · RCM · #179
+- IG Tue · S5xI7 · Opinion · #22 Contrarian Flip reel · website won't fill January's slots (net and water) · CLINIC · #180
+- IG Wed · S6xI8 · Opinion · #23 The Statistic reel (EXPERIMENT stat-first) · 60% never recommended · PRODUCT · #181
+- IG Thu · S2xI4 · Opinion · #14 The Callout reel · frozen driver app on 31 Dec · DRIVER · #182
+- IG Fri · S8xI3 · Opinion · #3 Nobody Tells You reel · agent off switch · AGENT · #183
+- IG Sat · S6xI8 · Offer · single · can AI read your product page · PRODUCT · #184
+- IG Sun · S5xI7 · Offer · single · timings, doctor, book button · CLINIC · #185
+- FB Tue · S6xI8 · reel (Hindi VO) · PRODUCT · #186 · FB Wed · S5xI7 · reel (Hindi VO) · CLINIC · #187 · FB Thu · S12xI9 · image · RCM · #188 · FB Fri · S2xI4 · reel (Hindi VO) · DRIVER · #189 · FB Sat · S8xI3 · image · AGENT · #190 · FB Sun · S6xI8 · Offer · image, Hindi · PRODUCT · #191
+- Threads Mon-Sun · S8xI3 what would you never let an agent approve (#192) · S2xI4 what breaks first, image (#193) · S12xI9 who catches the first RCM bill, DM RCM (#194) · S6xI8 did your store show up, image (#195) · S5xI7 where did your last 10 patients come from, DM CLINIC (#196) · none: task done by hand 50 times (#197) · S2xI4 how drivers prove a drop (#198)
+- LI personal Mon-Sun · F13 one business day, every enquiry (#172) · F17 budget AI per workflow (#173) · F20 who wrote the code (agencies) (#174) · F3 NEEDS STORY why I started Softnear in 2018 (#175) · F2 cut the January roadmap, P.S. estimate (#176) · F12 7-day trial vs five rounds, P.S. trial (#177) · F18 cheapest quote is missing a line (#178)
+
+Tracking problems (insights 2026-12-18): LinkedIn 401 (28 posts, token needs rw_organization_admin + r_organization_social); Facebook (#10) read_insights + pages_read_engagement (18) and (#100) insights field (8); Instagram (#100) insights field (1); LinkedIn personal posted manually can't be tracked (3). Failed/missed and not rescheduled: #71, #77, #149. 0 leads recorded.

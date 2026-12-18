@@ -1,6 +1,6 @@
 Cut your January roadmap in half. Then cut version one in half again.
 
-Every year, the week after Christmas, founders write the plan for Q1. Every year it has too much in it. I've helped write a lot of those plans, and the pattern is the same.
+Every year, the week after Christmas, founders write the plan for Q1. Every year it has too much in it, and the pattern is usually the same.
 
 The list starts with the one thing customers asked for. Then it grows: a dashboard for the team, a referral system, an admin panel with roles, notifications, a second language. Each one makes sense. Together they push launch from February to May.
 

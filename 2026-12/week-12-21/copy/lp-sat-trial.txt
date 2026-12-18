@@ -1,6 +1,6 @@
 You don't need five interview rounds to hire a good developer in January. You need seven days of real work.
 
-I say this as someone who has run a lot of interviews. They tell you how someone talks about code. They don't tell you how they work on yours.
+Interviews tell you how someone talks about code. They don't tell you how they work on yours.
 
 What a trial week shows you that interviews don't:
 

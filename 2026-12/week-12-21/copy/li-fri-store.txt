@@ -4,7 +4,7 @@ That's from a study of 9,720 stores by Recomaze, a product-discovery company. Th
 
 Shopify said orders from AI channels grew 6.6 times over this year's Black Friday weekend.
 
-Try this on your own store today. Ask an AI assistant for the thing you sell, the way a customer would: "warm boots for city winters under 5,000". See whether you come up, and what it says about you.
+Try this on your own store today. Ask an AI assistant for the thing you sell, the way a customer would: "warm boots for city winters under ₹5,000". See whether you come up, and what it says about you.
 
 If you don't, the fix is usually on the product page, not in an ad:
 
