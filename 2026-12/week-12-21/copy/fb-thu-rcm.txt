@@ -1,0 +1,7 @@
+Run a factory or trading business that's already on e-invoicing? From 1 January 2027, your RCM self-invoices need an IRN too.
+
+These are the bills from unregistered suppliers. The transporter. The labour contractor. The repair shop down your road. They usually arrive on paper or as a WhatsApp photo, and someone in your office types them into Tally at month-end. Miss the IRN on one and you could lose the input tax credit on it.
+
+We set up a simple flow: AI reads each bill, flags the RCM ones, and your accountant approves before the IRN is generated.
+
+Who handles these bills for you today? Comment RCM and we'll call you for a free 20-minute chat.

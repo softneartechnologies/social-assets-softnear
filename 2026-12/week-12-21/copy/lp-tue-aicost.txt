@@ -1,0 +1,21 @@
+Budget AI per workflow, not per API call. It's the most useful number I've changed my mind about this year.
+
+Picture two teams building the same AI feature: draft a reply to a customer email.
+
+Team A prices it per call. One request, a few paise, done. The budget looks tiny.
+
+Team B prices the whole job. Read the email. Look up the order. Check the policy. Draft. Re-check against the policy. Hand it to a person. Log it. That's six or seven calls, sometimes a retry or two.
+
+Same feature. Team B's estimate is several times higher, and it's the one that's right.
+
+Agents now chain calls on their own, in loops, and loops are where the bill lives.
+
+What we do on client projects:
+
+→ price one complete task end to end, with retries, before writing the feature
+→ set a ceiling per task, not per month
+→ show the cost per task on the same dashboard as the success rate
+
+Then the conversation with the CFO is simple: this is what one handled email costs, and this is what a person's time on it costs.
+
+Engineering leads: do you know what one finished task costs in your AI feature, or only the monthly bill?

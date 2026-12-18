@@ -1,0 +1,13 @@
+I started Softnear in 2018. Eight Christmas Eves later, here's the reason I still give when people ask why.
+
+{{story: Why did you start Softnear in 2018? What were you doing before, and what made you decide to start your own company? 3-5 sentences in your own words.}}
+
+{{story: Who was the first client, without naming them? What did they need, and what did you learn from that first project?}}
+
+What hasn't changed since then is the kind of problem we like. A founder with an idea that's bigger than the budget. An agency with more work than developers. A business with a process that repeats a hundred times a day and nobody's had time to fix.
+
+What has changed: we now build for clients in India, the USA, the UK and Europe, and the first conversation is less about code and more about what to leave out of version one.
+
+If I could tell the 2018 version of me one thing, it would be this: {{story: one sentence of advice to yourself in 2018}}
+
+Founders: what's the reason you started, the one you'd still give today?

@@ -1,0 +1,20 @@
+You don't need five interview rounds to hire a good developer in January. You need seven days of real work.
+
+I say this as someone who has run a lot of interviews. They tell you how someone talks about code. They don't tell you how they work on yours.
+
+What a trial week shows you that interviews don't:
+
+→ the questions they ask on day one, before they write anything
+→ whether they read the existing code or start rewriting it
+→ how they report when they're stuck
+→ what their first pull request looks like, and how they handle review
+
+By Friday you know, because you've seen how they work with your team and your codebase.
+
+Long hiring loops also cost you the best people. Good developers get offers in the time it takes to schedule round four.
+
+So if January means hiring for you, shorten the loop. One conversation to check the basics, then a paid week on a real, small task. Decide on day seven.
+
+Founders and engineering leads: how many rounds does your hiring process have right now?
+
+P.S. This is how we place developers too: a 7-day risk-free trial, team onboarded within 72 hours. Message me if you're hiring in January.

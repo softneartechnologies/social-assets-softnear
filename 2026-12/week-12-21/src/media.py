@@ -13,8 +13,8 @@ def lst(eyebrow, title, items, h): return {"kind": "list", "eyebrow": eyebrow, "
 REELS = {
  "reel-store": ("drive", [
   (stat("Online store owners", "60%", "of stores were ==never recommended== by AI", "9,720 stores, 58,320 AI shopping queries (Recomaze study)."),
-   "Sixty percent of online stores were never recommended by AI. Not once.",
-   "साठ परसेंट ऑनलाइन स्टोर्स को AI ने एक बार भी रिकमेंड नहीं किया।"),
+   "Sixty percent of stores were never recommended by AI. If you sell online, check yours tonight.",
+   "साठ परसेंट स्टोर्स को AI ने कभी रिकमेंड नहीं किया। ऑनलाइन बेचते हो, तो आज रात अपना स्टोर चेक करो।"),
   (st("Christmas week", "Shoppers now ==ask AI== what to buy.", "Orders from AI channels grew 6.6x over BFCM (Shopify)."),
    "This Christmas, more shoppers ask AI what to buy. And the AI picks the store.",
    "इस क्रिसमस, कस्टमर AI से पूछ रहे हैं कि क्या खरीदें। और स्टोर AI चुनता है।"),
@@ -32,9 +32,9 @@ REELS = {
    "कमेंट करो PRODUCT। Softnear में हम ऐसे स्टोर पेज बनाते हैं जो कस्टमर भी समझें, और AI भी।"),
  ]),
  "reel-clinic": ("warm", [
-  (st("Clinics & doctors", "We build clinic websites. ==A website won't bring patients.==", "Yes, we're the ones saying it."),
-   "We build clinic websites. And we're telling you: a website alone won't bring you patients.",
-   "हम क्लिनिक की वेबसाइट बनाते हैं। और हम ही कह रहे हैं: अकेली वेबसाइट से पेशेंट नहीं आते।"),
+  (st("Clinic owners", "Your website alone ==won't fill January's slots.==", "Yes, we build clinic websites. And we're saying it."),
+   "Clinic owners: your website alone won't fill January's appointment slots. And we're the ones who build clinic websites.",
+   "क्लिनिक ओनर्स, अकेली वेबसाइट से जनवरी के अपॉइंटमेंट नहीं भरेंगे। और ये हम कह रहे हैं, जो क्लिनिक की वेबसाइट बनाते हैं।"),
   (st("The net", "Your website is ==a net.==", "It catches nothing until it's in the water."),
    "Your website is a net. A net catches nothing until it's in the water.",
    "वेबसाइट मछली पकड़ने का जाल है। जाल कितना भी अच्छा हो, उसे पानी में डालना पड़ता है।"),
@@ -52,9 +52,9 @@ REELS = {
    "जाल और पानी, दोनों चाहिए। कमेंट करो CLINIC, बात करते हैं।"),
  ]),
  "reel-driver": ("drive", [
-  (st("Delivery businesses", "New Year's Eve ==tests your driver app.==", "The busiest delivery night of the year."),
-   "Delivery business owners: New Year's Eve is the night your driver app gets tested.",
-   "डिलीवरी बिज़नेस वालों, न्यू ईयर ईव वो रात है जब आपके ड्राइवर ऐप का असली टेस्ट होता है।"),
+  (st("Delivery businesses, 31 December", "A frozen driver app ==costs you every order.==", "New Year's Eve: the busiest delivery night of the year."),
+   "Delivery owners: on 31 December, a frozen driver app costs you every order.",
+   "डिलीवरी बिज़नेस वालों, इकतीस दिसंबर की रात अगर ड्राइवर ऐप अटका, तो हर ऑर्डर लेट।"),
   (stat("31 December 2025", "75 lakh", "orders in one night ==on two apps==", "Company-reported all-time high, 2 January 2026."),
    "Last New Year's Eve, two of India's biggest delivery apps delivered seventy-five lakh orders in one night.",
    "पिछली न्यू ईयर ईव पर, भारत के दो बड़े डिलीवरी ऐप्स ने एक रात में पचहत्तर लाख ऑर्डर डिलीवर किए।"),

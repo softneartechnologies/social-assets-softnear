@@ -1,0 +1,841 @@
+[
+ {
+  "campaign": "Week of 2026-12-21",
+  "platform": "linkedin",
+  "scheduled_at": "2026-12-21 13:30",
+  "title": "W52 – S2xI4 – Buyer pain + fix – New Year's Eve: 75 lakh orders, the night your driver app gets tested – keyword DRIVER – English – CHECK: 75 lakh NYE 2025 orders (company-reported)",
+  "service": "S2",
+  "industry": "I4",
+  "pillar": "Buyer pain + fix",
+  "hook": "F19 Anecdote-Meets-Evidence Bridge",
+  "lead_keyword": "DRIVER",
+  "language": "english",
+  "content": "75 lakh orders in one night. That was last New Year's Eve, on just two of India's biggest delivery apps.\n\nDelivery-worker unions had called strikes for Christmas Day and New Year's Eve too. The orders still went out.\n\nIf you run a delivery, courier, pharmacy or grocery business, your 31 December will be smaller. But your driver app gets the same test.\n\nWhat usually breaks first, in the apps we're asked to fix:\n\n→ No signal in a basement or a lift lobby, so the order can't be closed and the driver calls the office\n→ Proof of delivery needs four screens, so drivers skip it and disputes start on 1 January\n→ Earnings show up a day late, so drivers can't tell whether another trip is worth it\n\nEach of these has a plain fix. The app works offline and syncs later. Proof is one tap: photo, OTP or signature. Today's earnings sit on the home screen.\n\nNone of this is new technology. It's a list to test before the busiest night.\n\nOps heads in delivery and logistics: which of these three would break first in your app?\n\nP.S. DM us DRIVER for a free cost and timeline estimate on your driver app. Link in the first comment.",
+  "hashtags": [
+   "#logistics",
+   "#appdevelopment"
+  ],
+  "first_comment": "More on how we work: https://softnear.com/services/mobile-app-development?utm_source=linkedin&utm_medium=social&utm_campaign=2026-12-21-S2-I4",
+  "link_url": "",
+  "media_urls": [
+   "https://raw.githubusercontent.com/softneartechnologies/social-assets-softnear/main/2026-12/week-12-21/li-mon-driver/slide-01.png"
+  ],
+  "post_type": "post",
+  "media_brief": "Research: T3, R1, R7 (see 2026-12/week-12-21/research.md). Formula/hook: F19 Anecdote-Meets-Evidence Bridge. Plan role: proven.\nSlide 1: Delivery & logistics / New Year's Eve: 75 lakh orders, two apps, one night / 31 Dec 2025, company-reported. Your driver app gets the same test. / chips: Offline mode, Proof of delivery, Clear pay\nAlt text: New Year's Eve: 75 lakh orders, two apps, one night (Softnear brand card, blue and yellow on white).\nSource (CHECK): Restaurant Times, 2 Jan 2026: on 31 Dec 2025 Zomato and Blinkit (Eternal) delivered an all-time high of 75 lakh orders, per Deepinder Goyal; unions had called strikes on Christmas Day and NYE. https://www.restauranttimes.com/news/politics/delivery-platforms-india-record-orders/ (copy says 'two of India's biggest delivery apps', no names).",
+  "_id": "li-mon-driver"
+ },
+ {
+  "campaign": "Week of 2026-12-21",
+  "platform": "linkedin",
+  "scheduled_at": "2026-12-22 13:30",
+  "title": "W52 – S12xI9 – Buyer pain + fix – RCM self-invoices need an IRN from 1 Jan: read, flag, approve – keyword RCM – English – CHECK: Notification 04/2026-CT, IRN for RCM self-invoices from 1 Jan 2027",
+  "service": "S12",
+  "industry": "I9",
+  "pillar": "Buyer pain + fix",
+  "hook": "F3 Year-over-Year Pivot",
+  "lead_keyword": "RCM",
+  "language": "english",
+  "content": "In 2026, an RCM self-invoice was a file your accountant made at month-end. From 1 January 2027, it needs an IRN.\n\nNotification 04/2026-Central Tax brings two kinds of self-invoice into e-invoicing: reverse-charge purchases from unregistered suppliers, and import of services. It applies if your firm is already on e-invoicing (aggregate turnover above ₹5 crore). Without the IRN, the document may not count as an invoice, and the input tax credit is at risk.\n\nIn a factory, these bills rarely arrive cleanly. A transporter's slip. A labour contractor's handwritten bill. A photo on WhatsApp that someone types in on the 28th.\n\nThose bills, more than the portal, are what will hurt in January.\n\nWhat we'd set up in the next ten working days:\n\n→ Document AI reads every incoming bill, paper or photo\n→ It flags the ones that fall under reverse charge and drafts the self-invoice\n→ Your accountant approves, and only then does the system request the IRN\n\nThe AI does the reading, which repeats a hundred times a month. A person makes the tax call.\n\nFinance and plant heads: who in your team will catch the first RCM bill on 1 January?\n\nP.S. DM us RCM for a free 20-minute call. Link in the first comment.",
+  "hashtags": [
+   "#GST",
+   "#manufacturing"
+  ],
+  "first_comment": "More on how we work: https://softnear.com/services/ai-development?utm_source=linkedin&utm_medium=social&utm_campaign=2026-12-22-S12-I9",
+  "link_url": "",
+  "media_urls": [
+   "https://raw.githubusercontent.com/softneartechnologies/social-assets-softnear/main/2026-12/week-12-21/li-tue-rcm/slide-01.png",
+   "https://raw.githubusercontent.com/softneartechnologies/social-assets-softnear/main/2026-12/week-12-21/li-tue-rcm/slide-02.png",
+   "https://raw.githubusercontent.com/softneartechnologies/social-assets-softnear/main/2026-12/week-12-21/li-tue-rcm/slide-03.png"
+  ],
+  "post_type": "carousel",
+  "media_brief": "Research: T4, R1, R7 (see 2026-12/week-12-21/research.md). Formula/hook: F3 Year-over-Year Pivot. Plan role: variation (3-image document).\nSlide 1: GST, from 1 January 2027 / IRN / for every RCM self-invoice / Notification 04/2026-CT. Firms already on e-invoicing.\nAlt text: for every RCM self-invoice (Softnear brand card, blue and yellow on white).\nSlide 2: Where it breaks / Bills that arrive on paper / items: Transport and labour from unregistered suppliers; Photos on WhatsApp, typed in later; No IRN: input tax credit at risk\nAlt text: Bills that arrive on paper (Softnear brand card, blue and yellow on white).\nSlide 3: The fix / Read. Flag. Approve. / items: Document AI reads every bill; It flags the ones under reverse charge; Your accountant approves, the system gets the IRN\nAlt text: Read. Flag. Approve. (Softnear brand card, blue and yellow on white).\nSlide 1: GST, from 1 January 2027 / IRN / for every RCM self-invoice / Notification 04/2026-CT. Firms already on e-invoicing.\nAlt text: for every RCM self-invoice (Softnear brand card, blue and yellow on white).\nSlide 2: Where it breaks / Bills that arrive on paper / items: Transport and labour from unregistered suppliers; Photos on WhatsApp, typed in later; No IRN: input tax credit at risk\nAlt text: Bills that arrive on paper (Softnear brand card, blue and yellow on white).\nSlide 3: The fix / Read. Flag. Approve. / items: Document AI reads every bill; It flags the ones under reverse charge; Your accountant approves, the system gets the IRN\nAlt text: Read. Flag. Approve. (Softnear brand card, blue and yellow on white).\nSlide 1: GST, from 1 January 2027 / IRN / for every RCM self-invoice / Notification 04/2026-CT. Firms already on e-invoicing.\nAlt text: for every RCM self-invoice (Softnear brand card, blue and yellow on white).\nSlide 2: Where it breaks / Bills that arrive on paper / items: Transport and labour from unregistered suppliers; Photos on WhatsApp, typed in later; No IRN: input tax credit at risk\nAlt text: Bills that arrive on paper (Softnear brand card, blue and yellow on white).\nSlide 3: The fix / Read. Flag. Approve. / items: Document AI reads every bill; It flags the ones under reverse charge; Your accountant approves, the system gets the IRN\nAlt text: Read. Flag. Approve. (Softnear brand card, blue and yellow on white).\nSource (CHECK): Notification 04/2026-Central Tax, 26 Oct 2026 (amends 13/2020-CT): from 1 Jan 2027, self-invoices for reverse-charge supplies from unregistered persons and for import of services need an IRN; applies to taxpayers already on e-invoicing (AATO above Rs 5 crore); invoice without required IRN not treated as an invoice (Rule 48(5)), ITC at risk. https://itrngst.com/guides/gst/rcm-e-invoicing-notification-04-2026-january-2027-guide/ , https://www.skmassociates.com/post/gst-e-invoicing-reverse-charge-import-services-2027 . Verify against the CBIC gazette text.",
+  "_id": "li-tue-rcm"
+ },
+ {
+  "campaign": "Week of 2026-12-21",
+  "platform": "linkedin",
+  "scheduled_at": "2026-12-23 13:30",
+  "title": "W52 – S8xI3 – Buyer pain + fix – 41% let agents approve big decisions, 6% can stop them – keyword AGENT – English – CHECK: EY survey 99%/41%/6%, Fortune 11 Dec",
+  "service": "S8",
+  "industry": "I3",
+  "pillar": "Buyer pain + fix",
+  "hook": "F9 Curiosity-Gap Teaser",
+  "lead_keyword": "AGENT",
+  "language": "english",
+  "content": "41% of companies using AI agents let them make or approve material business decisions. Only 6% can watch, stop and undo what those agents do.\n\nThat's from an EY survey of 1,754 senior leaders, reported last week. 99% of the companies using agents had at least one issue or near miss in the past year. Most were caught early. The survey didn't measure how bad they were.\n\nThe 6% have one thing the others don't. EY calls it a chain of control: they can monitor every agent, spot one going off course, and reverse what it did.\n\nIn fintech and lending, the actions that need this are easy to name. A refund. A limit increase. A loan decision. A message to a borrower about money.\n\nHow we build agents for these teams:\n\n→ The agent drafts. A person approves anything that moves money or makes a promise.\n→ One switch stops every agent at once, and the switch is tested, not just documented.\n→ Every action is logged with enough detail to undo it.\n\nWith these in place, teams usually end up giving the agent more work, because they trust it.\n\nFintech and ops leaders: if your agent made a wrong call at 2 am tonight, who would know first?\n\nP.S. DM us AGENT for a free 20-minute call. Link in the first comment.",
+  "hashtags": [
+   "#fintech",
+   "#AIagents"
+  ],
+  "first_comment": "More on how we work: https://softnear.com/services/ai-development?utm_source=linkedin&utm_medium=social&utm_campaign=2026-12-23-S8-I3",
+  "link_url": "",
+  "media_urls": [
+   "https://raw.githubusercontent.com/softneartechnologies/social-assets-softnear/main/2026-12/week-12-21/li-wed-agent/slide-01.png"
+  ],
+  "post_type": "post",
+  "media_brief": "Research: T2, R1, R7 (see 2026-12/week-12-21/research.md). Formula/hook: F9 Curiosity-Gap Teaser. Plan role: proven.\nSlide 1: Fintech & lending / 41% / let AI agents approve big decisions / Only 6% can watch, stop and undo them. EY survey, Dec 2026.\nAlt text: let AI agents approve big decisions (Softnear brand card, blue and yellow on white).\nSource (CHECK): EY / Oxford Economics survey of 1,754 senior leaders (orgs with $250M+ revenue), reported by Fortune 11 Dec 2026: 99% of organisations using AI agents had at least one issue or near miss in 12 months needing intervention (includes errors caught early, severity not measured); 41% let agents make or approve material business decisions; 6% have an 'agentic chain of control' (monitor, detect runaway behaviour, recover). https://fortune.com/2026/12/11/ai-agents-ey-survey-near-misses-controls/",
+  "_id": "li-wed-agent"
+ },
+ {
+  "campaign": "Week of 2026-12-21",
+  "platform": "linkedin",
+  "scheduled_at": "2026-12-24 13:30",
+  "title": "W52 – S5xI7 – Opinion – a clinic website is a net, patients are in the water – keyword CLINIC – English",
+  "service": "S5",
+  "industry": "I7",
+  "pillar": "Opinion",
+  "hook": "F8 Paid-vs-Free Reversal",
+  "lead_keyword": "CLINIC",
+  "language": "english",
+  "content": "We build clinic websites. And we tell every clinic owner the same thing first: a website on its own won't bring you patients.\n\nA website is a net. A net catches nothing until it's in the water.\n\nThe water is in three places:\n→ ads, which cost money\n→ Google, which takes time\n→ social media, which takes effort\n\nA clinic that built a site and stopped there has a good-looking net, sitting dry.\n\nJanuary is when this shows. People book the health check-up they promised themselves. They search on a phone, compare three clinics, and call the one that answers their question fastest.\n\nThe checklist we'd normally walk a client through, free:\n\n1. Timings for this week on the home page, matching your Google profile\n2. Each doctor's name, speciality and the days they sit\n3. A Book or WhatsApp button that works on a phone without zooming\n4. One source of traffic you'll actually keep running: ads, Google or social\n\nIf any one of the four is missing, the other three work at half strength.\n\nClinic owners and practice managers: which of the four does your clinic have today?\n\nP.S. DM us CLINIC for a free 20-minute call on your clinic's website. Link in the first comment.",
+  "hashtags": [
+   "#healthcare",
+   "#webdesign"
+  ],
+  "first_comment": "More on how we work: https://softnear.com/services?utm_source=linkedin&utm_medium=social&utm_campaign=2026-12-24-S5-I7",
+  "link_url": "",
+  "media_urls": [
+   "https://raw.githubusercontent.com/softneartechnologies/social-assets-softnear/main/2026-12/week-12-21/li-thu-clinic/slide-01.png"
+  ],
+  "post_type": "post",
+  "media_brief": "Research: T5, R1, R3 (see 2026-12/week-12-21/research.md). Formula/hook: F8 Paid-vs-Free Reversal. Plan role: proven (S5 do more).\nSlide 1: Clinics & doctors / A clinic website is a net. Patients are in the water. / Ads, Google, social media: at least one has to run. / chips: Timings, Doctor, Book button\nAlt text: A clinic website is a net. Patients are in the water. (Softnear brand card, blue and yellow on white).",
+  "_id": "li-thu-clinic"
+ },
+ {
+  "campaign": "Week of 2026-12-21",
+  "platform": "linkedin",
+  "scheduled_at": "2026-12-25 13:30",
+  "title": "W52 – S6xI8 – Offer – 60% of stores never recommended by AI; product pages AI can read – keyword PRODUCT – English – CHECK: Recomaze 60% of 9,720 stores; Shopify AI orders 6.6x",
+  "service": "S6",
+  "industry": "I8",
+  "pillar": "Offer",
+  "hook": "F5 Self-Proving Meta",
+  "lead_keyword": "PRODUCT",
+  "language": "english",
+  "content": "60% of online stores were never recommended by an AI shopping assistant. Not once, across 58,320 test queries.\n\nThat's from a study of 9,720 stores by Recomaze, a product-discovery company. The stores that did get picked weren't the biggest. They were the ones whose product pages an AI could read and trust.\n\nShopify said orders from AI channels grew 6.6 times over this year's Black Friday weekend.\n\nTry this on your own store today. Ask an AI assistant for the thing you sell, the way a customer would: \"warm boots for city winters under 5,000\". See whether you come up, and what it says about you.\n\nIf you don't, the fix is usually on the product page, not in an ad:\n\n→ a title that says what it is and who it's for\n→ size, material, fit and stock filled in as attributes, not buried in a paragraph\n→ one honest line on where it doesn't fit\n→ a description on every photo\n\nWe build and rework e-commerce stores with this in mind. If you'd like a second pair of eyes on your top 10 product pages, we'll do a free 20-minute call on them.\n\nStore owners and e-commerce heads: did your store show up when you asked?\n\nDM us PRODUCT, or use the link in the first comment.",
+  "hashtags": [
+   "#ecommerce",
+   "#AIsearch"
+  ],
+  "first_comment": "More on how we work: https://softnear.com/services?utm_source=linkedin&utm_medium=social&utm_campaign=2026-12-25-S6-I8",
+  "link_url": "",
+  "media_urls": [
+   "https://raw.githubusercontent.com/softneartechnologies/social-assets-softnear/main/2026-12/week-12-21/li-fri-store/slide-01.png"
+  ],
+  "post_type": "post",
+  "media_brief": "Research: T1, R1, R5 (see 2026-12/week-12-21/research.md). Formula/hook: F5 Self-Proving Meta (test it yourself). Plan role: proven (I8).\nSlide 1: Online stores / 60% / were never recommended by AI / 9,720 stores, 58,320 AI shopping queries. Recomaze, 2026.\nAlt text: were never recommended by AI (Softnear brand card, blue and yellow on white).\nSource (CHECK): Shopify BFCM 2026 release, 1 Dec 2026 (approximate, unaudited): orders from AI channels 6.6x, AI-driven traffic 5.8x vs 2025, via https://weverve.com/shopify-bfcm-2026-results-ecommerce/ . Recomaze study reported by EMARKETER, 8 Jun 2026: 9,720 stores, 58,320 AI recommendation tests, 60% of stores won none of six queries; winners had readable, trusted product data. https://www.emarketer.com/content/gemini-ignores-most-stores-rewards-readable-product-data (vendor study).",
+  "_id": "li-fri-store"
+ },
+ {
+  "campaign": "Week of 2026-12-21",
+  "platform": "linkedin",
+  "scheduled_at": "2026-12-26 10:30",
+  "title": "W52 – none – Proof and people – the everyday stack behind 500+ app projects – keyword none – English",
+  "service": "",
+  "industry": "",
+  "pillar": "Proof and people",
+  "hook": "F16 Status-Strip Humility",
+  "lead_keyword": "",
+  "language": "english",
+  "content": "500+ mobile app projects in, people still ask us which stack is best.\n\nThe honest answer is boring. We use the same few tools almost every day:\n\n→ React, Next.js and Node.js for web products\n→ Python, with Django or FastAPI, for back ends and anything with data or AI\n→ Flutter and React Native for mobile, depending on what the app needs from the phone\n→ AWS, Docker and MongoDB to run it all\n\nWe picked them because most good developers already know them. When a client's own team takes over the code, or a new developer joins in 72 hours, nobody has to learn something exotic first. That's half the reason. A developer who joins one of our projects halfway through usually recognises the code by the end of the first day.\n\nA stack is a hiring decision as much as a technical one.\n\nIt's also why we sign an NDA before any code is shared, and why we keep our clients' work out of these posts.\n\nFounders and CTOs: what's the one tool in your stack you'd never give up?",
+  "hashtags": [
+   "#softwaredevelopment"
+  ],
+  "first_comment": "",
+  "link_url": "",
+  "media_urls": [
+   "https://raw.githubusercontent.com/softneartechnologies/social-assets-softnear/main/2026-12/week-12-21/li-sat-proof/slide-01.png"
+  ],
+  "post_type": "post",
+  "media_brief": "Research: R7 (proof post), Section 1 (LinkedIn unmeasured: keep plan) (see 2026-12/week-12-21/research.md). Formula/hook: F16 Status-Strip Humility. Plan role: proven.\nSlide 1: Behind 500+ app projects / Our everyday stack / items: React, Next.js, Node.js; Python: Django, FastAPI; Flutter, React Native, AWS\nAlt text: Our everyday stack (Softnear brand card, blue and yellow on white).",
+  "_id": "li-sat-proof"
+ },
+ {
+  "campaign": "Week of 2026-12-21",
+  "platform": "linkedin",
+  "scheduled_at": "2026-12-27 10:30",
+  "title": "W52 – S8xI3 – Offer – video: your AI agent needs an off switch – keyword AGENT – English – CHECK: EY survey 99%/41%/6%",
+  "service": "S8",
+  "industry": "I3",
+  "pillar": "Offer",
+  "hook": "#3 Nobody Tells You",
+  "lead_keyword": "AGENT",
+  "language": "english",
+  "content": "Your AI agent needs an off switch. And a person who approves.\n\nIn EY's new survey, 99% of companies using AI agents had an issue or a near miss this year. Only 6% can watch, stop and undo what their agents do.\n\nTwo rules we build into every agent for fintech and lending teams, in under a minute.\n\nIf you're putting an agent near refunds, limits or loan decisions in 2027, we'll do a free 20-minute call on its controls. DM us AGENT, or use the link in the first comment.",
+  "hashtags": [
+   "#AIagents",
+   "#fintech"
+  ],
+  "first_comment": "More on how we work: https://softnear.com/services/ai-development?utm_source=linkedin&utm_medium=social&utm_campaign=2026-12-27-S8-I3",
+  "link_url": "",
+  "media_urls": [
+   "https://raw.githubusercontent.com/softneartechnologies/social-assets-softnear/main/2026-12/week-12-21/reel-agent/reel-en.mp4",
+   "https://raw.githubusercontent.com/softneartechnologies/social-assets-softnear/main/2026-12/week-12-21/reel-agent/slide-01.png"
+  ],
+  "post_type": "reel",
+  "media_brief": "Research: T2, R2, R7 (see 2026-12/week-12-21/research.md). Formula/hook: #3 Nobody Tells You (video). Plan role: variation (native video, English VO).\nSlide 1: Fintech & lending teams / Your AI agent needs an off switch. / Nobody tells you. And a person who approves.\nAlt text: Your AI agent needs an off switch. (Softnear brand card, blue and yellow on white).\nSlide 2: EY survey, December 2026 / 99% / of companies using agents hit an issue or near miss / 1,754 senior leaders, last 12 months.\nAlt text: of companies using agents hit an issue or near miss (Softnear brand card, blue and yellow on white).\nSlide 3: Same survey / 6% / can watch, stop and undo their agents / Yet 41% let agents approve big decisions.\nAlt text: can watch, stop and undo their agents (Softnear brand card, blue and yellow on white).\nSlide 4: Rule 1 / AI drafts. A person approves. / Refunds, limits, loan decisions: always a human.\nAlt text: AI drafts. A person approves. (Softnear brand card, blue and yellow on white).\nSlide 5: Rule 2 / One switch stops every agent. / Every action logged. Every action reversible.\nAlt text: One switch stops every agent. (Softnear brand card, blue and yellow on white).\nSlide 6: AI automations / Comment AGENT / Free 20-minute call on your AI agent's controls.\nAlt text: Comment AGENT (Softnear brand card, blue and yellow on white).\nSlide 1: Fintech & lending teams / Your AI agent needs an off switch. / Nobody tells you. And a person who approves.\nAlt text: Your AI agent needs an off switch. (Softnear brand card, blue and yellow on white).\nSlide 2: EY survey, December 2026 / 99% / of companies using agents hit an issue or near miss / 1,754 senior leaders, last 12 months.\nAlt text: of companies using agents hit an issue or near miss (Softnear brand card, blue and yellow on white).\nSlide 3: Same survey / 6% / can watch, stop and undo their agents / Yet 41% let agents approve big decisions.\nAlt text: can watch, stop and undo their agents (Softnear brand card, blue and yellow on white).\nSlide 4: Rule 1 / AI drafts. A person approves. / Refunds, limits, loan decisions: always a human.\nAlt text: AI drafts. A person approves. (Softnear brand card, blue and yellow on white).\nSlide 5: Rule 2 / One switch stops every agent. / Every action logged. Every action reversible.\nAlt text: One switch stops every agent. (Softnear brand card, blue and yellow on white).\nSlide 6: AI automations / Comment AGENT / Free 20-minute call on your AI agent's controls.\nAlt text: Comment AGENT (Softnear brand card, blue and yellow on white).\nSource (CHECK): EY / Oxford Economics survey of 1,754 senior leaders (orgs with $250M+ revenue), reported by Fortune 11 Dec 2026: 99% of organisations using AI agents had at least one issue or near miss in 12 months needing intervention (includes errors caught early, severity not measured); 41% let agents make or approve material business decisions; 6% have an 'agentic chain of control' (monitor, detect runaway behaviour, recover). https://fortune.com/2026/12/11/ai-agents-ey-survey-near-misses-controls/",
+  "_id": "li-sun-video"
+ },
+ {
+  "campaign": "Week of 2026-12-21",
+  "platform": "linkedin_personal",
+  "scheduled_at": "2026-12-21 18:30",
+  "title": "W52 – Personal – Founder opinion – one business day, every enquiry, even Christmas week – keyword none – English",
+  "service": "",
+  "industry": "",
+  "pillar": "Founder opinion",
+  "hook": "F13 Bait-and-Switch Reversal",
+  "lead_keyword": "",
+  "language": "english",
+  "content": "We reply to every enquiry within one business day. Including the ones that arrive this week.\n\nI know how that sounds in Christmas week. Half the industry has an out-of-office on until 5 January, and that's fair. People need the break.\n\nSomething I've noticed since we started Softnear in 2018: The week between Christmas and New Year is when a lot of founders finally sit down and write the email they've been putting off since October. The app idea. The site that needs replacing. The team that needs two more developers in January.\n\nThey send it. And then they wait two weeks for a reply.\n\nBy then, the energy's gone. Or someone else answered first.\n\nSo our rule doesn't take a holiday, even if most of us do. Someone reads every message within a business day and replies with something useful: a question, a next step, or an honest \"this isn't for us\".\n\nIt's not a big operational trick. It's a rota and a shared inbox.\n\nI'd rather reply on 29 December than send the nicest auto-reply.\n\nFounders: what's the longest you've waited for a vendor to reply, and did you still hire them?",
+  "hashtags": [],
+  "first_comment": "",
+  "link_url": "",
+  "media_urls": [
+   "https://raw.githubusercontent.com/softneartechnologies/social-assets-softnear/main/2026-12/week-12-21/lp-mon-reply/slide-01.png"
+  ],
+  "post_type": "post",
+  "media_brief": "Research: Section 5 (year-end inboxes) (see 2026-12/week-12-21/research.md). Formula/hook: F13 Bait-and-Switch Reversal. Plan role: founder.\nSlide 1: Holiday inbox / One business day. Every enquiry. / Even in the week between Christmas and New Year.\nAlt text: One business day. Every enquiry. (Softnear brand card, blue and yellow on white).",
+  "_id": "lp-mon-reply"
+ },
+ {
+  "campaign": "Week of 2026-12-21",
+  "platform": "linkedin_personal",
+  "scheduled_at": "2026-12-22 18:30",
+  "title": "W52 – Personal – Founder opinion – budget AI per workflow, not per call – keyword none – English",
+  "service": "",
+  "industry": "",
+  "pillar": "Founder opinion",
+  "hook": "F17 Controlled A/B Anecdote",
+  "lead_keyword": "",
+  "language": "english",
+  "content": "Budget AI per workflow, not per API call. It's the most useful number I've changed my mind about this year.\n\nPicture two teams building the same AI feature: draft a reply to a customer email.\n\nTeam A prices it per call. One request, a few paise, done. The budget looks tiny.\n\nTeam B prices the whole job. Read the email. Look up the order. Check the policy. Draft. Re-check against the policy. Hand it to a person. Log it. That's six or seven calls, sometimes a retry or two.\n\nSame feature. Team B's estimate is several times higher, and it's the one that's right.\n\nAgents now chain calls on their own, in loops, and loops are where the bill lives.\n\nWhat we do on client projects:\n\n→ price one complete task end to end, with retries, before writing the feature\n→ set a ceiling per task, not per month\n→ show the cost per task on the same dashboard as the success rate\n\nThen the conversation with the CFO is simple: this is what one handled email costs, and this is what a person's time on it costs.\n\nEngineering leads: do you know what one finished task costs in your AI feature, or only the monthly bill?",
+  "hashtags": [
+   "#AI"
+  ],
+  "first_comment": "",
+  "link_url": "",
+  "media_urls": [],
+  "post_type": "post",
+  "media_brief": "Research: Section 5 (AI cost per workflow) (see 2026-12/week-12-21/research.md). Formula/hook: F17 Controlled A/B Anecdote (thought experiment). Plan role: founder.",
+  "_id": "lp-tue-aicost"
+ },
+ {
+  "campaign": "Week of 2026-12-21",
+  "platform": "linkedin_personal",
+  "scheduled_at": "2026-12-23 18:30",
+  "title": "W52 – Personal – Founder opinion – agencies should never have to explain who wrote the code – keyword none – English",
+  "service": "",
+  "industry": "",
+  "pillar": "Founder opinion",
+  "hook": "F20 Diverging-Curves Close",
+  "lead_keyword": "",
+  "language": "english",
+  "content": "An agency should never have to explain to its client who actually wrote the code.\n\nThat's been one of our rules for white-label work since the start, and January is when it gets tested. Agencies close the year with signed projects and too few developers, and they bring in a partner.\n\nTwo ways that goes.\n\nIn the first, the partner's developers write the code their own way. Different folder structure. Different naming. Comments that mention the partner. A handover doc on the partner's letterhead. Six months later the client's new CTO opens the repository and asks a simple question: who built this?\n\nIn the second, the partner works inside the agency's conventions from day one. Same repository, same review process, same tone in the pull requests. The client never needs to ask, because there's nothing that looks out of place.\n\nBoth cost about the same at the start. Only one of them is still a client a year later.\n\nThe agency owns the relationship, and a good partner makes that easier without being noticed.\n\nAgency owners: when you bring in outside developers, what's the first thing you check in their code?",
+  "hashtags": [
+   "#agencies",
+   "#whitelabel"
+  ],
+  "first_comment": "",
+  "link_url": "",
+  "media_urls": [],
+  "post_type": "post",
+  "media_brief": "Research: Section 5 (agencies, position 5) (see 2026-12/week-12-21/research.md). Formula/hook: F20 Diverging-Curves Close. Plan role: founder.",
+  "_id": "lp-wed-agency"
+ },
+ {
+  "campaign": "Week of 2026-12-21",
+  "platform": "linkedin_personal",
+  "scheduled_at": "2026-12-24 18:30",
+  "title": "W52 – Personal – Founder story – why I started Softnear in 2018 (NEEDS STORY) – keyword none – English – NEEDS STORY",
+  "service": "",
+  "industry": "",
+  "pillar": "Founder story",
+  "hook": "F3 Year-over-Year Pivot",
+  "lead_keyword": "",
+  "language": "english",
+  "content": "I started Softnear in 2018. Eight Christmas Eves later, here's the reason I still give when people ask why.\n\n{{story: Why did you start Softnear in 2018? What were you doing before, and what made you decide to start your own company? 3-5 sentences in your own words.}}\n\n{{story: Who was the first client, without naming them? What did they need, and what did you learn from that first project?}}\n\nWhat hasn't changed since then is the kind of problem we like. A founder with an idea that's bigger than the budget. An agency with more work than developers. A business with a process that repeats a hundred times a day and nobody's had time to fix.\n\nWhat has changed: we now build for clients in India, the USA, the UK and Europe, and the first conversation is less about code and more about what to leave out of version one.\n\nIf I could tell the 2018 version of me one thing, it would be this: {{story: one sentence of advice to yourself in 2018}}\n\nFounders: what's the reason you started, the one you'd still give today?",
+  "hashtags": [],
+  "first_comment": "",
+  "link_url": "",
+  "media_urls": [],
+  "post_type": "post",
+  "media_brief": "Research: Section 5 (Stories wanted: why you started Softnear) (see 2026-12/week-12-21/research.md). Formula/hook: F3 Year-over-Year Pivot. Plan role: founder.\nNEEDS STORY: replace every {{story: ...}} with the co-founder's own words before approving; then add the story to _system/founder-stories.md.",
+  "_id": "lp-thu-why2018"
+ },
+ {
+  "campaign": "Week of 2026-12-21",
+  "platform": "linkedin_personal",
+  "scheduled_at": "2026-12-25 18:30",
+  "title": "W52 – S1xI5 – Founder opinion – cut your January roadmap in half; v1 smaller than you want – keyword none – English",
+  "service": "S1",
+  "industry": "I5",
+  "pillar": "Founder opinion",
+  "hook": "F2 R.I.P.",
+  "lead_keyword": "",
+  "language": "english",
+  "content": "Cut your January roadmap in half. Then cut version one in half again.\n\nEvery year, the week after Christmas, founders write the plan for Q1. Every year it has too much in it. I've helped write a lot of those plans, and the pattern is the same.\n\nThe list starts with the one thing customers asked for. Then it grows: a dashboard for the team, a referral system, an admin panel with roles, notifications, a second language. Each one makes sense. Together they push launch from February to May.\n\nVersion one should be smaller than you want. The first real users will tell you which half of the list was wrong, and you only find out after launch.\n\nThree questions I ask before anything goes on a version one list:\n\n→ Will a paying customer notice if it's missing on day one?\n→ Can a person do it by hand for the first 100 users?\n→ Does anything else depend on it being built first?\n\nIf the answers are no, yes and no, it waits for version two.\n\nThe roadmap you can ship in eight weeks beats the one you'll defend in May.\n\nFounders: what's one feature you're planning for Q1 that could wait?\n\nP.S. If you're planning a build for 2027, we give a free cost and timeline estimate, in ranges, with the assumptions written down. Message me.",
+  "hashtags": [
+   "#startups",
+   "#MVP"
+  ],
+  "first_comment": "Details: https://softnear.com/services/web-development?utm_source=linkedin_personal&utm_medium=social&utm_campaign=2026-12-25-S1-I5",
+  "link_url": "",
+  "media_urls": [],
+  "post_type": "post",
+  "media_brief": "Research: Section 5 (January roadmaps, position 2) (see 2026-12/week-12-21/research.md). Formula/hook: F2 R.I.P. (variant: cut it in half). Plan role: founder (service mention 1 of 2).",
+  "_id": "lp-fri-v1"
+ },
+ {
+  "campaign": "Week of 2026-12-21",
+  "platform": "linkedin_personal",
+  "scheduled_at": "2026-12-26 18:30",
+  "title": "W52 – S13xI5 – Founder opinion – you don't need five interview rounds; trial a developer for 7 days – keyword none – English",
+  "service": "S13",
+  "industry": "I5",
+  "pillar": "Founder opinion",
+  "hook": "F12 Permission Slip",
+  "lead_keyword": "",
+  "language": "english",
+  "content": "You don't need five interview rounds to hire a good developer in January. You need seven days of real work.\n\nI say this as someone who has run a lot of interviews. They tell you how someone talks about code. They don't tell you how they work on yours.\n\nWhat a trial week shows you that interviews don't:\n\n→ the questions they ask on day one, before they write anything\n→ whether they read the existing code or start rewriting it\n→ how they report when they're stuck\n→ what their first pull request looks like, and how they handle review\n\nBy Friday you know, because you've seen how they work with your team and your codebase.\n\nLong hiring loops also cost you the best people. Good developers get offers in the time it takes to schedule round four.\n\nSo if January means hiring for you, shorten the loop. One conversation to check the basics, then a paid week on a real, small task. Decide on day seven.\n\nFounders and engineering leads: how many rounds does your hiring process have right now?\n\nP.S. This is how we place developers too: a 7-day risk-free trial, team onboarded within 72 hours. Message me if you're hiring in January.",
+  "hashtags": [
+   "#hiring"
+  ],
+  "first_comment": "Details: https://softnear.com/hire?utm_source=linkedin_personal&utm_medium=social&utm_campaign=2026-12-26-S13-I5",
+  "link_url": "",
+  "media_urls": [
+   "https://raw.githubusercontent.com/softneartechnologies/social-assets-softnear/main/2026-12/week-12-21/lp-sat-trial/slide-01.png"
+  ],
+  "post_type": "post",
+  "media_brief": "Research: Section 5 (January hiring, position 4) (see 2026-12/week-12-21/research.md). Formula/hook: F12 Permission Slip. Plan role: founder (service mention 2 of 2).\nSlide 1: Hiring in January / Try the developer for 7 days. / Then decide. Not after five rounds.\nAlt text: Try the developer for 7 days. (Softnear brand card, blue and yellow on white).",
+  "_id": "lp-sat-trial"
+ },
+ {
+  "campaign": "Week of 2026-12-21",
+  "platform": "linkedin_personal",
+  "scheduled_at": "2026-12-27 18:30",
+  "title": "W52 – Personal – Founder opinion – the cheapest quote is usually missing a line – keyword none – English",
+  "service": "",
+  "industry": "",
+  "pillar": "Founder opinion",
+  "hook": "F18 False-Binary Dissolve",
+  "lead_keyword": "",
+  "language": "english",
+  "content": "The cheapest software quote is usually missing a line, not a margin.\n\nWhen a founder sends me three quotes and asks why ours isn't the lowest, the easy answers are both wrong. \"We're better\" isn't an answer. \"They're cutting corners\" might not be true.\n\nSo I read the cheapest quote line by line. Most of the time, the gap is something that isn't written down:\n\n→ testing on real phones, not just a browser\n→ the admin panel someone in the office will use every day\n→ hosting, backups and who pays for them after launch\n→ the handover: documentation, access, the source code in the client's own account\n→ fixes in the first month after launch\n\nNone of these are extras. They're the parts you discover in month three, when the cheap quote turns into the expensive one.\n\nA more useful question: which quote has the fewest things you'll pay for later?\n\nMy advice for anyone comparing quotes in January: put them side by side, line by line, and ask each vendor what's not included. The honest ones will tell you.\n\nFounders: what's the line you found missing in a quote after you'd signed it?",
+  "hashtags": [
+   "#startups"
+  ],
+  "first_comment": "",
+  "link_url": "",
+  "media_urls": [],
+  "post_type": "post",
+  "media_brief": "Research: Section 5 (cheapest quote, position 7) (see 2026-12/week-12-21/research.md). Formula/hook: F18 False-Binary Dissolve. Plan role: founder.",
+  "_id": "lp-sun-quote"
+ },
+ {
+  "campaign": "Week of 2026-12-21",
+  "platform": "instagram",
+  "scheduled_at": "2026-12-21 19:30",
+  "title": "W52 – S12xI9 – Offer – 1 Jan: RCM self-invoices need an IRN – keyword RCM – Hindi – CHECK: Notification 04/2026-CT",
+  "service": "S12",
+  "industry": "I9",
+  "pillar": "Offer",
+  "hook": "#19 The Deadline",
+  "lead_keyword": "RCM",
+  "language": "hindi",
+  "content": "1 जनवरी 2027 से rcm e invoicing शुरू: RCM self-invoice पर भी IRN चाहिए।\n\nये उन फ़ैक्ट्री और ट्रेडिंग बिज़नेस के लिए है जो पहले से e-invoicing करते हैं।\n\nअनरजिस्टर्ड सप्लायर का बिल, जैसे ट्रांसपोर्ट या लेबर, अक्सर काग़ज़ पर या WhatsApp फ़ोटो में आता है। महीने के आख़िर में कोई उसे टाइप करता है। 1 जनवरी के बाद IRN नहीं, तो input tax credit पर रिस्क।\n\nहमारा तरीका: document AI हर बिल पढ़े, RCM वाले बिल अलग करे, और आपका अकाउंटेंट अप्रूव करे। टैक्स का फ़ैसला इंसान का, पढ़ने का काम AI का।\n\nComment RCM करो, फ़्री 20 मिनट की कॉल पर बात करते हैं।",
+  "hashtags": [
+   "#rcm",
+   "#einvoice",
+   "#gst",
+   "#manufacturing",
+   "#documentai"
+  ],
+  "first_comment": "",
+  "link_url": "",
+  "media_urls": [
+   "https://raw.githubusercontent.com/softneartechnologies/social-assets-softnear/main/2026-12/week-12-21/ig-mon-rcm/slide-01.png"
+  ],
+  "post_type": "post",
+  "media_brief": "Research: T4, R4 (Mon 19:30 stays a single) (see 2026-12/week-12-21/research.md). Formula/hook: #19 The Deadline (static). Plan role: proven (Mon single, slot kept).\nSlide 1: Factories & traders / 1 January: RCM self-invoices need an IRN. / If your firm already does e-invoicing.\nAlt text: 1 January: RCM self-invoices need an IRN. (Softnear brand card, blue and yellow on white).\nSource (CHECK): Notification 04/2026-Central Tax, 26 Oct 2026 (amends 13/2020-CT): from 1 Jan 2027, self-invoices for reverse-charge supplies from unregistered persons and for import of services need an IRN; applies to taxpayers already on e-invoicing (AATO above Rs 5 crore); invoice without required IRN not treated as an invoice (Rule 48(5)), ITC at risk. https://itrngst.com/guides/gst/rcm-e-invoicing-notification-04-2026-january-2027-guide/ , https://www.skmassociates.com/post/gst-e-invoicing-reverse-charge-import-services-2027 . Verify against the CBIC gazette text.",
+  "_id": "ig-mon-rcm"
+ },
+ {
+  "campaign": "Week of 2026-12-21",
+  "platform": "instagram",
+  "scheduled_at": "2026-12-22 19:30",
+  "title": "W52 – S5xI7 – Opinion – we build clinic websites, a website alone won't bring patients (net and water) – keyword CLINIC – Hindi",
+  "service": "S5",
+  "industry": "I7",
+  "pillar": "Opinion",
+  "hook": "#22 Contrarian Flip",
+  "lead_keyword": "CLINIC",
+  "language": "hindi",
+  "content": "Doctors, 2027 से पहले एक सच: अकेली clinic website से पेशेंट नहीं आते।\n\nऔर ये हम कह रहे हैं, जो clinic websites बनाते हैं।\n\nवेबसाइट जाल है। पानी तीन जगह है: एड, गूगल और सोशल मीडिया। न्यू ईयर पर लोग हेल्थ चेकअप के लिए फ़ोन पर clinic ढूंढते हैं। तब आपकी वेबसाइट पर टाइमिंग, doctor का नाम और booking बटन दिखना चाहिए।\n\nजाल और पानी, दोनों चाहिए।\n\nComment CLINIC करो, आपकी clinic website पर फ़्री 20 मिनट की कॉल।",
+  "hashtags": [
+   "#clinicwebsite",
+   "#doctorwebsite",
+   "#dentalclinic",
+   "#healthcheckup",
+   "#websitedesign"
+  ],
+  "first_comment": "",
+  "link_url": "",
+  "media_urls": [
+   "https://raw.githubusercontent.com/softneartechnologies/social-assets-softnear/main/2026-12/week-12-21/reel-clinic/reel-hi.mp4",
+   "https://raw.githubusercontent.com/softneartechnologies/social-assets-softnear/main/2026-12/week-12-21/reel-clinic/slide-01.png"
+  ],
+  "post_type": "reel",
+  "media_brief": "Research: T5, R2, R3 (see 2026-12/week-12-21/research.md). Formula/hook: #22 Contrarian Flip. Plan role: proven (S5, voiced opinion reel).\nReel reel-clinic: reel-hi.mp4 (Hindi VO + music); on-screen text English. Script, both voiceovers and beat sheet: 2026-12/week-12-21/reel-clinic/script.md (frame by frame, recordable face-to-camera).\nVO lines (EN): Clinic owners: your website alone won't fill January's appointment slots. And we're the ones who build clinic websites. / Your website is a net. A net catches nothing until it's in the water. / The water is in three places. Ads cost money, Google takes time, social media takes effort. / This New Year, patients compare clinics on their phones. When are you open? Which doctor? Can I book? / When they land, show the timings, the doctor and a book button. That's when a visitor becomes a patient. / Net and water, you need both. Comment CLINIC, and let's talk.\nVO lines (HI): क्लिनिक ओनर्स, अकेली वेबसाइट से जनवरी के अपॉइंटमेंट नहीं भरेंगे। और ये हम कह रहे हैं, जो क्लिनिक की वेबसाइट बनाते हैं। / वेबसाइट मछली पकड़ने का जाल है। जाल कितना भी अच्छा हो, उसे पानी में डालना पड़ता है। / पानी तीन जगह है: एड जहां पैसा लगता है, गूगल जहां टाइम लगता है, और सोशल मीडिया जहां मेहनत लगती है। / न्यू ईयर पर लोग हेल्थ चेकअप के लिए फ़ोन पर क्लिनिक ढूंढते हैं। कब खुला है? डॉक्टर कौन है? बुकिंग हो सकती है? / जब वो वेबसाइट पर आएं, तो टाइमिंग दिखे, डॉक्टर दिखे, बुकिंग का बटन दिखे। तब वो पेशेंट बनते हैं। / जाल और पानी, दोनों चाहिए। कमेंट करो CLINIC, बात करते हैं।",
+  "_id": "ig-tue-reel-clinic"
+ },
+ {
+  "campaign": "Week of 2026-12-21",
+  "platform": "instagram",
+  "scheduled_at": "2026-12-23 19:30",
+  "title": "W52 – S6xI8 – Opinion – 60% of stores never recommended by AI; product pages AI can read – keyword PRODUCT – Hindi – CHECK: Recomaze 60%; Shopify AI orders 6.6x",
+  "service": "S6",
+  "industry": "I8",
+  "pillar": "Opinion",
+  "hook": "#23 The Statistic",
+  "lead_keyword": "PRODUCT",
+  "language": "hindi",
+  "content": "Ecommerce स्टोर है? 60% ऑनलाइन स्टोर्स को AI ने एक बार भी रिकमेंड नहीं किया। 9,720 स्टोर्स की एक स्टडी में यही निकला।\n\nइस क्रिसमस कस्टमर AI से पूछते हैं कि क्या खरीदें। AI सबसे बड़ा स्टोर नहीं चुनता, वो स्टोर चुनता है जिसका product page वो पढ़ सके।\n\nदो काम आज ही करो: सीधा टाइटल और product description, क्या है और किसके लिए। और साफ़ लिखो कि ये कहां काम आता है और कहां नहीं।\n\nComment PRODUCT करो, आपके product pages पर फ़्री 20 मिनट की कॉल।",
+  "hashtags": [
+   "#ecommerce",
+   "#productdescription",
+   "#onlinestore",
+   "#shopify",
+   "#aisearch"
+  ],
+  "first_comment": "",
+  "link_url": "",
+  "media_urls": [
+   "https://raw.githubusercontent.com/softneartechnologies/social-assets-softnear/main/2026-12/week-12-21/reel-store/reel-hi.mp4",
+   "https://raw.githubusercontent.com/softneartechnologies/social-assets-softnear/main/2026-12/week-12-21/reel-store/slide-01.png"
+  ],
+  "post_type": "reel",
+  "media_brief": "Research: T1, R2, R5 (see 2026-12/week-12-21/research.md). Formula/hook: #23 The Statistic (EXPERIMENT: number on screen in frame 1). Plan role: experiment (stat-first frame 1; everything else as proven reels).\nReel reel-store: reel-hi.mp4 (Hindi VO + music); on-screen text English. Script, both voiceovers and beat sheet: 2026-12/week-12-21/reel-store/script.md (frame by frame, recordable face-to-camera).\nVO lines (EN): Sixty percent of stores were never recommended by AI. If you sell online, check yours tonight. / This Christmas, more shoppers ask AI what to buy. And the AI picks the store. / It doesn't pick the biggest store. It picks the one whose product pages it can read. / Fix one: a plain title that says what it is and who it's for, with size, material and fit filled in. / Fix two: say where it fits and where it doesn't, and describe every photo. / Comment PRODUCT. At Softnear, we build store pages that people, and AI, can read.\nVO lines (HI): साठ परसेंट स्टोर्स को AI ने कभी रिकमेंड नहीं किया। ऑनलाइन बेचते हो, तो आज रात अपना स्टोर चेक करो। / इस क्रिसमस, कस्टमर AI से पूछ रहे हैं कि क्या खरीदें। और स्टोर AI चुनता है। / AI सबसे बड़ा स्टोर नहीं चुनता। वो स्टोर चुनता है जिसका प्रोडक्ट पेज वो पढ़ सके। / पहला: सीधा टाइटल, क्या है और किसके लिए है। साइज़, मटीरियल और फिट, सब भरा हुआ। / दूसरा: बताइए ये कहां काम आता है और कहां नहीं। और हर फ़ोटो का डिस्क्रिप्शन लिखिए। / कमेंट करो PRODUCT। Softnear में हम ऐसे स्टोर पेज बनाते हैं जो कस्टमर भी समझें, और AI भी।\nSource (CHECK): Shopify BFCM 2026 release, 1 Dec 2026 (approximate, unaudited): orders from AI channels 6.6x, AI-driven traffic 5.8x vs 2025, via https://weverve.com/shopify-bfcm-2026-results-ecommerce/ . Recomaze study reported by EMARKETER, 8 Jun 2026: 9,720 stores, 58,320 AI recommendation tests, 60% of stores won none of six queries; winners had readable, trusted product data. https://www.emarketer.com/content/gemini-ignores-most-stores-rewards-readable-product-data (vendor study).",
+  "_id": "ig-wed-reel-store"
+ },
+ {
+  "campaign": "Week of 2026-12-21",
+  "platform": "instagram",
+  "scheduled_at": "2026-12-24 19:30",
+  "title": "W52 – S2xI4 – Opinion – New Year's Eve tests your driver app: 3 must-haves – keyword DRIVER – Hindi – CHECK: 75 lakh NYE 2025 orders",
+  "service": "S2",
+  "industry": "I4",
+  "pillar": "Opinion",
+  "hook": "#14 The Callout",
+  "lead_keyword": "DRIVER",
+  "language": "hindi",
+  "content": "डिलीवरी बिज़नेस वालों, न्यू ईयर ईव पर आपके driver app का असली टेस्ट होता है।\n\nपिछली बार दो बड़े डिलीवरी ऐप्स ने एक रात में 75 लाख ऑर्डर डिलीवर किए। आपका 31 दिसंबर छोटा होगा, पर टेस्ट वही है।\n\nतीन चीज़ें ज़रूरी: नेटवर्क न हो तब भी ऐप चले, डिलीवरी का सबूत एक टैप में, और ड्राइवर को आज की कमाई साफ़ दिखे।\n\nComment DRIVER करो, आपके delivery app के लिए फ़्री कॉस्ट और टाइमलाइन एस्टिमेट।",
+  "hashtags": [
+   "#deliveryapp",
+   "#driverapp",
+   "#logistics",
+   "#appdevelopment",
+   "#newyearseve"
+  ],
+  "first_comment": "",
+  "link_url": "",
+  "media_urls": [
+   "https://raw.githubusercontent.com/softneartechnologies/social-assets-softnear/main/2026-12/week-12-21/reel-driver/reel-hi.mp4",
+   "https://raw.githubusercontent.com/softneartechnologies/social-assets-softnear/main/2026-12/week-12-21/reel-driver/slide-01.png"
+  ],
+  "post_type": "reel",
+  "media_brief": "Research: T3, R2 (see 2026-12/week-12-21/research.md). Formula/hook: #14 The Callout. Plan role: proven (voiced reel).\nReel reel-driver: reel-hi.mp4 (Hindi VO + music); on-screen text English. Script, both voiceovers and beat sheet: 2026-12/week-12-21/reel-driver/script.md (frame by frame, recordable face-to-camera).\nVO lines (EN): Delivery owners: on 31 December, a frozen driver app costs you every order. / Last New Year's Eve, two of India's biggest delivery apps delivered seventy-five lakh orders in one night. / Must-have one: the app keeps working without signal, and syncs when the phone is back online. / Must-have two: proof of delivery in one tap. Photo, OTP or signature. No phone calls. / Must-have three: drivers see what they earned today. Clear pay means fewer calls to your office. / Comment DRIVER. At Softnear, we build driver apps that hold up on the busiest night.\nVO lines (HI): डिलीवरी बिज़नेस वालों, इकतीस दिसंबर की रात अगर ड्राइवर ऐप अटका, तो हर ऑर्डर लेट। / पिछली न्यू ईयर ईव पर, भारत के दो बड़े डिलीवरी ऐप्स ने एक रात में पचहत्तर लाख ऑर्डर डिलीवर किए। / पहला: नेटवर्क न हो तब भी ऐप चले, और नेटवर्क आते ही सब सिंक हो जाए। / दूसरा: डिलीवरी का सबूत एक टैप में। फ़ोटो, OTP या साइन। फ़ोन कॉल की ज़रूरत नहीं। / तीसरा: ड्राइवर को आज की कमाई साफ़ दिखे। पैसा साफ़ दिखे, तो ऑफ़िस में फ़ोन कम आते हैं। / कमेंट करो DRIVER। Softnear में हम ऐसे ड्राइवर ऐप बनाते हैं जो सबसे बिज़ी रात में भी चलें।\nSource (CHECK): Restaurant Times, 2 Jan 2026: on 31 Dec 2025 Zomato and Blinkit (Eternal) delivered an all-time high of 75 lakh orders, per Deepinder Goyal; unions had called strikes on Christmas Day and NYE. https://www.restauranttimes.com/news/politics/delivery-platforms-india-record-orders/ (copy says 'two of India's biggest delivery apps', no names).",
+  "_id": "ig-thu-reel-driver"
+ },
+ {
+  "campaign": "Week of 2026-12-21",
+  "platform": "instagram",
+  "scheduled_at": "2026-12-25 19:30",
+  "title": "W52 – S8xI3 – Opinion – your AI agent needs an off switch and an approver – keyword AGENT – Hindi – CHECK: EY survey 99%/41%/6%",
+  "service": "S8",
+  "industry": "I3",
+  "pillar": "Opinion",
+  "hook": "#3 Nobody Tells You",
+  "lead_keyword": "AGENT",
+  "language": "hindi",
+  "content": "Fintech में AI agent? 99% कंपनियों में इस साल कोई गड़बड़ हुई या होते-होते बची।\n\nEY सर्वे, 1,754 लीडर्स। और ये कोई नहीं बताता: आपके AI agent को एक ऑफ़ स्विच चाहिए, और एक इंसान जो अप्रूव करे।\n\nउसी सर्वे में सिर्फ़ 6% कंपनियां अपने agent को देख, रोक और सुधार सकती हैं।\n\nदो नियम: AI ड्राफ़्ट करे, इंसान अप्रूव करे। और एक स्विच से हर agent रुक जाए।\n\nComment AGENT करो, फ़्री 20 मिनट की कॉल पर बात करते हैं।",
+  "hashtags": [
+   "#aiagent",
+   "#fintech",
+   "#aiautomation",
+   "#loanapp",
+   "#aiforbusiness"
+  ],
+  "first_comment": "",
+  "link_url": "",
+  "media_urls": [
+   "https://raw.githubusercontent.com/softneartechnologies/social-assets-softnear/main/2026-12/week-12-21/reel-agent/reel-hi.mp4",
+   "https://raw.githubusercontent.com/softneartechnologies/social-assets-softnear/main/2026-12/week-12-21/reel-agent/slide-01.png"
+  ],
+  "post_type": "reel",
+  "media_brief": "Research: T2, R2 (see 2026-12/week-12-21/research.md). Formula/hook: #3 Nobody Tells You. Plan role: proven (voiced reel).\nReel reel-agent: reel-hi.mp4 (Hindi VO + music); on-screen text English. Script, both voiceovers and beat sheet: 2026-12/week-12-21/reel-agent/script.md (frame by frame, recordable face-to-camera).\nVO lines (EN): Nobody tells you this. Your AI agent needs an off switch. And a person who approves. / In a new EY survey, ninety-nine percent of companies using AI agents had an issue or a near miss this year. / Only six percent can watch, stop and undo what their agents do. Yet forty-one percent let agents approve big decisions. / Rule one: the agent drafts, a person approves. Refunds, limits and loan decisions always go to a human. / Rule two: one switch stops every agent, and every action is logged so you can undo it. / Comment AGENT. At Softnear, we build AI agents with the brakes built in.\nVO lines (HI): ये कोई नहीं बताता। आपके AI एजेंट को एक ऑफ़ स्विच चाहिए। और एक इंसान जो अप्रूव करे। / EY के नए सर्वे में, AI एजेंट इस्तेमाल करने वाली निन्यानवे परसेंट कंपनियों में इस साल कोई गड़बड़ हुई, या होते-होते बची। / सिर्फ़ छह परसेंट कंपनियां अपने एजेंट को देख, रोक और सुधार सकती हैं। फिर भी इकतालीस परसेंट बड़े फ़ैसले एजेंट से अप्रूव करवाती हैं। / पहला नियम: एजेंट ड्राफ़्ट करे, इंसान अप्रूव करे। रिफ़ंड, लिमिट और लोन के फ़ैसले हमेशा इंसान के पास। / दूसरा नियम: एक स्विच से हर एजेंट रुक जाए, और हर काम का लॉग हो, ताकि उसे वापस किया जा सके। / कमेंट करो AGENT। Softnear में हम AI एजेंट बनाते हैं, ब्रेक के साथ।\nSource (CHECK): EY / Oxford Economics survey of 1,754 senior leaders (orgs with $250M+ revenue), reported by Fortune 11 Dec 2026: 99% of organisations using AI agents had at least one issue or near miss in 12 months needing intervention (includes errors caught early, severity not measured); 41% let agents make or approve material business decisions; 6% have an 'agentic chain of control' (monitor, detect runaway behaviour, recover). https://fortune.com/2026/12/11/ai-agents-ey-survey-near-misses-controls/",
+  "_id": "ig-fri-reel-agent"
+ },
+ {
+  "campaign": "Week of 2026-12-21",
+  "platform": "instagram",
+  "scheduled_at": "2026-12-26 19:30",
+  "title": "W52 – S6xI8 – Offer – can AI read your product page? free 20-min call – keyword PRODUCT – Hindi",
+  "service": "S6",
+  "industry": "I8",
+  "pillar": "Offer",
+  "hook": "offer",
+  "lead_keyword": "PRODUCT",
+  "language": "hindi",
+  "content": "Online store चलाते हो? 1 मिनट का टेस्ट: किसी AI assistant से अपना प्रोडक्ट वैसे पूछो जैसे कस्टमर पूछता है।\n\nआपका स्टोर आया? नहीं आया, तो ज़्यादातर गड़बड़ product description में होती है: अधूरा टाइटल, साइज़ और मटीरियल गायब, फ़ोटो पर कोई डिस्क्रिप्शन नहीं।\n\nSoftnear में हम ऐसे store pages बनाते हैं जो कस्टमर भी समझें, और AI भी।\n\nComment PRODUCT करो, आपके टॉप product pages पर फ़्री 20 मिनट की कॉल।",
+  "hashtags": [
+   "#onlinestore",
+   "#productdescription",
+   "#ecommerce",
+   "#d2cbrand",
+   "#shopify"
+  ],
+  "first_comment": "",
+  "link_url": "",
+  "media_urls": [
+   "https://raw.githubusercontent.com/softneartechnologies/social-assets-softnear/main/2026-12/week-12-21/ig-sat-store/slide-01.png"
+  ],
+  "post_type": "post",
+  "media_brief": "Research: T1, R2 (Hindi caption: R5, the PRODUCT reel ran in Hindi on IG Wed) (see 2026-12/week-12-21/research.md). Formula/hook: offer (static). Plan role: proven (I8 offer).\nSlide 1: Online store owners / Can AI read your product page? / Comment PRODUCT. Free 20-minute call.\nAlt text: Can AI read your product page? (Softnear brand card, blue and yellow on white).",
+  "_id": "ig-sat-store"
+ },
+ {
+  "campaign": "Week of 2026-12-21",
+  "platform": "instagram",
+  "scheduled_at": "2026-12-27 19:30",
+  "title": "W52 – S5xI7 – Offer – timings, doctor, book button: free estimate – keyword CLINIC – Hindi",
+  "service": "S5",
+  "industry": "I7",
+  "pillar": "Offer",
+  "hook": "offer",
+  "lead_keyword": "CLINIC",
+  "language": "hindi",
+  "content": "Clinic या dental practice के doctor हैं? जनवरी 2027 में लोग हेल्थ चेकअप के लिए फ़ोन पर clinic ढूंढते हैं।\n\nउन्हें तीन चीज़ें तुरंत दिखनी चाहिए: इस हफ़्ते की टाइमिंग, कौन से doctor कब बैठते हैं, और एक बुकिंग या WhatsApp बटन।\n\nSoftnear में हम ऐसी clinic websites बनाते हैं जो फ़ोन पर फटाफट खुलें।\n\nComment CLINIC करो, आपकी वेबसाइट के लिए फ़्री कॉस्ट और टाइमलाइन एस्टिमेट।",
+  "hashtags": [
+   "#clinicwebsite",
+   "#dentalclinic",
+   "#doctorwebsite",
+   "#websitedesign",
+   "#healthcheckup"
+  ],
+  "first_comment": "",
+  "link_url": "",
+  "media_urls": [
+   "https://raw.githubusercontent.com/softneartechnologies/social-assets-softnear/main/2026-12/week-12-21/ig-sun-clinic/slide-01.png"
+  ],
+  "post_type": "post",
+  "media_brief": "Research: T5, R2, R3 (Hindi caption: R5, the CLINIC reel ran in Hindi on IG Tue) (see 2026-12/week-12-21/research.md). Formula/hook: offer (static). Plan role: proven (S5 offer).\nSlide 1: Clinics & doctors / Timings. Doctor. Book button. / Comment CLINIC. Free cost and timeline estimate.\nAlt text: Timings. Doctor. Book button. (Softnear brand card, blue and yellow on white).",
+  "_id": "ig-sun-clinic"
+ },
+ {
+  "campaign": "Week of 2026-12-21",
+  "platform": "facebook",
+  "scheduled_at": "2026-12-22 18:30",
+  "title": "W52 – S6xI8 – Opinion – online sellers: AI picks stores it can read – keyword PRODUCT – Hindi – CHECK: Recomaze 60%; Shopify AI orders 6.6x",
+  "service": "S6",
+  "industry": "I8",
+  "pillar": "Opinion",
+  "hook": "#23 The Statistic",
+  "lead_keyword": "PRODUCT",
+  "language": "hindi",
+  "content": "ऑनलाइन बेचते हो? इस क्रिसमस बहुत से कस्टमर AI से पूछ रहे हैं कि क्या खरीदें।\n\nएक स्टडी में 60% स्टोर्स को AI ने एक बार भी रिकमेंड नहीं किया। जो चुने गए, वो सबसे बड़े नहीं थे। उनके product page साफ़ थे: क्या है, किसके लिए है, साइज़, मटीरियल, सब लिखा हुआ।\n\nआपके product pages में क्या लिखा है? Comment PRODUCT करो, फ़्री 20 मिनट की कॉल पर देखते हैं।",
+  "hashtags": [
+   "#ecommerce",
+   "#onlinebusiness"
+  ],
+  "first_comment": "",
+  "link_url": "https://softnear.com/services?utm_source=facebook&utm_medium=social&utm_campaign=2026-12-22-S6-I8",
+  "media_urls": [
+   "https://raw.githubusercontent.com/softneartechnologies/social-assets-softnear/main/2026-12/week-12-21/reel-store/reel-hi.mp4"
+  ],
+  "post_type": "reel",
+  "media_brief": "Research: T1, R2 (see 2026-12/week-12-21/research.md). Formula/hook: #23 The Statistic. Plan role: proven (FB reel reuse, Hindi VO).\nReel reel-store: reel-hi.mp4 (Hindi VO + music); on-screen text English. Script, both voiceovers and beat sheet: 2026-12/week-12-21/reel-store/script.md (frame by frame, recordable face-to-camera).\nVO lines (EN): Sixty percent of stores were never recommended by AI. If you sell online, check yours tonight. / This Christmas, more shoppers ask AI what to buy. And the AI picks the store. / It doesn't pick the biggest store. It picks the one whose product pages it can read. / Fix one: a plain title that says what it is and who it's for, with size, material and fit filled in. / Fix two: say where it fits and where it doesn't, and describe every photo. / Comment PRODUCT. At Softnear, we build store pages that people, and AI, can read.\nVO lines (HI): साठ परसेंट स्टोर्स को AI ने कभी रिकमेंड नहीं किया। ऑनलाइन बेचते हो, तो आज रात अपना स्टोर चेक करो। / इस क्रिसमस, कस्टमर AI से पूछ रहे हैं कि क्या खरीदें। और स्टोर AI चुनता है। / AI सबसे बड़ा स्टोर नहीं चुनता। वो स्टोर चुनता है जिसका प्रोडक्ट पेज वो पढ़ सके। / पहला: सीधा टाइटल, क्या है और किसके लिए है। साइज़, मटीरियल और फिट, सब भरा हुआ। / दूसरा: बताइए ये कहां काम आता है और कहां नहीं। और हर फ़ोटो का डिस्क्रिप्शन लिखिए। / कमेंट करो PRODUCT। Softnear में हम ऐसे स्टोर पेज बनाते हैं जो कस्टमर भी समझें, और AI भी।\nSource (CHECK): Shopify BFCM 2026 release, 1 Dec 2026 (approximate, unaudited): orders from AI channels 6.6x, AI-driven traffic 5.8x vs 2025, via https://weverve.com/shopify-bfcm-2026-results-ecommerce/ . Recomaze study reported by EMARKETER, 8 Jun 2026: 9,720 stores, 58,320 AI recommendation tests, 60% of stores won none of six queries; winners had readable, trusted product data. https://www.emarketer.com/content/gemini-ignores-most-stores-rewards-readable-product-data (vendor study).",
+  "_id": "fb-tue-reel-store"
+ },
+ {
+  "campaign": "Week of 2026-12-21",
+  "platform": "facebook",
+  "scheduled_at": "2026-12-23 18:30",
+  "title": "W52 – S5xI7 – Opinion – clinic owners: website is the net – keyword CLINIC – Hindi",
+  "service": "S5",
+  "industry": "I7",
+  "pillar": "Opinion",
+  "hook": "#22 Contrarian Flip",
+  "lead_keyword": "CLINIC",
+  "language": "hindi",
+  "content": "Clinic चलाते हैं? हम वेबसाइट बनाते हैं, और फिर भी कहेंगे: अकेली वेबसाइट से पेशेंट नहीं आते।\n\nवेबसाइट जाल है, और पानी तीन जगह है: एड, गूगल और सोशल मीडिया। जनवरी में लोग फ़ोन पर हेल्थ चेकअप के लिए clinic ढूंढते हैं। जो वेबसाइट पर टाइमिंग, डॉक्टर और बुकिंग बटन देखते हैं, वही कॉल करते हैं।\n\nआपकी clinic के पेशेंट कहां से आते हैं? Comment CLINIC करो, बात करते हैं।",
+  "hashtags": [
+   "#clinic",
+   "#websitedesign"
+  ],
+  "first_comment": "",
+  "link_url": "https://softnear.com/services?utm_source=facebook&utm_medium=social&utm_campaign=2026-12-23-S5-I7",
+  "media_urls": [
+   "https://raw.githubusercontent.com/softneartechnologies/social-assets-softnear/main/2026-12/week-12-21/reel-clinic/reel-hi.mp4"
+  ],
+  "post_type": "reel",
+  "media_brief": "Research: T5, R2, R3 (see 2026-12/week-12-21/research.md). Formula/hook: #22 Contrarian Flip. Plan role: proven (S5, FB reel reuse).\nReel reel-clinic: reel-hi.mp4 (Hindi VO + music); on-screen text English. Script, both voiceovers and beat sheet: 2026-12/week-12-21/reel-clinic/script.md (frame by frame, recordable face-to-camera).\nVO lines (EN): Clinic owners: your website alone won't fill January's appointment slots. And we're the ones who build clinic websites. / Your website is a net. A net catches nothing until it's in the water. / The water is in three places. Ads cost money, Google takes time, social media takes effort. / This New Year, patients compare clinics on their phones. When are you open? Which doctor? Can I book? / When they land, show the timings, the doctor and a book button. That's when a visitor becomes a patient. / Net and water, you need both. Comment CLINIC, and let's talk.\nVO lines (HI): क्लिनिक ओनर्स, अकेली वेबसाइट से जनवरी के अपॉइंटमेंट नहीं भरेंगे। और ये हम कह रहे हैं, जो क्लिनिक की वेबसाइट बनाते हैं। / वेबसाइट मछली पकड़ने का जाल है। जाल कितना भी अच्छा हो, उसे पानी में डालना पड़ता है। / पानी तीन जगह है: एड जहां पैसा लगता है, गूगल जहां टाइम लगता है, और सोशल मीडिया जहां मेहनत लगती है। / न्यू ईयर पर लोग हेल्थ चेकअप के लिए फ़ोन पर क्लिनिक ढूंढते हैं। कब खुला है? डॉक्टर कौन है? बुकिंग हो सकती है? / जब वो वेबसाइट पर आएं, तो टाइमिंग दिखे, डॉक्टर दिखे, बुकिंग का बटन दिखे। तब वो पेशेंट बनते हैं। / जाल और पानी, दोनों चाहिए। कमेंट करो CLINIC, बात करते हैं।",
+  "_id": "fb-wed-reel-clinic"
+ },
+ {
+  "campaign": "Week of 2026-12-21",
+  "platform": "facebook",
+  "scheduled_at": "2026-12-24 18:30",
+  "title": "W52 – S12xI9 – Buyer pain + fix – manufacturers: RCM bills need an IRN from 1 January – keyword RCM – English – CHECK: Notification 04/2026-CT",
+  "service": "S12",
+  "industry": "I9",
+  "pillar": "Buyer pain + fix",
+  "hook": "plain-language deadline",
+  "lead_keyword": "RCM",
+  "language": "english",
+  "content": "Run a factory or trading business that's already on e-invoicing? From 1 January 2027, your RCM self-invoices need an IRN too.\n\nThese are the bills from unregistered suppliers. The transporter. The labour contractor. The repair shop down your road. They usually arrive on paper or as a WhatsApp photo, and someone in your office types them into Tally at month-end. Miss the IRN on one and you could lose the input tax credit on it.\n\nWe set up a simple flow: AI reads each bill, flags the RCM ones, and your accountant approves before the IRN is generated.\n\nWho handles these bills for you today? Comment RCM and we'll call you for a free 20-minute chat.",
+  "hashtags": [
+   "#GST",
+   "#smallbusiness"
+  ],
+  "first_comment": "",
+  "link_url": "https://softnear.com/services/ai-development?utm_source=facebook&utm_medium=social&utm_campaign=2026-12-24-S12-I9",
+  "media_urls": [
+   "https://raw.githubusercontent.com/softneartechnologies/social-assets-softnear/main/2026-12/week-12-21/fb-thu-rcm/slide-01.png"
+  ],
+  "post_type": "post",
+  "media_brief": "Research: T4, R1 (see 2026-12/week-12-21/research.md). Formula/hook: plain-language deadline. Plan role: proven.\nSlide 1: Manufacturers & traders / From 1 January, RCM bills need an IRN / Bills from unregistered suppliers, if your firm already does e-invoicing. / chips: Transport, Labour, Self-invoice\nAlt text: From 1 January, RCM bills need an IRN (Softnear brand card, blue and yellow on white).\nSource (CHECK): Notification 04/2026-Central Tax, 26 Oct 2026 (amends 13/2020-CT): from 1 Jan 2027, self-invoices for reverse-charge supplies from unregistered persons and for import of services need an IRN; applies to taxpayers already on e-invoicing (AATO above Rs 5 crore); invoice without required IRN not treated as an invoice (Rule 48(5)), ITC at risk. https://itrngst.com/guides/gst/rcm-e-invoicing-notification-04-2026-january-2027-guide/ , https://www.skmassociates.com/post/gst-e-invoicing-reverse-charge-import-services-2027 . Verify against the CBIC gazette text.",
+  "_id": "fb-thu-rcm"
+ },
+ {
+  "campaign": "Week of 2026-12-21",
+  "platform": "facebook",
+  "scheduled_at": "2026-12-25 18:30",
+  "title": "W52 – S2xI4 – Opinion – delivery business: NYE tests your driver app – keyword DRIVER – Hindi – CHECK: 75 lakh NYE 2025 orders",
+  "service": "S2",
+  "industry": "I4",
+  "pillar": "Opinion",
+  "hook": "#14 The Callout",
+  "lead_keyword": "DRIVER",
+  "language": "hindi",
+  "content": "डिलीवरी, कूरियर या ग्रोसरी डिलीवरी का बिज़नेस है? 31 दिसंबर की रात आपके ड्राइवर ऐप का असली टेस्ट है।\n\nबेसमेंट में नेटवर्क नहीं, डिलीवरी का सबूत लेने में चार स्क्रीन, और कमाई अगले दिन दिखे, तो ड्राइवर ऑफ़िस में फ़ोन करते रहते हैं।\n\nआपके ऐप में सबसे पहले क्या टूटता है? Comment DRIVER करो, फ़्री कॉस्ट और टाइमलाइन एस्टिमेट के लिए।",
+  "hashtags": [
+   "#deliveryapp",
+   "#logistics"
+  ],
+  "first_comment": "",
+  "link_url": "https://softnear.com/services/mobile-app-development?utm_source=facebook&utm_medium=social&utm_campaign=2026-12-25-S2-I4",
+  "media_urls": [
+   "https://raw.githubusercontent.com/softneartechnologies/social-assets-softnear/main/2026-12/week-12-21/reel-driver/reel-hi.mp4"
+  ],
+  "post_type": "reel",
+  "media_brief": "Research: T3, R2 (see 2026-12/week-12-21/research.md). Formula/hook: #14 The Callout. Plan role: proven (FB reel reuse).\nReel reel-driver: reel-hi.mp4 (Hindi VO + music); on-screen text English. Script, both voiceovers and beat sheet: 2026-12/week-12-21/reel-driver/script.md (frame by frame, recordable face-to-camera).\nVO lines (EN): Delivery owners: on 31 December, a frozen driver app costs you every order. / Last New Year's Eve, two of India's biggest delivery apps delivered seventy-five lakh orders in one night. / Must-have one: the app keeps working without signal, and syncs when the phone is back online. / Must-have two: proof of delivery in one tap. Photo, OTP or signature. No phone calls. / Must-have three: drivers see what they earned today. Clear pay means fewer calls to your office. / Comment DRIVER. At Softnear, we build driver apps that hold up on the busiest night.\nVO lines (HI): डिलीवरी बिज़नेस वालों, इकतीस दिसंबर की रात अगर ड्राइवर ऐप अटका, तो हर ऑर्डर लेट। / पिछली न्यू ईयर ईव पर, भारत के दो बड़े डिलीवरी ऐप्स ने एक रात में पचहत्तर लाख ऑर्डर डिलीवर किए। / पहला: नेटवर्क न हो तब भी ऐप चले, और नेटवर्क आते ही सब सिंक हो जाए। / दूसरा: डिलीवरी का सबूत एक टैप में। फ़ोटो, OTP या साइन। फ़ोन कॉल की ज़रूरत नहीं। / तीसरा: ड्राइवर को आज की कमाई साफ़ दिखे। पैसा साफ़ दिखे, तो ऑफ़िस में फ़ोन कम आते हैं। / कमेंट करो DRIVER। Softnear में हम ऐसे ड्राइवर ऐप बनाते हैं जो सबसे बिज़ी रात में भी चलें।\nSource (CHECK): Restaurant Times, 2 Jan 2026: on 31 Dec 2025 Zomato and Blinkit (Eternal) delivered an all-time high of 75 lakh orders, per Deepinder Goyal; unions had called strikes on Christmas Day and NYE. https://www.restauranttimes.com/news/politics/delivery-platforms-india-record-orders/ (copy says 'two of India's biggest delivery apps', no names).",
+  "_id": "fb-fri-reel-driver"
+ },
+ {
+  "campaign": "Week of 2026-12-21",
+  "platform": "facebook",
+  "scheduled_at": "2026-12-26 11:00",
+  "title": "W52 – S8xI3 – Offer – loan and payment businesses: AI agent off switch – keyword AGENT – English – CHECK: EY survey 99%/6%",
+  "service": "S8",
+  "industry": "I3",
+  "pillar": "Offer",
+  "hook": "plain-language question",
+  "lead_keyword": "AGENT",
+  "language": "english",
+  "content": "Using AI to reply to your customers or check KYC documents in your loan or payment business? Give it an off switch first.\n\nAn EY survey of 1,754 leaders, out on 11 December, found 99% of companies using AI agents had a problem or a near miss this year. Only 6% could watch, stop and undo what their agents did.\n\nWe keep our rule short. The AI drafts. You, or someone you trust, approve anything that moves money: refunds, limits, loan decisions.\n\nWhat would you never let AI decide on its own? Comment AGENT and we'll set up a free 20-minute call.",
+  "hashtags": [
+   "#fintech",
+   "#AI"
+  ],
+  "first_comment": "",
+  "link_url": "https://softnear.com/services/ai-development?utm_source=facebook&utm_medium=social&utm_campaign=2026-12-26-S8-I3",
+  "media_urls": [
+   "https://raw.githubusercontent.com/softneartechnologies/social-assets-softnear/main/2026-12/week-12-21/fb-sat-agent/slide-01.png"
+  ],
+  "post_type": "post",
+  "media_brief": "Research: T2, R1 (see 2026-12/week-12-21/research.md). Formula/hook: plain-language question. Plan role: proven.\nSlide 1: Loan & payment businesses / Your AI agent needs an off switch. / And a person who approves refunds and limits.\nAlt text: Your AI agent needs an off switch. (Softnear brand card, blue and yellow on white).\nSource (CHECK): EY / Oxford Economics survey of 1,754 senior leaders (orgs with $250M+ revenue), reported by Fortune 11 Dec 2026: 99% of organisations using AI agents had at least one issue or near miss in 12 months needing intervention (includes errors caught early, severity not measured); 41% let agents make or approve material business decisions; 6% have an 'agentic chain of control' (monitor, detect runaway behaviour, recover). https://fortune.com/2026/12/11/ai-agents-ey-survey-near-misses-controls/",
+  "_id": "fb-sat-agent"
+ },
+ {
+  "campaign": "Week of 2026-12-21",
+  "platform": "facebook",
+  "scheduled_at": "2026-12-27 11:00",
+  "title": "W52 – S6xI8 – Offer – online sellers: product pages AI can read, free call – keyword PRODUCT – Hindi",
+  "service": "S6",
+  "industry": "I8",
+  "pillar": "Offer",
+  "hook": "offer",
+  "lead_keyword": "PRODUCT",
+  "language": "hindi",
+  "content": "ऑनलाइन बेचने वालों के लिए एक छोटा टेस्ट: किसी AI assistant से अपना प्रोडक्ट वैसे पूछो, जैसे कस्टमर पूछता है।\n\nआपका स्टोर आया? नहीं आया, तो product page देखो: टाइटल में साफ़ लिखा है क्या है और किसके लिए? साइज़, मटीरियल, स्टॉक भरा है?\n\nSoftnear में हम ऐसे store pages बनाते हैं जो कस्टमर भी समझें और AI भी। Comment PRODUCT करो, फ़्री 20 मिनट की कॉल।",
+  "hashtags": [
+   "#onlinebusiness",
+   "#ecommerce"
+  ],
+  "first_comment": "",
+  "link_url": "https://softnear.com/services?utm_source=facebook&utm_medium=social&utm_campaign=2026-12-27-S6-I8",
+  "media_urls": [
+   "https://raw.githubusercontent.com/softneartechnologies/social-assets-softnear/main/2026-12/week-12-21/fb-sun-store/slide-01.png"
+  ],
+  "post_type": "post",
+  "media_brief": "Research: T1, R2 (Hindi caption: R5, the PRODUCT reel ran in Hindi on FB Tue) (see 2026-12/week-12-21/research.md). Formula/hook: offer. Plan role: proven.\nSlide 1: Online sellers / Write product pages AI can read. / Comment PRODUCT. Free 20-minute call.\nAlt text: Write product pages AI can read. (Softnear brand card, blue and yellow on white).",
+  "_id": "fb-sun-store"
+ },
+ {
+  "campaign": "Week of 2026-12-21",
+  "platform": "threads",
+  "scheduled_at": "2026-12-21 12:30",
+  "title": "W52 – S8xI3 – Opinion – what would you never let an AI agent approve – keyword none – English – CHECK: EY survey 41%/6%",
+  "service": "S8",
+  "industry": "I3",
+  "pillar": "Opinion",
+  "hook": "question",
+  "lead_keyword": "",
+  "language": "english",
+  "content": "41% of companies using AI agents let them approve big business decisions. Only 6% can watch them, stop them and undo what they did. That's from an EY survey of 1,754 leaders, out last week.\n\nThat gap worries me.\n\nSo where do you draw the line? What's the one decision in your business you'd never hand to an AI agent, even with a person checking it at 9 am the next day?",
+  "hashtags": [
+   "#AI"
+  ],
+  "first_comment": "",
+  "link_url": "",
+  "media_urls": [],
+  "post_type": "post",
+  "media_brief": "Research: T2, R6 (see 2026-12/week-12-21/research.md). Formula/hook: question. Plan role: -.\nSource (CHECK): EY / Oxford Economics survey of 1,754 senior leaders (orgs with $250M+ revenue), reported by Fortune 11 Dec 2026: 99% of organisations using AI agents had at least one issue or near miss in 12 months needing intervention (includes errors caught early, severity not measured); 41% let agents make or approve material business decisions; 6% have an 'agentic chain of control' (monitor, detect runaway behaviour, recover). https://fortune.com/2026/12/11/ai-agents-ey-survey-near-misses-controls/",
+  "_id": "th-mon-agent"
+ },
+ {
+  "campaign": "Week of 2026-12-21",
+  "platform": "threads",
+  "scheduled_at": "2026-12-22 12:30",
+  "title": "W52 – S2xI4 – Opinion – what breaks first on your busiest night – keyword none – English – CHECK: 75 lakh NYE 2025 orders",
+  "service": "S2",
+  "industry": "I4",
+  "pillar": "Opinion",
+  "hook": "question",
+  "lead_keyword": "",
+  "language": "english",
+  "content": "75 lakh orders. One night. That was New Year's Eve 2025 on two of India's biggest delivery apps.\n\nYour 31 December is smaller, sure. But your driver app gets the same test at 11:45 pm, when every rider is out and nobody at the office is picking up.\n\nWhat breaks first for you? Signal, proof of delivery, or payouts?",
+  "hashtags": [
+   "#logistics"
+  ],
+  "first_comment": "",
+  "link_url": "",
+  "media_urls": [
+   "https://raw.githubusercontent.com/softneartechnologies/social-assets-softnear/main/2026-12/week-12-21/th-tue-driver/slide-01.png"
+  ],
+  "post_type": "post",
+  "media_brief": "Research: T3, R6 (see 2026-12/week-12-21/research.md). Formula/hook: question. Plan role: -.\nSlide 1: New Year's Eve / What breaks first on your busiest night? / Signal, proof of delivery, or payouts?\nAlt text: What breaks first on your busiest night? (Softnear brand card, blue and yellow on white).\nSource (CHECK): Restaurant Times, 2 Jan 2026: on 31 Dec 2025 Zomato and Blinkit (Eternal) delivered an all-time high of 75 lakh orders, per Deepinder Goyal; unions had called strikes on Christmas Day and NYE. https://www.restauranttimes.com/news/politics/delivery-platforms-india-record-orders/ (copy says 'two of India's biggest delivery apps', no names).",
+  "_id": "th-tue-driver"
+ },
+ {
+  "campaign": "Week of 2026-12-21",
+  "platform": "threads",
+  "scheduled_at": "2026-12-23 12:30",
+  "title": "W52 – S12xI9 – Opinion – who catches the first RCM bill on 1 Jan – keyword RCM – English – CHECK: Notification 04/2026-CT",
+  "service": "S12",
+  "industry": "I9",
+  "pillar": "Opinion",
+  "hook": "question",
+  "lead_keyword": "RCM",
+  "language": "english",
+  "content": "From 1 January 2027, RCM self-invoices need an IRN if you're already on e-invoicing (turnover above ₹5 crore).\n\nThe portal isn't the hard part.\n\nIt's the transporter's paper slip, the labour contractor's handwritten bill and the WhatsApp photo someone types in on the 28th. Who in your team catches the first one? DM us RCM if you're not sure.",
+  "hashtags": [
+   "#GST"
+  ],
+  "first_comment": "",
+  "link_url": "",
+  "media_urls": [],
+  "post_type": "post",
+  "media_brief": "Research: T4, R6 (see 2026-12/week-12-21/research.md). Formula/hook: question. Plan role: -.\nSource (CHECK): Notification 04/2026-Central Tax, 26 Oct 2026 (amends 13/2020-CT): from 1 Jan 2027, self-invoices for reverse-charge supplies from unregistered persons and for import of services need an IRN; applies to taxpayers already on e-invoicing (AATO above Rs 5 crore); invoice without required IRN not treated as an invoice (Rule 48(5)), ITC at risk. https://itrngst.com/guides/gst/rcm-e-invoicing-notification-04-2026-january-2027-guide/ , https://www.skmassociates.com/post/gst-e-invoicing-reverse-charge-import-services-2027 . Verify against the CBIC gazette text.",
+  "_id": "th-wed-rcm"
+ },
+ {
+  "campaign": "Week of 2026-12-21",
+  "platform": "threads",
+  "scheduled_at": "2026-12-24 12:30",
+  "title": "W52 – S6xI8 – Opinion – ask an AI for your product: did your store show up – keyword none – English – CHECK: Recomaze 60%",
+  "service": "S6",
+  "industry": "I8",
+  "pillar": "Opinion",
+  "hook": "question",
+  "lead_keyword": "",
+  "language": "english",
+  "content": "Quick test for you if you run an online store. Ask an AI assistant for the thing you sell, the way your customer would: \"warm boots for city winters under ₹5,000\".\n\nIn one study of 9,720 stores, 60% never got recommended. Not once.\n\nDid yours show up? What did it say about you?",
+  "hashtags": [
+   "#ecommerce"
+  ],
+  "first_comment": "",
+  "link_url": "",
+  "media_urls": [
+   "https://raw.githubusercontent.com/softneartechnologies/social-assets-softnear/main/2026-12/week-12-21/th-thu-store/slide-01.png"
+  ],
+  "post_type": "post",
+  "media_brief": "Research: T1, R6 (see 2026-12/week-12-21/research.md). Formula/hook: question. Plan role: -.\nSlide 1: Online stores / 60% / never recommended by AI / 9,720 stores tested. Recomaze, 2026.\nAlt text: never recommended by AI (Softnear brand card, blue and yellow on white).\nSource (CHECK): Shopify BFCM 2026 release, 1 Dec 2026 (approximate, unaudited): orders from AI channels 6.6x, AI-driven traffic 5.8x vs 2025, via https://weverve.com/shopify-bfcm-2026-results-ecommerce/ . Recomaze study reported by EMARKETER, 8 Jun 2026: 9,720 stores, 58,320 AI recommendation tests, 60% of stores won none of six queries; winners had readable, trusted product data. https://www.emarketer.com/content/gemini-ignores-most-stores-rewards-readable-product-data (vendor study).",
+  "_id": "th-thu-store"
+ },
+ {
+  "campaign": "Week of 2026-12-21",
+  "platform": "threads",
+  "scheduled_at": "2026-12-25 12:30",
+  "title": "W52 – S5xI7 – Opinion – clinic websites: the net needs water – keyword CLINIC – English",
+  "service": "S5",
+  "industry": "I7",
+  "pillar": "Opinion",
+  "hook": "opinion + question",
+  "lead_keyword": "CLINIC",
+  "language": "english",
+  "content": "We build clinic websites, and we'll still say it on Christmas Day: a website alone won't bring you patients.\n\nIt's a net. Ads, Google and Instagram are the water, and at least one of them has to run in January.\n\nDoctors and clinic owners, where did your last 10 new patients come from? DM us CLINIC if you don't know.",
+  "hashtags": [
+   "#healthcare"
+  ],
+  "first_comment": "",
+  "link_url": "",
+  "media_urls": [],
+  "post_type": "post",
+  "media_brief": "Research: T5, R3, R6 (our 'net' line got replies before) (see 2026-12/week-12-21/research.md). Formula/hook: opinion + question. Plan role: -.",
+  "_id": "th-fri-clinic"
+ },
+ {
+  "campaign": "Week of 2026-12-21",
+  "platform": "threads",
+  "scheduled_at": "2026-12-26 12:30",
+  "title": "W52 – none – Opinion – one task your team did by hand 50 times this year – keyword none – English",
+  "service": "",
+  "industry": "",
+  "pillar": "Opinion",
+  "hook": "question",
+  "lead_keyword": "",
+  "language": "english",
+  "content": "Year-end question for founders and ops people.\n\nWhat's one task your team did by hand at least 50 times in 2026? Copying supplier bills into Tally every Friday evening, or answering \"where's my order\" on WhatsApp at 10 pm after the shop's shut?\n\nStart there. Not with the demo.",
+  "hashtags": [],
+  "first_comment": "",
+  "link_url": "",
+  "media_urls": [],
+  "post_type": "post",
+  "media_brief": "Research: R6 (position 3: AI where a process repeats) (see 2026-12/week-12-21/research.md). Formula/hook: question. Plan role: -.",
+  "_id": "th-sat-byhand"
+ },
+ {
+  "campaign": "Week of 2026-12-21",
+  "platform": "threads",
+  "scheduled_at": "2026-12-27 12:30",
+  "title": "W52 – S2xI4 – Opinion – proof of delivery: photo, OTP or signature – keyword none – English",
+  "service": "S2",
+  "industry": "I4",
+  "pillar": "Opinion",
+  "hook": "question",
+  "lead_keyword": "",
+  "language": "english",
+  "content": "4 days to New Year's Eve.\n\nIf you run deliveries, how does your driver prove a drop today? A photo, an OTP, a signature, or a call to your office at midnight because the app froze in a basement?\n\nTell me. That's where January's disputes start.",
+  "hashtags": [
+   "#logistics"
+  ],
+  "first_comment": "",
+  "link_url": "",
+  "media_urls": [],
+  "post_type": "post",
+  "media_brief": "Research: T3, R6 (see 2026-12/week-12-21/research.md). Formula/hook: question. Plan role: -.",
+  "_id": "th-sun-driver"
+ }
+]

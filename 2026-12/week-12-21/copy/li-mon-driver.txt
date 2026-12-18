@@ -1,0 +1,19 @@
+75 lakh orders in one night. That was last New Year's Eve, on just two of India's biggest delivery apps.
+
+Delivery-worker unions had called strikes for Christmas Day and New Year's Eve too. The orders still went out.
+
+If you run a delivery, courier, pharmacy or grocery business, your 31 December will be smaller. But your driver app gets the same test.
+
+What usually breaks first, in the apps we're asked to fix:
+
+→ No signal in a basement or a lift lobby, so the order can't be closed and the driver calls the office
+→ Proof of delivery needs four screens, so drivers skip it and disputes start on 1 January
+→ Earnings show up a day late, so drivers can't tell whether another trip is worth it
+
+Each of these has a plain fix. The app works offline and syncs later. Proof is one tap: photo, OTP or signature. Today's earnings sit on the home screen.
+
+None of this is new technology. It's a list to test before the busiest night.
+
+Ops heads in delivery and logistics: which of these three would break first in your app?
+
+P.S. DM us DRIVER for a free cost and timeline estimate on your driver app. Link in the first comment.

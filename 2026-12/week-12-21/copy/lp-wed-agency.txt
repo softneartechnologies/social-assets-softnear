@@ -1,0 +1,15 @@
+An agency should never have to explain to its client who actually wrote the code.
+
+That's been one of our rules for white-label work since the start, and January is when it gets tested. Agencies close the year with signed projects and too few developers, and they bring in a partner.
+
+Two ways that goes.
+
+In the first, the partner's developers write the code their own way. Different folder structure. Different naming. Comments that mention the partner. A handover doc on the partner's letterhead. Six months later the client's new CTO opens the repository and asks a simple question: who built this?
+
+In the second, the partner works inside the agency's conventions from day one. Same repository, same review process, same tone in the pull requests. The client never needs to ask, because there's nothing that looks out of place.
+
+Both cost about the same at the start. Only one of them is still a client a year later.
+
+The agency owns the relationship, and a good partner makes that easier without being noticed.
+
+Agency owners: when you bring in outside developers, what's the first thing you check in their code?

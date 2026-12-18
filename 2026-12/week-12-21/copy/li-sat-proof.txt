@@ -1,0 +1,16 @@
+500+ mobile app projects in, people still ask us which stack is best.
+
+The honest answer is boring. We use the same few tools almost every day:
+
+→ React, Next.js and Node.js for web products
+→ Python, with Django or FastAPI, for back ends and anything with data or AI
+→ Flutter and React Native for mobile, depending on what the app needs from the phone
+→ AWS, Docker and MongoDB to run it all
+
+We picked them because most good developers already know them. When a client's own team takes over the code, or a new developer joins in 72 hours, nobody has to learn something exotic first. That's half the reason. A developer who joins one of our projects halfway through usually recognises the code by the end of the first day.
+
+A stack is a hiring decision as much as a technical one.
+
+It's also why we sign an NDA before any code is shared, and why we keep our clients' work out of these posts.
+
+Founders and CTOs: what's the one tool in your stack you'd never give up?

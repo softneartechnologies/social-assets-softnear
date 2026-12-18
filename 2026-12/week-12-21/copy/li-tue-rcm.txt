@@ -1,0 +1,19 @@
+In 2026, an RCM self-invoice was a file your accountant made at month-end. From 1 January 2027, it needs an IRN.
+
+Notification 04/2026-Central Tax brings two kinds of self-invoice into e-invoicing: reverse-charge purchases from unregistered suppliers, and import of services. It applies if your firm is already on e-invoicing (aggregate turnover above ₹5 crore). Without the IRN, the document may not count as an invoice, and the input tax credit is at risk.
+
+In a factory, these bills rarely arrive cleanly. A transporter's slip. A labour contractor's handwritten bill. A photo on WhatsApp that someone types in on the 28th.
+
+Those bills, more than the portal, are what will hurt in January.
+
+What we'd set up in the next ten working days:
+
+→ Document AI reads every incoming bill, paper or photo
+→ It flags the ones that fall under reverse charge and drafts the self-invoice
+→ Your accountant approves, and only then does the system request the IRN
+
+The AI does the reading, which repeats a hundred times a month. A person makes the tax call.
+
+Finance and plant heads: who in your team will catch the first RCM bill on 1 January?
+
+P.S. DM us RCM for a free 20-minute call. Link in the first comment.

@@ -1,0 +1,19 @@
+41% of companies using AI agents let them make or approve material business decisions. Only 6% can watch, stop and undo what those agents do.
+
+That's from an EY survey of 1,754 senior leaders, reported last week. 99% of the companies using agents had at least one issue or near miss in the past year. Most were caught early. The survey didn't measure how bad they were.
+
+The 6% have one thing the others don't. EY calls it a chain of control: they can monitor every agent, spot one going off course, and reverse what it did.
+
+In fintech and lending, the actions that need this are easy to name. A refund. A limit increase. A loan decision. A message to a borrower about money.
+
+How we build agents for these teams:
+
+→ The agent drafts. A person approves anything that moves money or makes a promise.
+→ One switch stops every agent at once, and the switch is tested, not just documented.
+→ Every action is logged with enough detail to undo it.
+
+With these in place, teams usually end up giving the agent more work, because they trust it.
+
+Fintech and ops leaders: if your agent made a wrong call at 2 am tonight, who would know first?
+
+P.S. DM us AGENT for a free 20-minute call. Link in the first comment.
